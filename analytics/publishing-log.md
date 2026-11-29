@@ -12,6 +12,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 5 | 006-song-recognition | 2026-11-26 19:15 | 18124508642084429 | https://www.instagram.com/reel/DgNucHehPgn/ | 38.5 s | Thu / 18:00 slot (live 19:15: worker restart right after the 3-min wait) | question + twist | send | song recognition / audio fingerprints | none | 2 |
 | 6 | 005-face-id | 2026-11-27 19:58 | 18131108464859257 | https://www.instagram.com/reel/DgQYEehtbFt/ | 42.0 s | Fri / 18:00 slot (live 19:58: worker restarted right after the URL check, before the publish call) | question + twist | question | Face ID / infrared depth sensing | none | 2 |
 | 7 | 007-cold-battery | 2026-11-28 21:49 | 18050868683684341 | https://www.instagram.com/reel/DgTJqSrBXv9/ | 39.6 s | Sat / 18:00 slot (live 21:49: worker restarted right after the URL check) | question + twist | save | phone battery in the cold | none | 2 |
+| 8 | 011-flight-tracking | 2026-11-29 18:53 | 18118261706597369 | https://www.instagram.com/reel/DgVaTbsOfqW/ | 36.9 s | Sun / 18:00 slot (live 18:53: worker restart right after the URL check) | question + twist | save | flight tracking / ADS-B (Thanksgiving return travel) | none | 2 |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
@@ -26,3 +27,4 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 006-song-recognition | 2026-11-26 18:00 | sQO_0xV1_KM | https://www.youtube.com/shorts/sQO_0xV1_KM | owner, scheduled | Live on time; Instagram followed at 19:15 (worker restart) |
 | 005-face-id | 2026-11-27 18:00 | FcJxdHTYgX8 | https://www.youtube.com/shorts/FcJxdHTYgX8 | owner, scheduled | Live on time; Instagram followed at 19:58 (worker restart) |
 | 007-cold-battery | 2026-11-28 18:00 | QkpHe9ixTRM | https://www.youtube.com/shorts/QkpHe9ixTRM | owner, scheduled | Live on time; Instagram followed at 21:49 (worker restart) |
+| 011-flight-tracking | 2026-11-29 18:00 | fedikT97hWk | https://www.youtube.com/shorts/fedikT97hWk | owner, scheduled | Live on time; Instagram followed at 18:53 (worker restart) |
