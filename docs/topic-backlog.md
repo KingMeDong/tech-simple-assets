@@ -58,6 +58,8 @@ takes the next 18:00 slot.
 | 2026-11-27 | November Pixel Drop features in the news | — | Google blog (10 Nov) | **no**: older than 48 h, one brand's feature list |
 | 2026-11-28 | Lloyds Bank and Bank of Scotland apps down on Black Friday (UK payday), restored the same day | — | Bank statements gave no cause | **no**: no confirmed cause, banking (money) and brand-bashing risk |
 | 2026-11-28 | Google adds admin controls for AI agents in Gmail and Drive (Workspace) | — | Newsletter report; Google Workspace admin docs to check | **no**: admin/enterprise feature, not something most people use |
+| 2026-11-29 | Spotify Wrapped 2026 expected on Wed 2 Dec (yearly viral moment) | When does a song "count" as a play? | Spotify for Artists docs (when a stream is counted); Spotify newsroom for the date | **later**: decide in the Mon 30 Nov batch; only with a primary-sourced angle, no logo, and only if it fits without moving several scheduled Shorts |
+| 2026-11-29 | Run of US outages in November (Microsoft, FAA, banks, Allstate); analysts blame maintenance backlog | — | Analyst opinion, causes partly unconfirmed | **no**: speculation about causes, older than 48 h |
 
 ## Ideas
 
