@@ -91,6 +91,10 @@ playbook explains them.
     blindly: wait about 2 minutes, then check `media_count` and the media list
     with `get_data` (look at `data_fetched_at`), and retry only if the Reel is
     really missing.
+  - **No permission prompt (owner, 2026-11-29):** `.claude/settings.json`
+    allows Windsor `execute_action`, `get_data` and `get_fields`, so the
+    daily publish runs without waiting for a tap. Write actions are used only
+    for publishing Reels.
   - Not available on our setup: deleting posts, Instagram's music library,
     collaborators on video posts, alt text on Reels, setting the AI label
     (the owner sets it in the app after publishing, section 8).
@@ -550,6 +554,8 @@ analytics/                publishing log, metrics.csv, followers.csv,
 - **2026-11-29 · v1.6:** Root cause of the Instagram delays found (owner):
   every Windsor `create_video_post` call waited for the owner to tap
   "allow" on a permission prompt in the Claude app; the "worker restarts"
-  were the session waiting for that click. Fix pending: an allow rule for
-  `mcp__Windsor_ai_for_Social_Media__execute_action` in `.claude/settings.json`
-  (the owner adds it, or tells Claude explicitly to add it).
+  were the session waiting for that click. Fixed the same day at the
+  owner's explicit request: `.claude/settings.json` allows
+  `mcp__Windsor_ai_for_Social_Media__execute_action` (plus the read tools
+  `get_data` and `get_fields`) without a prompt. Claude still uses Windsor
+  write actions only to publish Reels (the owner answers comments).
