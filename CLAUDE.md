@@ -547,3 +547,9 @@ analytics/                publishing log, metrics.csv, followers.csv,
   `brand/make_brand.py`; the owner uploads them on Instagram and YouTube.
 - **2026-11-29 · v1.6:** Reel 011: Instagram live at 18:53 (worker restart
   right after the URL check, seventh delay in a row); YouTube on time at 18:00.
+- **2026-11-29 · v1.6:** Root cause of the Instagram delays found (owner):
+  every Windsor `create_video_post` call waited for the owner to tap
+  "allow" on a permission prompt in the Claude app; the "worker restarts"
+  were the session waiting for that click. Fix pending: an allow rule for
+  `mcp__Windsor_ai_for_Social_Media__execute_action` in `.claude/settings.json`
+  (the owner adds it, or tells Claude explicitly to add it).
