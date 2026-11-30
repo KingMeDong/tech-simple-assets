@@ -24,7 +24,7 @@ to Fri–Sun slots (T3).
 ## Queue priority
 
 Published: 001 AirDrop, 002 QR code, 003 Tap-to-pay, 004 Wi-Fi in the
-kitchen, 006 Song recognition, 005 Face ID, 007 Cold battery, 011 Flight tracking. Ready
+kitchen, 006 Song recognition, 005 Face ID, 007 Cold battery, 011 Flight tracking, 009 Package tracking. Ready
 and scheduled (see `docs/schedule.md`): 009 Package tracking · 010 Login codes ·
 008 Noise cancelling (moved to Wed 2.12) · 012 Bluetooth trackers · 013 Dark
 mode (batch 2026-11-26).
@@ -106,3 +106,4 @@ takes the next 18:00 slot.
 | 05 | `reels/005-face-id` | published 2026-11-27 | Instagram 19:58 (worker restart); YouTube 18:00 (scheduled by owner). |
 | 08 | `reels/007-cold-battery` | published 2026-11-28 | Instagram 21:49 (worker restart); YouTube 18:00 (scheduled by owner). |
 | — | `reels/011-flight-tracking` | published 2026-11-29 | Topical lane (Thanksgiving). Instagram 18:53 (worker restart); YouTube 18:00 (scheduled by owner). |
+| — | `reels/009-package-tracking` | published 2026-11-30 | Topical lane (Cyber Monday). Instagram 18:18; YouTube 18:00 (scheduled by owner). |

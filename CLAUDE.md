@@ -1,6 +1,6 @@
 # tech.simple.explained — Workflow
 
-**Version:** v1.6 · **Last updated:** 2026-11-29
+**Version:** v1.6 · **Last updated:** 2026-11-30
 
 This file is the single source of truth for how we run the channel. Every
 Claude session reads it first and follows it. The owner has delegated content
@@ -559,3 +559,5 @@ analytics/                publishing log, metrics.csv, followers.csv,
   `mcp__Windsor_ai_for_Social_Media__execute_action` (plus the read tools
   `get_data` and `get_fields`) without a prompt. Claude still uses Windsor
   write actions only to publish Reels (the owner answers comments).
+- **2026-11-30 · v1.6:** Reel 009 (first run with the allow rule): Instagram
+  live at 18:18, 18 min after the slot (was 29–229 min); YouTube on time.
