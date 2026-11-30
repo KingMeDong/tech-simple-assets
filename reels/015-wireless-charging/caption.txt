@@ -1,0 +1,5 @@
+How does wireless charging work without touching?
+There's still wire: two coils. Alternating current in the pad's coil makes a magnetic field that keeps flipping, and that changing field makes current flow in a coil inside your phone, with no contact. The phone also signals the pad to switch off when the battery is full. Off center or farther away, less of the field reaches the phone's coil.
+Send this to the friend whose phone never charges on the pad.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#techexplained #wirelesscharging #howitworks

@@ -61,7 +61,8 @@ function fieldLines(t, alpha = 1, strength = 1) {
   let s = "";
   for (const side of [-1, 1]) for (let i = 0; i < 4; i++) {
     const oi = clamp(o * (1 - i * 0.12));
-    s += `<path d="${loopPath(side, i)}" fill="none" stroke="${FIELD}" stroke-width="${5 - i * 0.5}" stroke-linecap="round" opacity="${(0.55 * oi).toFixed(3)}"/>`;
+    const lo = clamp(alpha * strength * 0.5 * (1 - i * 0.12));   // lines stay steady; chevrons + arrow show the flip
+    s += `<path d="${loopPath(side, i)}" fill="none" stroke="${FIELD}" stroke-width="${5 - i * 0.5}" stroke-linecap="round" opacity="${lo.toFixed(3)}"/>`;
     for (const u0 of [0.12, 0.45, 0.78]) {
       const u = u0 + travel + i * 0.05;
       const [x, y] = loopPoint(side, i, u), [x2, y2] = loopPoint(side, i, u + 0.01 * dir);
@@ -251,7 +252,7 @@ function COVER(T) {
   return {
     noCaptions: true,
     top: pill("HOW IT ACTUALLY WORKS #15", C.accent) + headline(`How does ${hi("wireless charging")} work?`, 104),
-    svg: g(fieldLines(tc) + fieldArrow(tc) + pad(tc, { labO: 0 }) + phoneSide(tc, { labO: 0 }), { y: 110 }),
+    svg: g(fieldLines(tc) + fieldArrow(tc) + pad(tc, { labO: 0 }) + phoneSide(tc, { labO: 0 }), { y: 190 }),
     glow: FIELD,
   };
 }
