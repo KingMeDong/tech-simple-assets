@@ -59,6 +59,8 @@ takes the next 18:00 slot.
 | 2026-11-28 | Google adds admin controls for AI agents in Gmail and Drive (Workspace) | — | Newsletter report; Google Workspace admin docs to check | **no**: admin/enterprise feature, not something most people use |
 | 2026-11-29 | Spotify Wrapped 2026 expected on Wed 2 Dec (yearly viral moment) | When does a song "count" as a play? | Spotify for Artists docs (when a stream is counted); Spotify newsroom for the date | **later**: decide in the Mon 30 Nov batch; only with a primary-sourced angle, no logo, and only if it fits without moving several scheduled Shorts |
 | 2026-11-29 | Run of US outages in November (Microsoft, FAA, banks, Allstate); analysts blame maintenance backlog | — | Analyst opinion, causes partly unconfirmed | **no**: speculation about causes, older than 48 h |
+| 2026-11-30 | No new consumer-tech launch or outage in the last 48 h; November outage roundups only | — | Company statements on earlier outages | **no**: older than 48 h, causes partly preliminary |
+| 2026-11-30 | Spotify Wrapped 2026: date still not confirmed by Spotify (media predict Wed 2 Dec) | When does a song count as a play? | Spotify newsroom has no date yet | **no** for now: no primary-sourced date; revisit if Spotify announces it |
 
 ## Ideas
 
