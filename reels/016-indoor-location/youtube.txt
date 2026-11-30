@@ -1,0 +1,13 @@
+TITLE:
+How does your phone know where you are indoors?
+
+DESCRIPTION:
+How does your phone know where you are, indoors?
+GPS satellites don't track you: they broadcast one way, and your phone works out its position from how late at least four signals arrive. Walls and roofs can block them, so your phone switches to nearby Wi-Fi networks and cell towers whose locations are already mapped. Some phones also mix in motion sensors.
+Save this for the next time your map spins.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: GPS.gov (FAQ, What is GPS, GPS accuracy), FAA (GPS: How It Works), Apple Support (Location Services), Google Android Help (location accuracy).
+#techexplained #gps #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@COMMIT_SHA/reels/016-indoor-location/video.mp4

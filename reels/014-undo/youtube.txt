@@ -1,0 +1,13 @@
+TITLE:
+How does Ctrl+Z know what you just did?
+
+DESCRIPTION:
+How does Ctrl+Z know what you just did?
+Many apps don't keep old copies of your work. They keep a list of what you did, plus how to reverse each step. Ctrl+Z (Cmd+Z on a Mac) runs the newest step backwards and moves it to a redo list. Type something new, and that redo list is usually cleared. The list has a limit: Microsoft Office keeps the last 100 steps by default.
+Send this to the friend who spams Ctrl+Z.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Developer (Undo Architecture, UndoManager), Microsoft Support (Undo, redo, or repeat an action), Apple Support (Mac keyboard shortcuts).
+#techexplained #productivity #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@COMMIT_SHA/reels/014-undo/video.mp4

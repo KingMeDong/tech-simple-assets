@@ -1,0 +1,54 @@
+{
+  "id": "014-undo",
+  "title": "How Ctrl+Z knows what you just did",
+  "series": "How it actually works #14",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "How does Control Z know what you just did?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Many apps don't keep old copies of your work. They keep a list of what you did.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: every change goes on top of a stack, with a note on how to reverse it.",
+      "pause": 0.4
+    },
+    {
+      "id": "s2",
+      "text": "Step two: press Control Z, or Command Z on a Mac, and the app takes the top step and runs it backwards.",
+      "pause": 0.4
+    },
+    {
+      "id": "s3",
+      "text": "Step three: that step isn't thrown away. It moves to a second stack, so redo can bring it back.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "But here's the catch. Type something new, and the redo stack is usually cleared.",
+      "pause": 0.4
+    },
+    {
+      "id": "limit",
+      "text": "And the list has a limit. Microsoft Office, for example, keeps your last one hundred steps.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Send this to the friend who spams Control Z.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.05,
+  "sources": [
+    "Apple Developer, Undo Architecture: Undo Manager (archived guide), https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/UndoArchitecture/Articles/UndoManager.html: 'NSUndoManager is a general-purpose undo stack where clients can register callbacks to be invoked should an undo be requested'; 'Undo groups are stored on a stack, with the oldest groups at the bottom and the newest at the top'; 'Redo operations and groups are simply undo operations stored on a separate stack'; while undoing, the objects 'register new operations with the undo manager, this time in the reverse direction from the original operations ... it records these operations as redo operations on the redo stack'; 'as soon as a new undo operation is registered, any existing redo stack is cleared'; 'The undo stack is unlimited by default, but you can restrict it to a maximum number of groups'",
+    "Apple Developer Documentation, UndoManager, https://developer.apple.com/documentation/foundation/undomanager: 'A general-purpose recorder of operations that enables undo and redo'; you register an undo operation and 'provide a closure, method, or invocation to revert its state'; 'When undoing an action, UndoManager saves the operations you revert to so that you can call redo() automatically'",
+    "Microsoft Support, Undo, redo, or repeat an action, https://support.microsoft.com/en-us/office/undo-redo-or-repeat-an-action-84bdb9bc-4e23-4f06-ba78-f7b893eb2d28: 'To undo an action press Ctrl+Z'; 'By default Office saves the last 100 undoable actions'; 'Excel and all other Office programs have a default undo/redo maximum of 100 actions'; 'To undo several actions at the same time, select the arrow next to Undo, select the actions in the list'",
+    "Apple Support, Mac keyboard shortcuts, https://support.apple.com/en-us/102650: 'Command-Z: Undo the previous command. You can then press Shift-Command-Z to Redo, reversing the undo command.'"
+  ]
+}

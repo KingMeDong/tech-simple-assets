@@ -1,0 +1,25 @@
+{
+  "id": "016-indoor-location",
+  "title": "How your phone knows where you are indoors",
+  "series": "How it actually works #16",
+  "segments": [
+    {"id": "hook", "text": "How does your phone know where you are, indoors?", "pause": 0.25},
+    {"id": "twist", "text": "GPS satellites don't even know you exist. They broadcast one way, like lighthouses. Your phone only listens.", "pause": 0.4},
+    {"id": "s1", "text": "Step one: each satellite sends where it is, and the exact time it sent the signal.", "pause": 0.35},
+    {"id": "s2", "text": "Step two: your phone checks how late each signal arrives, and turns that delay into a distance.", "pause": 0.35},
+    {"id": "s3", "text": "With at least four satellites, it works out where you are, and even what time it is.", "pause": 0.4},
+    {"id": "s4", "text": "But walls and roofs can block the satellites.", "pause": 0.3},
+    {"id": "s5", "text": "So your phone switches to what's around you: nearby Wi-Fi networks and cell towers, whose locations are already mapped.", "pause": 0.35},
+    {"id": "pay", "text": "Some phones also mix in motion sensors.", "pause": 0.35},
+    {"id": "cta", "text": "Save this for the next time your map spins.", "pause": 0.1}
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "GPS.gov FAQ, https://www.gps.gov/faq : 'Please be aware that the GPS satellites themselves do not track anything on the ground. They are simply beacons, like lighthouses, broadcasting one-way reference signals. Therefore, the government operators of GPS cannot locate your phone/device.'",
+    "GPS.gov, What is GPS?, https://www.gps.gov/gps : 'The space segment consists of a nominal constellation of 24 operating satellites that transmit one-way signals that give the current GPS satellite position and time.' 'The user segment consists of the GPS receiver equipment, which receives the signals from the GPS satellites and uses the transmitted information to calculate the user's three-dimensional position and time.'",
+    "FAA, GPS How It Works, https://www.faa.gov/about/office_org/headquarters_offices/ato/service_units/techops/navservices/gnss/gps/howitworks : 'GPS satellites carry atomic clocks that provide extremely accurate time. The time information is placed in the codes broadcast by the satellite so that a receiver can continuously determine the time the signal was broadcast.' 'The receiver uses the time difference between the time of signal reception and the broadcast time to compute the distance, or range, from the receiver to the satellite.' 'Thus, the receiver uses four satellites to compute latitude, longitude, altitude, and time.' Also: 'signals from at least four satellites, to determine their location and time.'",
+    "GPS.gov, GPS Accuracy, https://www.gps.gov/gps-accuracy : common causes of degraded accuracy: 'Satellite signal blockage due to buildings, bridges, trees, etc.', 'Indoor or underground use', 'Signals reflected off buildings or walls (\"multipath\")'. Also: 'GPS-enabled smartphones are typically accurate to within a 4.9 m (16 ft.) radius under open sky ... However, their accuracy worsens near buildings, bridges, and trees.'",
+    "Apple Support, About privacy and Location Services, https://support.apple.com/en-us/102515 : 'Walls, vehicle roofs, tall buildings, mountains, and other obstructions can block line of sight to GPS satellites. When this happens, your device uses Wi-Fi or cellular networks to determine your position until the GPS satellites are visible again.' And: 'your device will periodically send the geo-tagged locations of nearby Wi-Fi hotspots and cell towers to Apple to augment Apple's crowd-sourced database of Wi-Fi hotspot and cell tower locations.'",
+    "Google, Android Help, Manage your Android device's location settings, https://support.google.com/android/answer/3467281 : 'Android devices with Google Play services have a Location Accuracy service that uses information from wireless signals, such as Wi-Fi access points, cellular network towers, and GPS, along with device sensor data, such as accelerometer and gyroscope, to allow your device to more quickly and accurately estimate device location, particularly in areas where GPS may be unavailable or obscured, such as indoors or near large buildings.'"
+  ]
+}
