@@ -30,9 +30,9 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Wed 2026-12-02 18:00 | 008-noise-cancelling | evergreen (search) | ready | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | moved from Sun 2026-11-29 on 2026-11-26 (owner: move or schedule it for Wed 2.12); text approved 2026-11-23 (6b6eef9) |
 | Thu 2026-12-03 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | new 2026-11-26; owner schedules in YouTube Studio |
 | Fri 2026-12-04 18:00 | 013-dark-mode | evergreen (search) | ready | 2026-11-26, e8cd92b | new 2026-11-26; owner schedules in YouTube Studio |
-| Sat 2026-12-05 18:00 | 014-undo | evergreen (share; owner's idea) | in production | — | new 2026-11-30; owner schedules in YouTube Studio |
-| Sun 2026-12-06 18:00 | 015-wireless-charging | evergreen (search) | in production | — | new 2026-11-30; owner schedules in YouTube Studio |
-| Mon 2026-12-07 18:00 | 016-indoor-location | evergreen (share) | in production | — | new 2026-11-30; owner schedules in YouTube Studio |
+| Sat 2026-12-05 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
+| Sun 2026-12-06 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
+| Mon 2026-12-07 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
 
 **Production batches:** Mon and Thu (scheduled task 09:13). Extra batch
 003–005 produced on 2026-11-22 for the switch to daily posting. Next batch:

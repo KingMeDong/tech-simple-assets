@@ -10,4 +10,4 @@ Sources: Apple Developer (Undo Architecture, UndoManager), Microsoft Support (Un
 #techexplained #productivity #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@COMMIT_SHA/reels/014-undo/video.mp4
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@8250809870948bb02d1b9694dd9b6732792dfe72/reels/014-undo/video.mp4

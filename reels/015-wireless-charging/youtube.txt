@@ -10,4 +10,4 @@ Sources: Wireless Power Consortium (How Qi works, inductive power, coupling fact
 #techexplained #wirelesscharging #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@COMMIT_SHA/reels/015-wireless-charging/video.mp4
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@8250809870948bb02d1b9694dd9b6732792dfe72/reels/015-wireless-charging/video.mp4
