@@ -91,10 +91,12 @@ playbook explains them.
     blindly: wait about 2 minutes, then check `media_count` and the media list
     with `get_data` (look at `data_fetched_at`), and retry only if the Reel is
     really missing.
-  - **No permission prompt (owner, 2026-11-29):** `.claude/settings.json`
-    allows Windsor `execute_action`, `get_data` and `get_fields`, so the
-    daily publish runs without waiting for a tap. Write actions are used only
-    for publishing Reels.
+  - **No permission prompt:** the owner set the Windsor connector's tools to
+    "Always allow" at claude.ai/customize/connectors (2026-11-30); that is
+    the setting that removes the tap. `.claude/settings.json` also allows
+    `execute_action`, `get_data` and `get_fields` (2026-11-29), but alone it
+    did not stop the prompt. Write actions are used only for publishing
+    Reels. If a prompt ever comes back, check the connector setting first.
   - Not available on our setup: deleting posts, Instagram's music library,
     collaborators on video posts, alt text on Reels, setting the AI label
     (the owner sets it in the app after publishing, section 8).
@@ -561,3 +563,7 @@ analytics/                publishing log, metrics.csv, followers.csv,
   write actions only to publish Reels (the owner answers comments).
 - **2026-11-30 · v1.6:** Reel 009 (first run with the allow rule): Instagram
   live at 18:18, 18 min after the slot (was 29–229 min); YouTube on time.
+- **2026-11-30 · v1.6:** The project allow rule alone did not stop the
+  prompt (the owner still had to tap "allow once" for Reel 009). The owner
+  set the Windsor connector's tool permissions to "Always allow" on
+  claude.ai; from 2026-12-01 the publish should run without any tap.
