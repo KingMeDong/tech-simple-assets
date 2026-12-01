@@ -63,6 +63,8 @@ takes the next 18:00 slot.
 | 2026-11-29 | Run of US outages in November (Microsoft, FAA, banks, Allstate); analysts blame maintenance backlog | — | Analyst opinion, causes partly unconfirmed | **no**: speculation about causes, older than 48 h |
 | 2026-11-30 | No new consumer-tech launch or outage in the last 48 h; November outage roundups only | — | Company statements on earlier outages | **no**: older than 48 h, causes partly preliminary |
 | 2026-11-30 | Spotify Wrapped 2026: date still not confirmed by Spotify (media predict Wed 2 Dec) | When does a song count as a play? | Spotify newsroom has no date yet | **no** for now: no primary-sourced date; revisit if Spotify announces it |
+| 2026-12-01 | Instagram for TV announced for India (Meta, 27 Nov), no date or device list | — | Meta event coverage only | **no**: regional, no date, nothing to explain yet |
+| 2026-12-01 | Spotify Wrapped still not announced by Spotify (expected Wed 2 Dec) | When does a song count as a play? | No Spotify newsroom post yet | **no** for today; if Spotify confirms it, consider for the Thu 3 Dec batch |
 
 ## Ideas
 
