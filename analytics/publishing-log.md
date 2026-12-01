@@ -14,6 +14,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 7 | 007-cold-battery | 2026-11-28 21:49 | 18050868683684341 | https://www.instagram.com/reel/DgTJqSrBXv9/ | 39.6 s | Sat / 18:00 slot (live 21:49: worker restarted right after the URL check) | question + twist | save | phone battery in the cold | none | 2 |
 | 8 | 011-flight-tracking | 2026-11-29 18:53 | 18118261706597369 | https://www.instagram.com/reel/DgVaTbsOfqW/ | 36.9 s | Sun / 18:00 slot (live 18:53: worker restart right after the URL check) | question + twist | save | flight tracking / ADS-B (Thanksgiving return travel) | none | 2 |
 | 9 | 009-package-tracking | 2026-11-30 18:18 | 18004659261042231 | https://www.instagram.com/reel/DgX7BUPz48f/ | 40.8 s | Mon / 18:00 slot (Cyber Monday; live 18:18, first run with the allow rule) | question + twist | question | package tracking / barcode scans | none | 2 |
+| 10 | 010-login-codes | 2026-12-01 18:01 | 17969576144978950 | https://www.instagram.com/reel/Dgad8F3Bzr6/ | 42.5 s | Tue / 18:00 slot (on time; publish call timed out after 60 s, Reel appeared at 18:01, no retry) | question + twist | send | login codes / TOTP | none | 2 |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
@@ -30,3 +31,4 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 007-cold-battery | 2026-11-28 18:00 | QkpHe9ixTRM | https://www.youtube.com/shorts/QkpHe9ixTRM | owner, scheduled | Live on time; Instagram followed at 21:49 (worker restart) |
 | 011-flight-tracking | 2026-11-29 18:00 | fedikT97hWk | https://www.youtube.com/shorts/fedikT97hWk | owner, scheduled | Live on time; Instagram followed at 18:53 (worker restart) |
 | 009-package-tracking | 2026-11-30 18:00 | sFs6Wxvsso0 | https://www.youtube.com/shorts/sFs6Wxvsso0 | owner, scheduled | Live on time; Instagram 18:18 |
+| 010-login-codes | — | — | — | missing at 18:04 | Not on the channel's Shorts page or in the feed at 18:04; owner asked to check YouTube Studio |

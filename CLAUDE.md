@@ -1,6 +1,6 @@
 # tech.simple.explained — Workflow
 
-**Version:** v1.6 · **Last updated:** 2026-11-30
+**Version:** v1.6 · **Last updated:** 2026-12-01
 
 This file is the single source of truth for how we run the channel. Every
 Claude session reads it first and follows it. The owner has delegated content
@@ -567,3 +567,7 @@ analytics/                publishing log, metrics.csv, followers.csv,
   prompt (the owner still had to tap "allow once" for Reel 009). The owner
   set the Windsor connector's tool permissions to "Always allow" on
   claude.ai; from 2026-12-01 the publish should run without any tap.
+- **2026-12-01 · v1.6:** Reel 010: first publish with the connector set to
+  "Always allow": Instagram live at 18:01, on time, no tap needed. The call
+  timed out after 60 s; the media list showed the Reel 2 min later, so no
+  retry (rule in section 4 worked).
