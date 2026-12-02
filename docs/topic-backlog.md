@@ -65,6 +65,8 @@ takes the next 18:00 slot.
 | 2026-11-30 | Spotify Wrapped 2026: date still not confirmed by Spotify (media predict Wed 2 Dec) | When does a song count as a play? | Spotify newsroom has no date yet | **no** for now: no primary-sourced date; revisit if Spotify announces it |
 | 2026-12-01 | Instagram for TV announced for India (Meta, 27 Nov), no date or device list | — | Meta event coverage only | **no**: regional, no date, nothing to explain yet |
 | 2026-12-01 | Spotify Wrapped still not announced by Spotify (expected Wed 2 Dec) | When does a song count as a play? | No Spotify newsroom post yet | **no** for today; if Spotify confirms it, consider for the Thu 3 Dec batch |
+| 2026-12-02 | Spotify Wrapped 2026 expected today (Spotify teased "drops soon" on X, no date) | When does a song count as a play? | Spotify newsroom (launch), Spotify for Artists help (when a stream is counted) | **watch**: if Spotify has launched it by the Thu 3 Dec batch, produce it first for Thu 3 Dec 18:00 and move 012 (Bluetooth trackers) to Tue 8 Dec (only one YouTube Short to move); no logos, Spotify named in the caption only |
+| 2026-12-02 | Allstate says systems are back; Fortune piece on the November outages | — | Company statement; cause not disclosed | **no**: no confirmed cause, one company |
 
 ## Ideas
 
