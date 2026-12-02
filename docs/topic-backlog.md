@@ -24,7 +24,7 @@ to Fri–Sun slots (T3).
 ## Queue priority
 
 Published: 001 AirDrop, 002 QR code, 003 Tap-to-pay, 004 Wi-Fi in the
-kitchen, 006 Song recognition, 005 Face ID, 007 Cold battery, 011 Flight tracking, 009 Package tracking, 010 Login codes. Ready
+kitchen, 006 Song recognition, 005 Face ID, 007 Cold battery, 011 Flight tracking, 009 Package tracking, 010 Login codes, 008 Noise cancelling. Ready
 and scheduled (see `docs/schedule.md`): 009 Package tracking · 010 Login codes ·
 008 Noise cancelling (moved to Wed 2.12) · 012 Bluetooth trackers · 013 Dark
 mode (batch 2026-11-26).
@@ -76,7 +76,7 @@ takes the next 18:00 slot.
 | 03 | published (Reel 003) | How does tap-to-pay work? | The card has no battery. | The terminal's radio field powers the card; the chip lights up. | NFC at 13.56 MHz, range of a few cm; card powered by the reader's field (ISO/IEC 14443). Phone payments use a token, not the card number. | share |
 | 04 | published (Reel 004) | Why is your Wi-Fi slower in the kitchen? | Your microwave uses almost the same frequency. | Two waves overlap and scramble each other. | Microwave ovens ≈ 2.45 GHz; Wi-Fi 2.4 GHz band 2.400–2.4835 GHz; 5 GHz band unaffected. | share |
 | 05 | published (Reel 005) | How does Face ID work in the dark? | It projects over 30,000 invisible dots onto your face. | A dot grid lands on a face and turns into a 3D mesh. | Apple's figure "more than 30,000 invisible dots"; infrared flood illuminator + dot projector (Apple support docs). | search |
-| 06 | produced (Reel 008) | How do noise-cancelling headphones work? | They add sound to make silence. | A wave and its mirror image cancel into a flat line. | Destructive interference; works best on low, steady frequencies. | search |
+| 06 | published (Reel 008) | How do noise-cancelling headphones work? | They add sound to make silence. | A wave and its mirror image cancel into a flat line. | Destructive interference; works best on low, steady frequencies. | search |
 | 07 | idea | How does Bluetooth not get confused? | It changes channel 1,600 times a second. | A signal hops between 79 channels. | Bluetooth Classic: 79 × 1 MHz channels, 1,600 hops/s. Bluetooth LE differs (40 channels), so say which one. | share |
 | 08 | published (Reel 007) | Why does your phone die faster in the cold? | The battery isn't empty; the charge is stuck. | Lithium ions slow down as if moving through syrup. | Li-ion internal resistance rises and ion mobility drops in the cold; capacity returns once warm. | search |
 | 09 | produced (Reel 016) | How does your phone know where you are… indoors? | GPS satellites don't know you exist; your phone only listens. | Satellites broadcast, the phone times the signals, Wi-Fi helps inside. | GPS is receive-only; a fix needs ≥4 satellites (position + time); indoor fixes use Wi-Fi/cell positioning. | share |
@@ -112,3 +112,4 @@ takes the next 18:00 slot.
 | — | `reels/011-flight-tracking` | published 2026-11-29 | Topical lane (Thanksgiving). Instagram 18:53 (worker restart); YouTube 18:00 (scheduled by owner). |
 | — | `reels/009-package-tracking` | published 2026-11-30 | Topical lane (Cyber Monday). Instagram 18:18; YouTube 18:00 (scheduled by owner). |
 | 14 | `reels/010-login-codes` | published 2026-12-01 | Instagram 18:01 (on time, no prompt). |
+| 06 | `reels/008-noise-cancelling` | published 2026-12-02 | Instagram 18:01. |
