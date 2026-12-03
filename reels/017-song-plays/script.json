@@ -1,0 +1,22 @@
+{
+  "id": "017-song-plays",
+  "title": "When does a song count as a play?",
+  "series": "How it actually works #17",
+  "segments": [
+    {"id": "hook", "text": "When does a song count as a play?", "pause": 0.3},
+    {"id": "twist", "text": "Not when you press play.", "pause": 0.4},
+    {"id": "s1", "text": "For your Spotify Wrapped, a track has to run for more than thirty seconds. Skip it at twenty-nine, and that play never happened.", "pause": 0.4},
+    {"id": "s2", "text": "Every play counts the same. A three-minute song and a ten-minute song each count once, and your top songs are simply the ones you played most often.", "pause": 0.4},
+    {"id": "s3", "text": "And your year ends early. Wrapped only counts from January first to November fifteenth.", "pause": 0.4},
+    {"id": "s4", "text": "Minutes listened is real time. An hour-long podcast at double speed adds just thirty minutes.", "pause": 0.4},
+    {"id": "s5", "text": "White noise adds to your minutes too, but it's left out of your taste.", "pause": 0.3},
+    {"id": "cta", "text": "Send this to the friend who skips every song after twenty seconds.", "pause": 0.1}
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Spotify Newsroom, 2026 Wrapped Explained: How Your Listening Shapes Your Stories (2026-12-02), https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/ : 'To receive a personalized 2026 Wrapped, you'll need to have streamed at least 30 unique tracks for more than 30 seconds each (outside private mode), and listened to at least five unique artists. Your Wrapped is based on your listening from January 1 through November 15, 2026.'; 'We rank Your Top Songs by how many times you streamed each track.'; 'Artists are ranked using weighted streams: when a track has one artist, the stream counts fully toward them; when it has multiple artists, the primary artist receives more weight than the others.'; Minutes listened: 'It reflects your actual listening time, not the length of the content. So if you listened to a podcast at 2x speed, only the time you spent listening counts.'; 'Background sounds like white noise count toward your total listening time, too, but we leave them out of stories about your taste.'; 'Listening in a private session or with \"exclude from Taste Profile\" enabled still counts toward your total minutes, but doesn't shape your taste-based stories.'",
+    "Spotify Newsroom, Surprised by Your 2025 Wrapped? Here's a Look at How the Data Comes to Life (2025-12-05), https://newsroom.spotify.com/2025-12-05/wrapped-methodology-explained/ : 'Top Songs are ranked by the total number of listens. For Wrapped, a \"listen\" is counted once a track has been played for more than 30 seconds. One stream is one listen, regardless of whether the song is three minutes or 10 minutes long.'; 'Stream definition: The way a \"stream\" is counted can differ across services. For Wrapped, a play is counted once you've listened for more than 30 seconds.'",
+    "Spotify Newsroom, Here's Everything That Makes 2026 Wrapped Your Most Personal Soundtrack Yet (2026-12-02), https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/ : 'Wrapped is available to Free and Premium users in nearly all markets where Spotify is available.' (launch date of 2026 Wrapped)",
+    "Spotify for Artists help, How your streams are counted, https://support.spotify.com/us/artists/article/how-we-count-streams/ : streams are 'Counted when a listener plays your song for at least 30 seconds' (context only: the Wrapped wording is 'more than 30 seconds', so the Reel never states a rule at exactly 30.0 s; the 29-second example is true under both)"
+  ]
+}
