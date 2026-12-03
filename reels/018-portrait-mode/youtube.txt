@@ -10,4 +10,4 @@ Sources: Google Research blog (Portrait mode on the Pixel 2 and Pixel 2 XL, 2017
 #techexplained #howitworks #photography
 
 VIDEO FILE (jsDelivr, pinned):
-https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@<commit>/reels/018-portrait-mode/video.mp4
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@d91ead1e43f92d592c8cc9d9d9fbf8a13b57994a/reels/018-portrait-mode/video.mp4

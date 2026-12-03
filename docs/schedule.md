@@ -34,9 +34,15 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Sun 2026-12-06 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
 | Mon 2026-12-07 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
 | Tue 2026-12-08 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | moved from Thu 3 Dec (fast lane); owner moves the scheduled Short to Tue 8 Dec |
+| Wed 2026-12-09 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
+| Thu 2026-12-10 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
+| Fri 2026-12-11 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
 
 **Production batches:** Mon and Thu (scheduled task 09:13). Extra batch
 003–005 produced on 2026-11-22 for the switch to daily posting. Next batch:
 006–008 started on 2026-11-22 (owner asked to fill Thu/Sat/Sun now).
 Batch Mon 2026-11-23: 009–010 (only 2: main had room for two more videos;
 pushed after 002's video leaves main at 18:00). Next batch: Thu 2026-11-26.
+Batch Thu 2026-12-03: 018–020 (three fit under the 45 MB limit: 42.4 MB with
+017–020 and 012–016 on main), plus topical 017 the same morning. Next batch:
+Mon 2026-12-07.
