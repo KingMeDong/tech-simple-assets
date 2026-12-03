@@ -67,6 +67,8 @@ takes the next 18:00 slot.
 | 2026-12-01 | Spotify Wrapped still not announced by Spotify (expected Wed 2 Dec) | When does a song count as a play? | No Spotify newsroom post yet | **no** for today; if Spotify confirms it, consider for the Thu 3 Dec batch |
 | 2026-12-02 | Spotify Wrapped 2026 expected today (Spotify teased "drops soon" on X, no date) | When does a song count as a play? | Spotify newsroom (launch), Spotify for Artists help (when a stream is counted) | **watch**: if Spotify has launched it by the Thu 3 Dec batch, produce it first for Thu 3 Dec 18:00 and move 012 (Bluetooth trackers) to Tue 8 Dec (only one YouTube Short to move); no logos, Spotify named in the caption only |
 | 2026-12-02 | Allstate says systems are back; Fortune piece on the November outages | — | Company statement; cause not disclosed | **no**: no confirmed cause, one company |
+| 2026-12-03 | Spotify Wrapped 2026 launched on Wed 2 Dec (Free and Premium, nearly all markets) | When does a song count as a play? | Spotify newsroom 2026-12-02 (launch post and "2026 Wrapped Explained": >30 s per stream, Jan 1 – Nov 15 window, top songs by stream count, weighted artist streams, real minutes); Spotify newsroom 2025-12-05 methodology; Spotify for Artists help (how streams are counted) | **go**: Reel 017 for Thu 3 Dec 18:00; 012 moves to Tue 8 Dec (only one YouTube Short to move). Spotify is named in voice and caption because the rules are Spotify's own (accuracy); plain text only, no logo, no Spotify green, no Wrapped design |
+| 2026-12-03 | Microsoft puts the cost of its 12 Nov Outlook outage at about $500 M (UBS conference, 1 Dec) | — | Executive remarks at an investor conference | **no**: money angle, event three weeks old |
 
 ## Ideas
 
