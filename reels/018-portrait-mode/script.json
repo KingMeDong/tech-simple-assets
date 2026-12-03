@@ -25,7 +25,7 @@
     },
     {
       "id": "s3",
-      "text": "The result is a depth map. Bright is near, dark is far.",
+      "text": "The result is a depth map. White is near, black is far.",
       "pause": 0.4
     },
     {
@@ -40,7 +40,7 @@
     },
     {
       "id": "pay",
-      "text": "That's why hair can look smudged. The depth map has far fewer pixels than the photo, so fine strands are hard to keep sharp.",
+      "text": "That's why stray hairs can get blurred too. The depth map has far fewer pixels than the photo, so fine strands are hard to keep sharp.",
       "pause": 0.2
     }
   ],

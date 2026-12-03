@@ -1,7 +1,7 @@
 // Reel 018 — How portrait mode blurs the background.
 // SCENE(t, T) returns {top, svg, html, glow, noCaptions, topO} for time t.
 // One illustrated "photo" (generic person, trees, city lights at dusk) seen in three ways:
-// the colour photo, its depth map (bright = near, dark = far) and the person mask.
+// the colour photo, its depth map (white = near, black = far) and the person mask.
 // The background layers get blurred in proportion to their distance; the person stays sharp.
 
 const NEAR = C.accent, DEPTH = C.blue, MASK = C.green;
@@ -137,10 +137,10 @@ function focusBox(s = 1, o = 1, color = "#FFD36A") {
 
 // hook frame: the photo's background melts into blur (focus pull). tv < 0 = the end card, leading into t = 0.
 function hookK(tv) { return tv >= 0 ? ease.inOut(prog(tv, 0.1, 1.15)) : 1 - ease.inOut(prog(tv, -1.15, -0.05)); }
-function hookFrame(tv) {
+function hookFrame(tv, { s = 1, dx = 0, fo = 1 } = {}) {
   const k = hookK(tv);
   const fs = tv >= 0 ? 1 + 0.28 * (1 - ease.out(prog(tv, 0, 0.45))) : 1 + 0.28 * ease.inOut(prog(tv, -0.45, 0));
-  return defs(blurSet(k)) + framed(photo("color", k)) + focusBox(fs, 1);
+  return defs(blurSet(k)) + framed(photo("color", k), { s, dx }) + focusBox(fs, fo);
 }
 const QTOP = () => headline(`How does portrait mode<br>${hi("blur the background?")}`, 76);
 
@@ -198,7 +198,7 @@ function magnifier(t, a, grid, smudge) {
 
 function SCENE(t, T) {
   const tw = T.start("twist"), s1 = T.start("s1"), s2 = T.start("s2"), s3 = T.start("s3"), s4 = T.start("s4"),
-    s5 = T.start("s5"), pay = T.start("pay"), lp = T.start("loop");
+    s5 = T.start("s5"), pay = T.start("pay");
 
   // ---------------- Hook ----------------
   if (t < tw) return { top: QTOP(), svg: hookFrame(t), glow: NEAR };
@@ -291,7 +291,7 @@ function SCENE(t, T) {
 
   // ---------------- s3: the depth map ----------------
   if (t < s4) {
-    const dm = T.word("s3", "depth"), br = T.word("s3", "bright"), dk = T.word("s3", "dark");
+    const dm = T.word("s3", "depth"), br = T.word("s3", "white"), dk = T.word("s3", "black");
     const wipe = ease.inOut(prog(t, dm - 0.35, dm + 0.6));
     let svg = defs(blurSet(0), `<clipPath id="wipe"><rect x="-10" y="-10" width="${wipe * FW + 10}" height="${FH + 20}"/></clipPath>`);
     let inner = photo("color", 0) + `<g clip-path="url(#wipe)">${photo("depth", 0)}</g>`;
@@ -300,8 +300,8 @@ function SCENE(t, T) {
     const lg = appear(t, br - 0.3, 0.35, ease.out);
     if (lg > 0) svg += `<g opacity="${clamp(lg)}">${plate(sx(560), sy(420), 270, 78)}<rect x="${sx(580)}" y="${sy(448)}" width="140" height="24" rx="6" fill="url(#leg)" stroke="${C.line}" stroke-width="2"/>` +
       label(sx(580), sy(442), "near", C.ink, 22) + label(sx(720), sy(442), "far", C.muted, 22, "end") + label(sx(735), sy(470), "depth", DEPTH, 24) + `</g>`;
-    svg += tag(sx(HEAD.x), sy(130) - 10, "bright = near", C.ink, 30, appear(t, br - 0.1, 0.3));
-    svg += tag(sx(640), sy(70), "dark = far", C.muted, 30, appear(t, dk - 0.1, 0.3));
+    svg += tag(sx(HEAD.x), sy(130) - 10, "white = near", C.ink, 30, appear(t, br - 0.1, 0.3));
+    svg += tag(sx(640), sy(70), "black = far", C.muted, 30, appear(t, dk - 0.1, 0.3));
     return { top: headline(`The ${hi("depth map", DEPTH)}`, 84), svg, glow: DEPTH };
   }
 
@@ -344,8 +344,8 @@ function SCENE(t, T) {
     return { top: pill("STEP 3", NEAR) + headline(`Blur by ${hi("distance")}`, 84), topO: appear(t, s5, 0.3, ease.out), svg, glow: NEAR };
   }
 
-  // ---------------- Payoff: why hair can look smudged ----------------
-  if (t < lp) {
+  // ---------------- Payoff: why stray hairs can get blurred ----------------
+  if (t < T.narrationEnd) {
     const hairW = T.word("pay", "hair"), px = T.word("pay", "pixels"), fine = T.word("pay", "fine");
     const a = ease.out(prog(t, hairW - 0.3, hairW + 0.3));
     const grid = ease.out(prog(t, px - 0.4, px + 0.2));
@@ -362,18 +362,17 @@ function SCENE(t, T) {
     svg += mg.svg || "";
     svg += tag(MAG.x - 40, MAG.y + MAG.r + 48, "1 block = 1 depth pixel", C.ink, 26, grid);
     svg += tag(MAG.x - 40, MAG.y - MAG.r - 24, "strand < 1 block", NEAR, 26, appear(t, fine - 0.1, 0.3));
-    return { top: headline(`Why ${hi("hair")} can look smudged`, 84), topO: appear(t, pay, 0.3, ease.out), svg, glow: NEAR };
+    return { top: headline(`Why ${hi("hair")} can get blurred`, 84), topO: appear(t, pay, 0.3, ease.out), svg, glow: NEAR };
   }
 
-  // ---------------- Loop line ----------------
-  if (t < T.narrationEnd) {
-    const a = ease.out(prog(t, lp, lp + 0.4));
-    return { top: headline(`No big lens. Just ${hi("depth + math")}`, 84), topO: a, svg: defs(blurSet(1)) + framed(photo("color", 1)) + focusBox(1, a), glow: NEAR };
-  }
-
-  // ---------------- End card: back to the first frame ----------------
+  // ---------------- End card: the photo grows back and un-blurs into the first frame (seamless loop) ----------------
   const tv = t - T.total;
-  return { noCaptions: true, top: QTOP(), topO: ease.out(prog(t, T.narrationEnd, T.narrationEnd + 0.5)), svg: hookFrame(tv), glow: NEAR };
+  const back = ease.inOut(prog(t, T.narrationEnd, T.narrationEnd + 0.45));
+  const mgOut = 1 - ease.out(prog(t, T.narrationEnd, T.narrationEnd + 0.3));
+  const mg = magnifier(t, mgOut, 1, 1);
+  let svg = hookFrame(tv, { s: lerp(0.8, 1, back), dx: lerp(-110, 0, back), fo: ease.out(prog(t, T.narrationEnd + 0.2, T.narrationEnd + 0.6)) });
+  if (mgOut > 0) svg += `<defs>${mg.extra}<filter id="bl_hair" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="6"/></filter></defs>` + mg.svg;
+  return { noCaptions: true, top: QTOP(), topO: ease.out(prog(t, T.narrationEnd, T.narrationEnd + 0.5)), svg, glow: NEAR };
 }
 
 function COVER(T) {
