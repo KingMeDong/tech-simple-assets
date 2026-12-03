@@ -16,6 +16,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 9 | 009-package-tracking | 2026-11-30 18:18 | 18004659261042231 | https://www.instagram.com/reel/DgX7BUPz48f/ | 40.8 s | Mon / 18:00 slot (Cyber Monday; live 18:18, first run with the allow rule) | question + twist | question | package tracking / barcode scans | none | 2 |
 | 10 | 010-login-codes | 2026-12-01 18:01 | 17969576144978950 | https://www.instagram.com/reel/Dgad8F3Bzr6/ | 42.5 s | Tue / 18:00 slot (on time; publish call timed out after 60 s, Reel appeared at 18:01, no retry) | question + twist | send | login codes / TOTP | none | 2 |
 | 11 | 008-noise-cancelling | 2026-12-02 18:01 | 18104961119073648 | https://www.instagram.com/reel/DgdCumXFq1I/ | 42.1 s | Wed / 18:00 slot (on time; call timed out after 60 s, Reel appeared at 18:01, no retry) | question + twist | loop (video) + send (caption) | noise cancelling / anti-noise | none | 2 |
+| 12 | 017-song-plays | 2026-12-03 18:01 | 18101444558412461 | https://www.instagram.com/reel/DgfneBASFAi/ | 37.2 s | Thu / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send | Spotify Wrapped play counting (topical fast lane) | none | 2 |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
@@ -33,3 +34,4 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 011-flight-tracking | 2026-11-29 18:00 | fedikT97hWk | https://www.youtube.com/shorts/fedikT97hWk | owner, scheduled | Live on time; Instagram followed at 18:53 (worker restart) |
 | 009-package-tracking | 2026-11-30 18:00 | sFs6Wxvsso0 | https://www.youtube.com/shorts/sFs6Wxvsso0 | owner, scheduled | Live on time; Instagram 18:18 |
 | 010-login-codes | 2026-12-02 18:00 | anU5H7epdw8 | https://www.youtube.com/shorts/anU5H7epdw8 | owner, scheduled | Went live one day after its Instagram slot (scheduled for 2 Dec instead of 1 Dec) |
+| 008-noise-cancelling | 2026-12-03 18:00 | Js_zOwdWr9k | https://www.youtube.com/shorts/Js_zOwdWr9k | owner, scheduled | Went live one day after its Instagram slot (2 Dec); the owner's schedule is still shifted by one day. 017 (Spotify Wrapped) was not live on YouTube at 18:02 |

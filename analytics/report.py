@@ -105,7 +105,7 @@ def table(label):
             continue
         r = log[m["reel"]]
         out.append({"reel": m["reel"], "log": r, "k": kpis(m, r["length_s"]), "pulled": m["pulled_at_utc"]})
-    out.sort(key=lambda x: x["reel"])
+    out.sort(key=lambda x: (x["pulled"], x["reel"]))  # publish order, not Reel number
     return out
 
 
