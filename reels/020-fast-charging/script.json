@@ -1,0 +1,62 @@
+{
+  "id": "020-fast-charging",
+  "title": "How does fast charging know how much power to send?",
+  "series": "How it actually works #20",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "How does fast charging know how much power to send?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Your charger and your phone talk before the power flows.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: plug in, and the charger only gives five volts. That's the safe default.",
+      "pause": 0.4
+    },
+    {
+      "id": "s2",
+      "text": "Step two: over a separate signal wire in the USB-C cable, the charger sends its menu. Five, nine, fifteen, or twenty volts.",
+      "pause": 0.4
+    },
+    {
+      "id": "s3",
+      "text": "Step three: the phone picks one. Nine volts, please. The charger says OK, and only then does the voltage go up.",
+      "pause": 0.4
+    },
+    {
+      "id": "watts",
+      "text": "Nine volts at three amps is twenty-seven watts. At five volts, the same current gives just fifteen.",
+      "pause": 0.4
+    },
+    {
+      "id": "cable",
+      "text": "Even the cable has a say. Before offering more than three amps, the charger asks the cable what it can handle.",
+      "pause": 0.4
+    },
+    {
+      "id": "nopd",
+      "text": "Without a handshake, it stays at five volts. Safe, but slower.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Save this for your next charger.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.05,
+  "sources": [
+    "USB-IF, USB Power Delivery Specification Revision 3.3, Version 1.0 (October 2026), https://www.usb.org/document-library/usb-power-delivery (download https://www.usb.org/sites/default/files/USB_PD_R3.3_V1.0.zip), section 1.4: 'Default Contract – A non-Negotiated power Contract established at the initial connection, as defined in [USB-C], with a default voltage of 5V.'; 'The Source remains in the Default Contract until the Sink disconnects or both ports Negotiate and establish an Explicit Contract.'; 'A Source offers power contracts to a Sink using USB PD messaging, and the Sink requests a Contract, which is then accepted by the Source.'",
+    "USB-IF, USB Power Delivery Specification R3.3 V1.0, section 1.5.1 (General Source-to-Sink Initial Interaction): 'The Source provides a Default Contract at the advertised Rp current at 5V upon connection.'; 'The Source advertises its available power options through its Source Capabilities. These messages define voltage (e.g., 5V, 9V, 15V, 20V) and current levels the Source can supply.'; 'The Sink requests the preferred power option based on its requirements.'; 'The Source accepts the Request to establish the Explicit Contract.'; 'The Source then indicates that it is supplying the agreed power level.'",
+    "USB-IF, USB Power Delivery Specification R3.3 V1.0, sections 1.3.1 and 1.3.2: the Source Port 'is typically associated with devices like chargers, power banks, notebooks, and docks'; the Sink Port 'is typically associated with devices like smartphones, tablets, notebooks, and peripherals that rely on an external power Source to charge'. Section 2.3 (Terms): PHY Layer, 'The Physical Layer responsible for sending and receiving Messages across the USB Type-C CC wire'.",
+    "USB-IF, USB Power Delivery Specification R3.3 V1.0, Table 3.1 (SPR Source Voltages and Minimum Currents based on Port Maximum PDP): for a Port Maximum PDP of '15 < x ≤ 27' W the 5V Fixed current is '3' A and the 9V Fixed current is 'Port Maximum PDP ÷ 9' (= 3 A for a 27 W port). 9 V × 3 A = 27 W; 5 V × 3 A = 15 W.",
+    "USB-IF, USB Power Delivery Specification R3.3 V1.0, section 8.6.1.2.2 (Maximum Voltage and Current Capability): 'Standard USB Type-C cable assemblies are rated for PD voltages higher than vSafe5V and current levels of at least 3A'; 'A Source capable of offering more than 3A Shall discover the Attached cable via the SOP' Discover Identity Command and limit its Source Capabilities based on the maximum current supported by the cable.' Section 1.3.8: 'The Source or Sink communicates with the Cable Plug circuitry to retrieve information about the Attached cable or accessory, such as current-carrying capability'.",
+    "USB-IF, USB Charger (USB Power Delivery), https://www.usb.org/usb-charger-pd: 'Prior to this update, USB PD was limited to 100W using a solution based on 20V using USB Type-C cables rated at 5A.' (context: cable rating matters for higher currents)",
+    "Apple Support, Fast charge your iPhone, https://support.apple.com/en-us/102574: to fast charge an iPhone 15 or later 'You need one of these adapters: ... A comparable third-party USB-C power adapter that supports USB-PD' (context: phone fast charging depends on the USB PD negotiation)"
+  ]
+}

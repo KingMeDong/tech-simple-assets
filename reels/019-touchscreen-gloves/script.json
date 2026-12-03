@@ -1,0 +1,53 @@
+{
+  "id": "019-touchscreen-gloves",
+  "title": "Why doesn't your touchscreen work with gloves on?",
+  "series": "How it actually works #19",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Why doesn't your touchscreen work with gloves on?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Your screen isn't waiting for a push. It's waiting for your finger to steal a little electricity.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: under the glass sits a grid of see-through electrodes. One layer runs across, one runs down.",
+      "pause": 0.4
+    },
+    {
+      "id": "s2",
+      "text": "Step two: a chip sends tiny pulses through one layer and listens on the other, crossing by crossing.",
+      "pause": 0.4
+    },
+    {
+      "id": "s3",
+      "text": "Step three: your finger conducts, so near a crossing it pulls some of that signal away. The chip spots the change, and that row and column tell it where you touched.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "Most gloves don't conduct. They keep your finger just far enough away that the change is too small to count.",
+      "pause": 0.4
+    },
+    {
+      "id": "fix",
+      "text": "Many touchscreen gloves have conductive fibers in the fingertips, so they can do the stealing for you.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Do your gloves work on your phone?",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Microchip Technology, TB3064 'mTouch Projected Capacitive Touch Screen Sensing Theory of Operation' (DS93064A, 2010), https://ww1.microchip.com/downloads/en/DeviceDoc/93064A.pdf: the sensor has 'Two layers, each having a multitude of conductive electrodes arranged parallel to each other', 'The layers are oriented with their electrodes orthogonal to each other'; electrodes 'are often made of Indium Tin Oxide (ITO) for its transparent and conductive properties'; capacitance depends on 'Distance between the plates' and the capacitance of touch on 'Front panel thickness'; mutual capacitance: 'the electrodes on one sensor layer serving as receivers and the electrodes on the opposing sensor layer serving as transmitters'; 'A transmitter electrode on the sensor's top layer is driven with voltage pulses'; 'A finger touch near the node (intersection) of the receiver and transmitter electrodes provides a capacitively coupled ground path, which shunts away some of the transmitter pulse injected current'; 'the finger touch steals some of the pulse injected current from the receiver electrode'; method: 'Repeat steps 2-5 until each top layer electrode has served as a transmitter for a given receiver electrode', 'Compare the measured node change from baseline against a defined touch threshold value'; mutual measurements 'correlate touched X and Y axis electrodes into (X,Y) coordinate pairs'",
+    "Franz Mensch (glove manufacturer), FAQ 'How do touchscreen gloves work?', https://www.franz-mensch.de/en/faq/touchscreen-gloves: 'The capacitive system works with detectors placed under the screen that sense the touch of the finger through electrical conductivity. However, most gloves are made of non-conductive, insulating materials, which means that the touch is not detected.' Touchscreen gloves 'have conductive carbon fibers incorporated into the fingertips. This ensures the necessary conductivity and allows you to operate touchscreens with the gloves.'",
+    "Ejendals (TEGERA gloves), 'How Tegera's touchscreen gloves work', https://ejendals.com/blog/how-tegeras-touchscreen-gloves-work: 'In order to get a touchscreen function on gloves, the glove needs to have conductive material that mimics the skin's own conductivity.' 'When you press your finger or the conductive material of the glove on the screen, the electrons in the electrostatic field present in the screens are affected and this effect generates a button press.' 'In a knitted glove, this touchscreen function can be incorporated in different ways. E.g. by adding conductive material in dipping and/or knitting with conductive fibers in the glove's fingers.'"
+  ]
+}

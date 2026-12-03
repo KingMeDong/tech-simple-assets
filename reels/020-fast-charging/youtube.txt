@@ -1,0 +1,13 @@
+TITLE:
+How does fast charging know how much power to send?
+
+DESCRIPTION:
+How does fast charging know how much power to send?
+Your charger and phone talk first. With USB Power Delivery, the charger starts at a safe 5 V and sends its menu of voltages over a signal wire in the USB-C cable. The phone picks one, the charger says OK, and only then does the voltage rise. Over 3 A? The charger checks the cable first. No handshake: it stays at 5 V.
+Save this for your next charger.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: USB-IF (USB Power Delivery Specification R3.3, USB Charger / USB Power Delivery page), Apple Support (Fast charge your iPhone).
+#techexplained #howitworks #fastcharging
+
+VIDEO FILE (jsDelivr, pinned):
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@<commit>/reels/020-fast-charging/video.mp4

@@ -1,0 +1,13 @@
+TITLE:
+Why doesn't your touchscreen work with gloves on?
+
+DESCRIPTION:
+Why doesn't your touchscreen work with gloves on?
+Your screen isn't waiting for a push. Under the glass sits a grid of see-through electrodes. A chip pulses one layer and listens on the other. Your finger conducts and pulls some of that signal away, so the chip knows where you touched. Most gloves don't conduct, so the change is too small to count. Many touchscreen gloves have conductive fibers in the fingertips.
+Do your gloves work on your phone?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Microchip (TB3064, projected capacitive touch screen sensing), Franz Mensch and Ejendals/TEGERA (how touchscreen gloves work).
+#techexplained #howitworks #touchscreen
+
+VIDEO FILE (jsDelivr, pinned):
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@<commit>/reels/019-touchscreen-gloves/video.mp4

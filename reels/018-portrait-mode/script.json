@@ -1,0 +1,54 @@
+{
+  "id": "018-portrait-mode",
+  "title": "How portrait mode blurs the background",
+  "series": "How it actually works #18",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "How does portrait mode blur the background?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "The blur isn't from the lens. It's computed.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "A phone's lens opening is tiny, so almost everything in the shot comes out sharp.",
+      "pause": 0.4
+    },
+    {
+      "id": "s2",
+      "text": "Step one: measure depth. Two cameras see the scene from slightly different spots, and closer things shift more between the two views. Some phones even split every pixel in half to do it with one lens.",
+      "pause": 0.4
+    },
+    {
+      "id": "s3",
+      "text": "The result is a depth map. Bright is near, dark is far.",
+      "pause": 0.4
+    },
+    {
+      "id": "s4",
+      "text": "Step two: a neural network trained to find people cuts out the person.",
+      "pause": 0.4
+    },
+    {
+      "id": "s5",
+      "text": "Step three: everything else gets blurred, more the farther it is from the subject.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "That's why hair can look smudged. The depth map has far fewer pixels than the photo, so fine strands are hard to keep sharp.",
+      "pause": 0.2
+    }
+  ],
+  "end_card_seconds": 1.2,
+  "sources": [
+    "Google Research blog (Marc Levoy, Yael Pritch, 2017), Portrait mode on the Pixel 2 and Pixel 2 XL smartphones, https://research.google/blog/portrait-mode-on-the-pixel-2-and-pixel-2-xl-smartphones/: 'Unlike SLR cameras, mobile phone cameras have a small, fixed-size aperture, which produces pictures with everything more or less in focus. But if we knew the distance from the camera to points in the scene, we could replace each pixel in the picture with a blur'; 'How can a cell phone estimate the distance to every point in the scene? The most common method is to place two cameras close to one another'; 'this is equivalent to splitting every pixel on the image sensor chip into two smaller side-by-side pixels and reading them from the chip separately'; 'These two viewpoints are less than 1mm apart (roughly the diameter of the lens), but they're different enough to compute stereo and produce a depth map'; 'depth map computed using stereo ... Lighter means closer to the camera'; 'Starting from an HDR+ picture, we next decide which pixels belong to the foreground (typically a person) and which belong to the background ... Instead, we apply machine learning'; 'Our CNN was trained on almost a million pictures of people'; 'features we think belong to the background (black parts of the mask) to be blurred in proportion to how far they are from the in-focus plane, where these distances are taken from the depth map'; 'Whether done using stereo or segmentation, artificially blurring pixels that belong to the background is called ... synthetic background defocusing'; 'This algorithm first performs subpixel-accurate tile-based alignment to produce a low-resolution depth map, then interpolates it to high resolution'; 'Our stereo algorithm may fail on textureless features (like blank walls) ... or repeating textures (like plaid shirts) or horizontal or vertical lines, because the stereo algorithm might match the wrong part of the image, thus triangulating to produce the wrong depth'",
+    "Google Research blog (Rahul Garg, Neal Wadhwa, 2018), Learning to Predict Depth on the Pixel 3 Phones, https://research.google/blog/learning-to-predict-depth-on-the-pixel-3-phones/: 'Portrait Mode on the Pixel smartphones lets you take professional-looking images that draw attention to a subject by blurring the background behind it'; 'Portrait Mode uses a neural network to determine what pixels correspond to people versus the background, and augments this two layer person segmentation mask with depth information derived from the PDAF pixels. This is meant to enable a depth-dependent blur, which is closer to what a professional camera does'; 'PDAF pixels work by capturing two slightly different views of a scene ... we can estimate depth by matching each point in one view with its corresponding point in the other view'",
+    "Apple Developer Documentation, Capturing photos with depth, https://developer.apple.com/documentation/avfoundation/capturing-photos-with-depth: 'Get a depth map with a photo to create effects like the system camera's Portrait mode (on compatible devices)'; 'A depth map is like an image; however, instead of each pixel providing a color, it indicates distance from the camera to that part of the image'; 'Because the two parallel cameras are a small distance apart on the back of the device, similar features found in both images show a parallax shift: objects that are closer to the camera shift by a greater distance between the two images'",
+    "Apple Developer Documentation, AVPortraitEffectsMatte, https://developer.apple.com/documentation/avfoundation/avportraiteffectsmatte: 'Before iOS 11, the iPhone camera software used depth maps to render a shallow depth of field (the bokeh effect) into still images taken in Portrait Mode'; 'These depth maps are low-resolution compared to the full-resolution RGB image ... Fine detail, such as hair, is challenging to preserve faithfully at the resolution of these depth maps'; table: rear dual camera RGB image 4032 x 3024, depth map 768 x 576; 'It's a depth-guided, people-focused segmentation mask generated from a proprietary Apple neural network trained to detect people'"
+  ]
+}
