@@ -3,7 +3,7 @@ How does portrait mode blur the background?
 
 DESCRIPTION:
 How does portrait mode blur the background?
-The blur isn't from the lens: a phone's tiny lens keeps almost everything sharp. Your phone measures depth (two cameras, or every pixel split in half), builds a depth map, finds the person with a neural network, then blurs everything else more the farther it is. That's why hair can look smudged: the depth map has far fewer pixels than the photo.
+The blur isn't from the lens: a phone's tiny lens keeps almost everything sharp. Your phone measures depth (two cameras, or split pixels), builds a depth map, finds the person with a neural network, then blurs everything else more the farther it is. That's why stray hairs can get blurred: the depth map has far fewer pixels than the photo.
 Send this to the friend whose portraits blur their hair.
 Voice: AI text-to-speech. Script written and fact-checked by a human.
 Sources: Google Research blog (Portrait mode on the Pixel 2 and Pixel 2 XL, 2017; Learning to Predict Depth on the Pixel 3 Phones, 2018), Apple Developer Documentation (Capturing photos with depth; AVPortraitEffectsMatte).

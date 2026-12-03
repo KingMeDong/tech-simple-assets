@@ -1,9 +1,9 @@
 # 018 · How does portrait mode blur the background?
 
 **Type:** evergreen (share slot).
-**Length:** 46.9 s (narration 45.7 s, 139 words, about 183 wpm at `LENGTH_SCALE` 1.05).
+**Length:** 43.5 s (narration 42.3 s, about 186 wpm at `LENGTH_SCALE` 1.05).
 **Hook:** topic question + twist ("The blur isn't from the lens. It's computed.").
-**Ending:** seamless loop, no spoken CTA ("No big lens. Just a depth map, and some math." then the end card returns to the first frame). The caption carries a send CTA, as with Reel 015.
+**Ending:** seamless loop, no spoken CTA: the video ends 1.2 s after the payoff, with an end card that brings back the title and un-blurs the photo into the first frame. The caption carries a send CTA, as with Reel 015.
 
 ## Beats
 
@@ -13,11 +13,11 @@
 | twist | The blur isn't from the lens. It's computed. | Lens icon gets a red ✗; a scan line with a pixel grid re-computes the blur; chip icon "f(x)" gets ✓ "software" |
 | s1 | A phone's lens opening is tiny, so almost everything in the shot comes out sharp. | Big camera lens vs. tiny phone lens on a plate; then the photo snaps fully sharp with three ✓ "sharp" tags (person, tree, buildings) |
 | s2 (STEP 1) | Step one: measure depth. Two cameras see the scene from slightly different spots, and closer things shift more between the two views. Some phones even split every pixel in half to do it with one lens. | Camera 1 / camera 2 plate; the photo flips between two views: the person jumps, the far city barely moves ("near: big shift", "far: tiny shift"). Then a panel: pixels split into blue/orange halves "every pixel → 2 halves = 2 views", plus "one lens" |
-| s3 | The result is a depth map. Bright is near, dark is far. | Scan wipe turns the photo into a grayscale depth map; legend "near → far"; tags "bright = near", "dark = far" |
+| s3 | The result is a depth map. White is near, black is far. | Scan wipe turns the photo into a grayscale depth map; legend "near → far"; tags "white = near", "black = far" |
 | s4 (STEP 2) | Step two: a neural network trained to find people cuts out the person. | Depth map fades into a black/white person mask; a pulsing network icon "trained to find people"; a green outline traces the person; tag "person" |
 | s5 (STEP 3) | Step three: everything else gets blurred, more the farther it is from the subject. | The photo peels into three stacked layers: far city (most blur), trees (some blur), subject (sharp); then they collapse back into the finished portrait |
-| pay | That's why hair can look smudged. The depth map has far fewer pixels than the photo, so fine strands are hard to keep sharp. | Photo shrinks left; a magnifier on the stray hair: coarse depth-pixel blocks ("1 block = 1 depth pixel") over thin strands; strands outside the "near" blocks smudge; tag "strand < 1 block" |
-| loop | No big lens. Just a depth map, and some math. | Finished portrait with focus brackets; end card brings back the title and un-blurs the photo into the first frame (seamless loop) |
+| pay | That's why stray hairs can get blurred too. The depth map has far fewer pixels than the photo, so fine strands are hard to keep sharp. | Photo shrinks left; a magnifier on the stray hair: coarse depth-pixel blocks ("1 block = 1 depth pixel") over thin strands; strands outside the "near" blocks smudge; tag "strand < 1 block" |
+| end card | (silent, 1.2 s) | Photo grows back to full size, magnifier shrinks away, title returns, the blur melts away into the first frame (seamless loop) |
 
 Cover: "HOW IT ACTUALLY WORKS #18" pill, "How does portrait mode blur the background?", the photo split down the middle: depth map on the left, finished portrait on the right.
 
@@ -41,3 +41,5 @@ Generic illustration only: no real photo, no real person, no phone UI, no logos.
 
 - A 3-line title at 86 px collides with a frame that starts at y 560; the hook title is two lines at 76 px with a forced break.
 - A magnifier must not cover the detail it magnifies: the photo shrinks and slides left during the payoff so the stray hair stays visible.
+- Piper kept mangling "Bright is near" ("Bright" unheard in 4 of 6 takes) and "hair can look smudged" ("hair comb looks much", "Herakim looks much"). Reworded to "White is near, black is far" and "stray hairs can get blurred too"; the new wording was clean in 3 of 3 takes.
+- A closing line after the payoff ("No big lens. Just a depth map, and some math.") ran 3.5 s, over checklist item 11's 2 s; it was cut, and the silent end card does the loop.
