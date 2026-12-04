@@ -1,13 +1,14 @@
 # tech.simple.explained — Workflow
 
-**Version:** v1.6 · **Last updated:** 2026-12-01
+**Version:** v1.7 · **Last updated:** 2026-12-04
 
 This file is the single source of truth for how we run the channel. Every
-Claude session reads it first and follows it. The owner has delegated content
+Claude and Echo session reads it first and follows it. The owner has delegated content
 and workflow decisions to Claude (2026-11-22). Claude keeps this file current
 and logs every change in the changelog at the bottom. **Since 2026-11-23 the
-owner has also delegated publishing:** Claude publishes finished Reels at the
-agreed slots without per-Reel approval. The owner keeps a veto (hard rule 1).
+owner has also delegated publishing:** Claude publishes finished Instagram Reels at the
+agreed slots without per-Reel approval. Echo is the designated YouTube
+publisher, with the transition and activation described in section 4. The owner keeps a veto (hard rule 1).
 
 Detailed rules, evidence and the pre-publish checklist live in
 [`docs/playbook.md`](docs/playbook.md). This file states the decisions; the
@@ -21,8 +22,8 @@ playbook explains them.
   - Instagram @tech.simple.explained (Professional account, ID `17841480548146890`).
   - YouTube Shorts "tech.simple.explained" (Brand Account channel, ID
     `UCSsTlgx8fGEp-GPJWu8X6CA`, set up 2026-11-23, phone-verified). It gets
-    the same video as Instagram in the same 18:00 slot. Since 2026-11-24 the
-    owner schedules each Short in YouTube Studio (section 4).
+    the same checked video as Instagram at approximately the same time, with
+    18:00 Europe/Berlin as the shared target (section 4).
 - **Concept:** Everyday technology explained simply and excitingly
   (e.g. "How does AirDrop work?").
 - **Goal:** As much reach and engagement as possible (views, likes, shares,
@@ -51,12 +52,16 @@ playbook explains them.
   - Can overrule any decision at any time.
   - Does the tasks that only work in the Instagram app (section 8).
 - **Claude:** Decides topics, scripts, style and workflow. Does research,
-  production, captions, publishing at the agreed slots, analytics and reports.
+  production, captions, Instagram publishing at the agreed slots, analytics
+  and reports. Owns the shared schedule, ready commits and quality gate.
+- **Echo:** Handles YouTube Studio browser uploads, matching metadata, native
+  scheduling and verification once the owner activates the recurring workflow.
+  Does not change topics, production, Instagram publishing or slot order independently.
 
 ## 3. Hard rules
 
 1. **Publish only what passed every check, and respect the owner's veto.**
-   Owner decision 2026-11-23: Claude publishes at the agreed slots without
+   Owner decision 2026-11-23: Claude publishes Instagram at the agreed slots without
    per-Reel approval. A Reel goes live only if the full pre-publish checklist,
    the primary-source fact check and every automated check passed. Otherwise
    Claude holds it and tells the owner. The owner still gets every preview and
@@ -100,45 +105,67 @@ playbook explains them.
   - Not available on our setup: deleting posts, Instagram's music library,
     collaborators on video posts, alt text on Reels, setting the AI label
     (the owner sets it in the app after publishing, section 8).
-- **YouTube access (owner decision 2026-11-24): the owner schedules every
-  Short by hand** in YouTube Studio or the YouTube app (Visibility → Schedule,
-  the Reel's slot at 18:00 German time). Both automatic routes failed: Windsor
-  `upload_video` was rate-limited three times (support ref 54691726), and
-  Zapier `upload_video` returned "429 Too Many Requests" on 2026-11-24.
-  - **YouTube-Plan page:** Claude keeps a private claude.ai artifact with
-    every `ready` Reel: slot, title and description to copy, and the pinned
-    video link (https://claude.ai/artifact/UGMKD4QAbHBTchJMcwLJYn). It is built
-    by `python3 tools/youtube_plan.py <out.html>` from `docs/schedule.md` and
-    each Reel's `youtube.txt` at its ready commit, and republished to the same
-    URL after every batch and every schedule change. Claude tells the owner
-    which Shorts are new.
-  - **The daily run uploads nothing to YouTube.** After the Instagram publish
-    it checks the free public feed
-    (`https://www.youtube.com/feeds/videos.xml?channel_id=UCSsTlgx8fGEp-GPJWu8X6CA`;
-    the channel's Shorts page shows new Shorts sooner) and records the Short's
-    link. If the Short isn't live by about 18:15, it reminds the owner.
-  - **When the slot order changes** (topical fast lane, `hold`, veto), Claude
-    tells the owner exactly which scheduled Shorts to move or delete in
-    YouTube Studio, and republishes the page. A vetoed Reel must also be
-    removed from YouTube's schedule.
-  - **Video URL:** the same jsDelivr URL pinned to the commit in the Reel's
-    `ready` row, never the VIDEO FILE line of `youtube.txt` (for several Reels
-    that line was fixed only after the ready commit). It keeps working after
-    `video.mp4` is deleted from `main`.
-  - **Reading YouTube data:** Windsor's `youtube` connector (account `118382`)
-    reports `views` per video with a 24–48 h delay.
-  - **Title:** the topic question, max 100 characters.
-  - **Description:** the Instagram caption plus a short sources line. It keeps
-    the same AI disclosure.
-  - **"Altered or synthetic content":** answer **No**. There is no real
-    person, no altered real footage and no realistic invented scene; the AI
-    voice is disclosed in the description instead.
-  - **Audience:** "not made for kids". **Category:** Science & Technology.
-  - **Zapier (kept, not used):** `execute_zapier_write_action`, selected_api
-    `YouTubeV4CLIAPI`, action `upload_video`, default connection = our
-    channel. It has a `publish_at` field (needs `privacy_status` "private";
-    Zapier marks it partner-only, untested). Free plan: 100 tasks/month,
-    2 per call. Only use it again if the owner asks.
+- **YouTube access (owner decision 2026-12-04): Echo uses YouTube Studio**
+  in its cloud browser. The owner signs into Google personally. Echo uses the
+  authenticated session, not the owner's password; session expiry or security
+  checks must be reported rather than bypassed. No account credentials,
+  session cookies, private video links or recovery data belong in this repo.
+  - **Transition:** A private upload of Reel 014 at its ready commit was
+    successfully tested on 2026-12-04. Studio recognized it as a 37-second
+    Short, finished processing and reported no copyright issues. It remains
+    private. The existing scheduled Short and the shared plan do not agree;
+    resolve the collision before activating recurring public publishing.
+    Do not treat this documentation update as confirmation of activation.
+  - **Single source of truth:** `docs/schedule.md` is shared by both platforms.
+    Claude owns the planned slot and ready commit; Echo reads the latest
+    revision before each scheduling decision. Use the exact checked media
+    and `youtube.txt` from that commit, not the latest file on main.
+    The target is one matching video per day at 18:00 Europe/Berlin on both
+    platforms. Never schedule a different video or double-post to catch up.
+  - **Upload ahead:** Download the pinned video from GitHub/jsDelivr, verify
+    the expected file and metadata, then upload privately in Studio. First
+    compare the live Studio list (including private, draft and scheduled
+    Shorts) with the current schedule and the publishing log; reuse an
+    existing matching upload where appropriate. Check that the intended
+    channel is selected, the title/description match, the file is processed
+    as a Short, and all checks pass. Only after activation and a matching,
+    uncontested ready/approved slot, use YouTube's native schedule for 18:00
+    Europe/Berlin. Check the exact resulting date, time and visibility.
+  - **Reconciliation:** Before each slot and after any schedule change or
+    owner veto, re-read the plan and compare against Studio. Hold when status
+    is not ready/approved, the commit is missing, there is an existing
+    conflicting scheduled/public Short, or the plan is unclear. Do not
+    delete or modify unrelated videos. Resolve conflicts with the owner;
+    move an existing planned upload only when the agreed new slot is clear,
+    and return a vetoed unpublished upload to private. Preserve the owner's
+    veto up to publication; if a scheduled upload cannot be stopped, notify
+    immediately. Never blindly retry an uncertain upload.
+  - **Verification:** After the slot, compare actual Instagram and YouTube
+    publication, matching Reel ID/title and approximate time; record actual
+    platform links, timestamps and discrepancies in the schedule/log. A
+    public feed check alone cannot establish absence of an existing private
+    or scheduled upload. If one platform fails, report the discrepancy rather
+    than publishing a different Reel. Never claim success on an unverified
+    upload, schedule or publication.
+  - **YouTube-Plan page:** Claude may continue generating the existing plan
+    artifact from the shared schedule and pinned `youtube.txt` as a manual
+    fallback; the owner no longer needs to manually schedule each batch once
+    the new workflow is activated and its operation verified.
+  - **Title:** topic question, max 100 characters. **Description:** exact
+    checked YouTube text, including sources and AI-voice disclosure.
+  - **Altered or synthetic content:** evaluate the actual Studio disclosure
+    questions for the specific video; the existing animated, non-realistic
+    explainer format with generic AI narration uses No for the listed
+    realistic-alteration categories, while the description discloses AI
+    narration. Do not assume that future content qualifies automatically.
+  - **Audience:** not made for kids. **Category:** Science & Technology.
+  - **Fallback:** manual owner scheduling if the browser session expires or
+    upload or checks fail. Windsor and Zapier YouTube uploads stay disabled;
+    previous attempts returned rate-limit errors. A direct YouTube Data API
+    is a potential future alternative, not configured.
+  - **Reading YouTube data:** Windsor's existing read connector can continue
+    to report views; its data may lag 24–48 h. Do not alter analytics or
+    Instagram automation as part of the YouTube handover.
 - **Media hosting:** This repo, branch `main`. Instagram only accepts public URLs.
   - **Publish URLs use jsDelivr, pinned to the commit SHA:**
     `https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@<commit-sha>/reels/<NNN>-<slug>/video.mp4`
@@ -193,14 +220,15 @@ playbook explains them.
 5. **Preview (owner, optional):** Claude sends the video, cover, caption,
    YouTube title and planned slot for information, and republishes the
    YouTube-Plan page (section 4). No answer is needed. The owner can ask for
-   changes or veto with "Stopp <NNN>" until the Reel goes live. The owner
-   schedules the new Shorts in YouTube Studio.
-6. **Publish (Claude):**
+   changes or veto with "Stopp <NNN>" until the Reel goes live. Echo prepares the new Shorts in YouTube Studio after activation;
+   the manual owner workflow remains the fallback until then.
+6. **Publish (Claude: Instagram; Echo: YouTube after activation):**
    - Publish via Windsor at the planned slot, using the jsDelivr URLs, and
      record the `media_id` in the publishing log. Then delete `video.mp4`
      from `main`.
-   - YouTube: the owner has scheduled the same video as a Short for the same
-     slot (section 4). Claude checks that it went live and records the link.
+   - YouTube: Echo checks the shared plan, uploads ahead and schedules the
+     identical Short for the same slot (section 4). Claude and Echo verify
+     actual publication and record the link without racing each other.
    - Publishing covers both platforms, so every preview includes
      `youtube.txt`.
 7. **Track (Claude):** Pull metrics after 72 h and after 7 days.
@@ -287,9 +315,9 @@ playbook explains them.
   as the YouTube banner. Claude can't upload images through the APIs.
 - **Once (done 2026-11-22):** Name field "Tech Simple Explained · How tech
   works" and bio with the AI-narration line, both verified via the API.
-- **After every batch (Mon/Thu, about 10 min):** Schedule the new Shorts in
-  YouTube Studio from the YouTube-Plan page (section 4), each at its slot,
-  18:00 German time. Tick them off on the page.
+- **YouTube fallback only:** If Echo cannot complete the scheduled upload,
+  the owner can schedule it manually from the YouTube-Plan page. Notify Echo
+  to prevent duplication; re-authenticate the cloud browser if required.
 - **After every publish (about 30 s):** Add Meta's in-app "AI info" label to
   the new Reel (playbook A2). Verified on Reel #1: the label can be added to
   Reels published through the API. Claude's daily status message reminds the
@@ -346,7 +374,7 @@ All six are done, so this file is **Workflow v1**.
 - Windsor's YouTube `upload_video` was rejected three times as rate-limited
   (support ticket 54691726); a manual upload worked, so the channel is fine.
 - Zapier `upload_video` returned "429 Too Many Requests" for Reel 003
-  (2026-11-24). Since then the owner schedules YouTube Shorts by hand.
+  (2026-11-24). The owner scheduled Shorts by hand until the 2026-12-04 browser pilot.
 
 ## 10. Repo layout
 
@@ -396,9 +424,9 @@ analytics/                publishing log, metrics.csv, followers.csv,
   back to 5/week if quality or per-Reel numbers drop.
 - **Costs to watch:** Claude usage (each Reel takes substantial compute) and
   Windsor (trial). Zapier costs nothing while it isn't used.
-- **YouTube uploads are manual for now:** the owner schedules each batch in
-  YouTube Studio (about 10 min twice a week per channel). Recurring work stays
-  in Claude's scheduled tasks.
+- **YouTube uploads:** Echo's browser route passed a private test. Recurring
+  public scheduling starts only after the owner confirms the synchronized
+  plan and activation. Claude's existing Instagram tasks remain unchanged.
 
 ---
 
@@ -571,3 +599,8 @@ analytics/                publishing log, metrics.csv, followers.csv,
   "Always allow": Instagram live at 18:01, on time, no tap needed. The call
   timed out after 60 s; the media list showed the Reel 2 min later, so no
   retry (rule in section 4 worked).
+
+- **2026-12-04 · v1.7:** Owner selected Echo's cloud-browser YouTube Studio
+  workflow; private test upload completed and verified. Same-video/same-slot
+  coordination is mandatory. Existing publication collision is unresolved;
+  recurring publishing is not activated yet. No change to Instagram automation.
