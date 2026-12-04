@@ -114,8 +114,9 @@ playbook explains them.
     successfully tested on 2026-12-04. Studio recognized it as a 37-second
     Short, finished processing and reported no copyright issues. It remains
     private. The existing scheduled Short and the shared plan do not agree;
-    resolve the collision before activating recurring public publishing.
-    Do not treat this documentation update as confirmation of activation.
+    resolve the collision before any public scheduling for that slot.
+    The owner activated Echo's daily 17:35 Europe/Berlin job on 2026-12-04;
+    it handles only the current day's video, never a batch of future slots.
   - **Single source of truth:** `docs/schedule.md` is shared by both platforms.
     Claude owns the planned slot and ready commit; Echo reads the latest
     revision before each scheduling decision. Use the exact checked media
@@ -425,8 +426,8 @@ analytics/                publishing log, metrics.csv, followers.csv,
 - **Costs to watch:** Claude usage (each Reel takes substantial compute) and
   Windsor (trial). Zapier costs nothing while it isn't used.
 - **YouTube uploads:** Echo's browser route passed a private test. Recurring
-  public scheduling starts only after the owner confirms the synchronized
-  plan and activation. Claude's existing Instagram tasks remain unchanged.
+  job is active; public scheduling is permitted only for a matching,
+  uncontested current-day slot. Claude's existing Instagram tasks remain unchanged.
 
 ---
 
@@ -603,4 +604,5 @@ analytics/                publishing log, metrics.csv, followers.csv,
 - **2026-12-04 · v1.7:** Owner selected Echo's cloud-browser YouTube Studio
   workflow; private test upload completed and verified. Same-video/same-slot
   coordination is mandatory. Existing publication collision is unresolved;
-  recurring publishing is not activated yet. No change to Instagram automation.
+  the owner then activated the daily 17:35 job, with conflicting slots held.
+  No change to Instagram automation.
