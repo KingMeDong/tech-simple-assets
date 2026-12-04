@@ -7,9 +7,11 @@ Claude keeps this file current.
 approval is needed. A Reel is published at its slot, on Instagram and then
 YouTube, if its row says `ready` (or `approved`) with the commit of the exact
 files that passed every check. The files and captions published are always the
-ones at that commit. YouTube: since 2026-11-24 the owner schedules each
-Short in YouTube Studio for the same slot, from the YouTube-Plan page
-(`CLAUDE.md` section 4); Claude records the link once it is live. The owner gets every preview and can veto with
+ones at that commit. YouTube: Echo is the designated Studio browser publisher once the owner
+activates the reconciled workflow (`CLAUDE.md` section 4). Until then, the
+manual owner workflow is the fallback. Both platforms must publish the
+same ready commit at approximately the same time; the target is 18:00
+Europe/Berlin. Check the actual Studio list before scheduling. The owner gets every preview and can veto with
 "Stopp <NNN>"; Claude then sets the row to `hold`.
 
 **Status values:** `planned` → `in production` → `ready` (or `approved`,
@@ -29,14 +31,16 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Tue 2026-12-01 18:00 | 010-login-codes | evergreen (share) | published 18:01 ([Reel](https://www.instagram.com/reel/Dgad8F3Bzr6/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [anU5H7epdw8](https://www.youtube.com/shorts/anU5H7epdw8) 2 Dec 18:00 (one day late) |
 | Wed 2026-12-02 18:00 | 008-noise-cancelling | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgdCumXFq1I/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [Js_zOwdWr9k](https://www.youtube.com/shorts/Js_zOwdWr9k) 3 Dec 18:00 (one day late) |
 | Thu 2026-12-03 18:00 | 017-song-plays | topical (Spotify Wrapped 2026, launched 2 Dec; fast lane) | published 18:01 ([Reel](https://www.instagram.com/reel/DgfneBASFAi/)) | 2026-12-03, 99611f0 | YouTube: not live at 18:02 (the 3 Dec YouTube slot went to 008) |
-| Fri 2026-12-04 18:00 | 013-dark-mode | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgiMNA4gl6w/)) | 2026-11-26, e8cd92b | YouTube: not live at 18:02 (the 4 Dec YouTube slot went to 012) |
-| Sat 2026-12-05 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
+| Fri 2026-12-04 18:00 | 013-dark-mode | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgiMNA4gl6w/)) | 2026-11-26, e8cd92b | YouTube: not live at 18:02 (the 4 Dec YouTube slot went to 012); Studio shows 013 scheduled for 5 Dec |
+| Sat 2026-12-05 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 | private Echo test upload verified 2026-12-04; not scheduled |
 | Sun 2026-12-06 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
 | Mon 2026-12-07 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
 | Tue 2026-12-08 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | already on YouTube: [Fgat2n6Obbg](https://www.youtube.com/shorts/Fgat2n6Obbg) went live 4 Dec 18:00 |
 | Wed 2026-12-09 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
 | Thu 2026-12-10 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
 | Fri 2026-12-11 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
+
+**Transition note (2026-12-04):** YouTube already has 013 scheduled on 5 Dec, while the shared plan currently calls for 014 on Instagram that day. Reel 014 exists as a private test upload. Before recurring scheduling starts, the owner and publishers must reconcile the slots; do not double-post, skip a veto, or silently change the order. Reel 012 is already public on YouTube and must not be uploaded again.
 
 **Production batches:** Mon and Thu (scheduled task 09:13). Extra batch
 003–005 produced on 2026-11-22 for the switch to daily posting. Next batch:
