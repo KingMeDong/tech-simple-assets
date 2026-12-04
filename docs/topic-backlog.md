@@ -75,6 +75,9 @@ takes the next 18:00 slot.
 | 2026-12-02 | Allstate says systems are back; Fortune piece on the November outages | — | Company statement; cause not disclosed | **no**: no confirmed cause, one company |
 | 2026-12-03 | Spotify Wrapped 2026 launched on Wed 2 Dec (Free and Premium, nearly all markets) | When does a song count as a play? | Spotify newsroom 2026-12-02 (launch post and "2026 Wrapped Explained": >30 s per stream, Jan 1 – Nov 15 window, top songs by stream count, weighted artist streams, real minutes); Spotify newsroom 2025-12-05 methodology; Spotify for Artists help (how streams are counted) | **go**: Reel 017 for Thu 3 Dec 18:00; 012 moves to Tue 8 Dec (only one YouTube Short to move). Spotify is named in voice and caption because the rules are Spotify's own (accuracy); plain text only, no logo, no Spotify green, no Wrapped design |
 | 2026-12-03 | Microsoft puts the cost of its 12 Nov Outlook outage at about $500 M (UBS conference, 1 Dec) | — | Executive remarks at an investor conference | **no**: money angle, event three weeks old |
+| 2026-12-04 | Delta Air Lines technical outage briefly halted flights on Thu 3 Dec | — | Delta gave no cause beyond a technical failure | **no**: cause unconfirmed (no speculation), one company, brand-bashing risk |
+| 2026-12-04 | WhatsApp scheduled messages rolling out globally (reported 25 Nov) | How does a scheduled message send when your phone is off? | Third-party reports only (no WhatsApp help page or blog found yet) | **no**: older than 48 h and no primary source; revisit as an evergreen idea once WhatsApp documents it |
+| 2026-12-04 | First Nvidia RTX Spark mini PCs on sale (Asus, Dell, MSI) | — | Product listings | **no**: niche hardware launch, not something most people use |
 
 ## Ideas
 
