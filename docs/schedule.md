@@ -7,9 +7,9 @@ Claude keeps this file current.
 approval is needed. A Reel is published at its slot, on Instagram and then
 YouTube, if its row says `ready` (or `approved`) with the commit of the exact
 files that passed every check. The files and captions published are always the
-ones at that commit. YouTube: Echo is the designated Studio browser publisher once the owner
-activates the reconciled workflow (`CLAUDE.md` section 4). Until then, the
-manual owner workflow is the fallback. Both platforms must publish the
+ones at that commit. YouTube: Echo is the designated Studio browser publisher via the daily 17:35
+Europe/Berlin job (`CLAUDE.md` section 4); manual owner scheduling remains
+only a fallback. Both platforms must publish the
 same ready commit at approximately the same time; the target is 18:00
 Europe/Berlin. Check the actual Studio list before scheduling. The owner gets every preview and can veto with
 "Stopp <NNN>"; Claude then sets the row to `hold`.
@@ -40,7 +40,7 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Thu 2026-12-10 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
 | Fri 2026-12-11 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
 
-**Transition note (2026-12-04):** YouTube already has 013 scheduled on 5 Dec, while the shared plan currently calls for 014 on Instagram that day. Reel 014 exists as a private test upload. Before recurring scheduling starts, the owner and publishers must reconcile the slots; do not double-post, skip a veto, or silently change the order. Reel 012 is already public on YouTube and must not be uploaded again.
+**Transition note (2026-12-04):** YouTube already has 013 scheduled on 5 Dec, while the shared plan currently calls for 014 on Instagram that day. Reel 014 exists as a private test upload. The daily job is active, but before scheduling this conflicting slot the owner and publishers must reconcile it; do not double-post, skip a veto, or silently change the order. Reel 012 is already public on YouTube and must not be uploaded again.
 
 **Production batches:** Mon and Thu (scheduled task 09:13). Extra batch
 003–005 produced on 2026-11-22 for the switch to daily posting. Next batch:
