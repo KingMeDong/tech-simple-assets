@@ -1,0 +1,21 @@
+{
+  "id": "021-listening-age",
+  "title": "How does Spotify guess your listening age?",
+  "series": "How it actually works #21",
+  "segments": [
+    {"id": "hook", "text": "How does Spotify guess your listening age?", "pause": 0.3},
+    {"id": "twist", "text": "It doesn't just look at how old your songs are. It compares you with people your age.", "pause": 0.4},
+    {"id": "s1", "text": "Step one: it takes the songs you played most this year and checks when each one was released.", "pause": 0.4},
+    {"id": "s2", "text": "Step two: it compares that with what other people your age listen to.", "pause": 0.4},
+    {"id": "s3", "text": "Step three: it finds the five-year span of music you played more than they did, and uses that span to estimate your listening age.", "pause": 0.4},
+    {"id": "why", "text": "The idea behind it: we often feel especially connected to the music from our late teens. It's known as the reminiscence bump.", "pause": 0.4},
+    {"id": "elig", "text": "To get one, your account needs a birth date, and you need at least five songs from the same five-year span.", "pause": 0.4},
+    {"id": "cta", "text": "Send this to the friend whose listening age makes no sense.", "pause": 0.1}
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Spotify Newsroom, 2026 Wrapped Explained: How Your Listening Shapes Your Stories (2026-12-02), https://newsroom.spotify.com/2026-12-02/wrapped-explained-listening-receipts/ : 'Listening Age is based on the idea that we often feel especially connected to music from our late teens, known as the “reminiscence bump.”'; 'We look at the release dates of the songs you played most, then compare your listening with that of other people your age to find the five-year span you listened to more than they did. We use that span to estimate your Listening Age.'",
+    "Spotify Newsroom, 2026 Wrapped Explained (2026-12-02), same URL: 'Back for a second year, Listening Age lets returning listeners see how their result changed from last year, while new listeners can discover theirs for the first time. To be eligible, your account needs a reported date of birth between 1926 and 2010, and you need to have streamed at least five different tracks released within a five-year span.'; 'Your Wrapped is based on your listening from January 1 through November 15, 2026.' (context for 'this year')",
+    "Spotify Newsroom, Spotify 2025 Wrapped user experience (2025-12-03), https://newsroom.spotify.com/2025-12-03/2025-wrapped-user-experience/ : 'Listening Age: This story compares your musical tastes to others’ in your age group, looking at the release years of the tracks you listen to most.'"
+  ]
+}
