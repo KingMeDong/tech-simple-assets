@@ -78,6 +78,9 @@ takes the next 18:00 slot.
 | 2026-12-04 | Delta Air Lines technical outage briefly halted flights on Thu 3 Dec | — | Delta gave no cause beyond a technical failure | **no**: cause unconfirmed (no speculation), one company, brand-bashing risk |
 | 2026-12-04 | WhatsApp scheduled messages rolling out globally (reported 25 Nov) | How does a scheduled message send when your phone is off? | Third-party reports only (no WhatsApp help page or blog found yet) | **no**: older than 48 h and no primary source; revisit as an evergreen idea once WhatsApp documents it |
 | 2026-12-04 | First Nvidia RTX Spark mini PCs on sale (Asus, Dell, MSI) | — | Product listings | **no**: niche hardware launch, not something most people use |
+| 2026-12-05 | Spotify Wrapped 2026 still the most shared tech moment (Audio Twin and Listening Age slides); our Reel 017 reached 1,260 in 24 h (median about 105) | How does Spotify guess your listening age? | Spotify newsroom 2026-12-02 "2026 Wrapped Explained" (release dates of your most-played songs vs. people your age, the five-year span you played more, reminiscence bump, eligibility); Spotify newsroom 2025-12-03 | **go**: Reel 021 for Sat 5 Dec 18:00 (Instagram), queue moves back one day; it also brings Instagram and YouTube back in step from Sun 6 Dec. Same rules as 017 (no logo, no Spotify green, Spotify named in plain text) |
+| 2026-12-05 | Spotify Audio Twin (new Wrapped slide, widely shared) | How does Spotify find your Audio Twin? | Spotify only says it pairs you with a listener in another country who shares a distinctive part of your taste (one central and one standout artist) | **no**: too little primary detail to explain the matching without guessing |
+| 2026-12-05 | No new consumer-tech launch or outage with a primary source in the last 48 h | — | — | **no** |
 
 ## Ideas
 
