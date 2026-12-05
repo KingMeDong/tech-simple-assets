@@ -53,10 +53,11 @@ python3 tools/reel/check.py  reels/001-airdrop             # spec check (must be
   Captions sit at y ≈ 1105–1245.
 
 Build outputs (`build/`) are git-ignored. `video.mp4` and `cover.jpg` are
-committed because Instagram and YouTube fetch them from their public jsDelivr
+committed because Instagram fetches them from their public jsDelivr
 URLs (pinned to a commit). A Reel's `video.mp4` is deleted from `main` once
 it's published.
 
 Per Reel, the folder also holds `outline.md` (beats, facts with sources,
-lessons), `caption.txt`, `youtube.txt` and, where needed, a topic-specific QA
+lessons), `caption.txt` (plus `youtube.txt` up to Reel 021; YouTube is paused
+since 2026-12-05) and, where needed, a topic-specific QA
 script (e.g. `reels/002-qr-code/qa_scan.py`).

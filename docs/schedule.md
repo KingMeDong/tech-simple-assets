@@ -4,44 +4,42 @@ One Reel a day at **18:00 German time** (`CLAUDE.md` sections 1 and 6a).
 Claude keeps this file current.
 
 **Publishing rule (owner decision 2026-11-23, Workflow v1.2):** No per-Reel
-approval is needed. A Reel is published at its slot, on Instagram and then
-YouTube, if its row says `ready` (or `approved`) with the commit of the exact
-files that passed every check. The files and captions published are always the
-ones at that commit. YouTube: Echo is the designated Studio browser publisher via the daily 17:35
-Europe/Berlin job (`CLAUDE.md` section 4); manual owner scheduling remains
-only a fallback. Both platforms must publish the
-same ready commit at approximately the same time; the target is 18:00
-Europe/Berlin. Check the actual Studio list before scheduling. The owner gets every preview and can veto with
-"Stopp <NNN>"; Claude then sets the row to `hold`.
+approval is needed. A Reel is published on Instagram at its slot if its row
+says `ready` (or `approved`) with the commit of the exact files that passed
+every check. The files and captions published are always the ones at that
+commit. The owner gets every preview and can veto with "Stopp <NNN>"; Claude
+then sets the row to `hold`.
+
+**YouTube is paused since 2026-12-05 (owner decision, `CLAUDE.md` v1.8):**
+this schedule is Instagram only. The YouTube Shorts that went live up to
+4 Dec are listed in `analytics/publishing-log.md`.
 
 **Status values:** `planned` → `in production` → `ready` (or `approved`,
 before v1.2) → `published`; or `hold` (failed a check or vetoed).
 
-| Slot (German time) | Reel | Type | Status | Ready/approved (date, commit) | YouTube text (`youtube.txt`) |
-|---|---|---|---|---|---|
-| Sun 2026-11-22 19:09 | 001-airdrop | evergreen | published | 2026-11-22 (pilot) | published 2026-11-23 22:30 by hand ([Short](https://www.youtube.com/shorts/XS9UBGAi0AE)) |
-| Mon 2026-11-23 18:00 | 002-qr-code | evergreen | published 18:29 ([Reel](https://www.instagram.com/reel/DgF6up5AqZy/)) | 2026-11-22, 833a45a (published version; the later fix was not approved in time) | published 2026-11-23 22:39 by hand ([Short](https://www.youtube.com/shorts/TqQAoaGj_9o)) |
-| Tue 2026-11-24 18:00 | 003-tap-to-pay | evergreen (share) | published 18:55 ([Reel](https://www.instagram.com/reel/DgIijNImQZO/)) | 2026-11-24, 81fed83 | YouTube [ozwbZ8jS9Tw](https://www.youtube.com/shorts/ozwbZ8jS9Tw) (by hand; Zapier 429) |
-| Wed 2026-11-25 18:00 | 004-wifi-kitchen | evergreen (share) | published 20:40 ([Reel](https://www.instagram.com/reel/DgLTT_sTOuw/); worker restart) | 2026-11-24, faabf1c (re-voiced at natural pace; content approved 2026-11-22) | YouTube [jHvOvqq6DBU](https://www.youtube.com/shorts/jHvOvqq6DBU) 18:00 (scheduled by owner) |
-| Thu 2026-11-26 18:00 | 006-song-recognition | evergreen (share) | published 19:15 ([Reel](https://www.instagram.com/reel/DgNucHehPgn/); worker restart) | 2026-11-24, faabf1c (re-voiced at natural pace; content approved 2026-11-23) | YouTube [sQO_0xV1_KM](https://www.youtube.com/shorts/sQO_0xV1_KM) 18:00 (scheduled by owner) |
-| Fri 2026-11-27 18:00 | 005-face-id | evergreen (search, T3: Fri–Sun) | published 19:58 ([Reel](https://www.instagram.com/reel/DgQYEehtbFt/); worker restart) | 2026-11-24, faabf1c (re-voiced at natural pace; content approved 2026-11-22) | YouTube [FcJxdHTYgX8](https://www.youtube.com/shorts/FcJxdHTYgX8) 18:00 (scheduled by owner) |
-| Sat 2026-11-28 18:00 | 007-cold-battery | evergreen (search, seasonal) | published 21:49 ([Reel](https://www.instagram.com/reel/DgTJqSrBXv9/); worker restart) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [QkpHe9ixTRM](https://www.youtube.com/shorts/QkpHe9ixTRM) 18:00 (scheduled by owner) |
-| Sun 2026-11-29 18:00 | 011-flight-tracking | topical-seasonal (US Thanksgiving return travel) | published 18:53 ([Reel](https://www.instagram.com/reel/DgVaTbsOfqW/); worker restart) | 2026-11-26, e8cd92b | YouTube [fedikT97hWk](https://www.youtube.com/shorts/fedikT97hWk) 18:00 (scheduled by owner) |
-| Mon 2026-11-30 18:00 | 009-package-tracking | topical-seasonal (Cyber Monday) | published 18:18 ([Reel](https://www.instagram.com/reel/DgX7BUPz48f/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [sFs6Wxvsso0](https://www.youtube.com/shorts/sFs6Wxvsso0) 18:00 (scheduled by owner) |
-| Tue 2026-12-01 18:00 | 010-login-codes | evergreen (share) | published 18:01 ([Reel](https://www.instagram.com/reel/Dgad8F3Bzr6/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [anU5H7epdw8](https://www.youtube.com/shorts/anU5H7epdw8) 2 Dec 18:00 (one day late) |
-| Wed 2026-12-02 18:00 | 008-noise-cancelling | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgdCumXFq1I/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [Js_zOwdWr9k](https://www.youtube.com/shorts/Js_zOwdWr9k) 3 Dec 18:00 (one day late) |
-| Thu 2026-12-03 18:00 | 017-song-plays | topical (Spotify Wrapped 2026, launched 2 Dec; fast lane) | published 18:01 ([Reel](https://www.instagram.com/reel/DgfneBASFAi/)) | 2026-12-03, 99611f0 | YouTube: not live at 18:02 (the 3 Dec YouTube slot went to 008) |
-| Fri 2026-12-04 18:00 | 013-dark-mode | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgiMNA4gl6w/)) | 2026-11-26, e8cd92b | YouTube: not live at 18:02 (the 4 Dec YouTube slot went to 012); Studio shows 013 scheduled for 5 Dec |
-| Sat 2026-12-05 18:00 | 021-listening-age | topical (Spotify Wrapped follow-up to 017; fast lane) | ready | 2026-12-05, a14bef2 | YouTube today: 013 (already scheduled for 5 Dec by the owner; leave it). 021 on YouTube: owner decides (no YouTube slot yet) |
-| Sun 2026-12-06 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 | YouTube: same video 014 (Echo's private upload from 4 Dec can be scheduled for 6 Dec 18:00) |
-| Mon 2026-12-07 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | YouTube: same video 015 |
-| Tue 2026-12-08 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | YouTube: same video 016 |
-| Wed 2026-12-09 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | YouTube already has 012 ([Fgat2n6Obbg](https://www.youtube.com/shorts/Fgat2n6Obbg), 4 Dec): never upload it again. Proposed YouTube video for this slot: 017-song-plays (ready commit 99611f0, never on YouTube). **Waiting for the owner's OK; hold this YouTube slot until then** |
-| Thu 2026-12-10 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 018 |
-| Fri 2026-12-11 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 019 |
-| Sat 2026-12-12 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
-
-**Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; YouTube is proposed to get 017, pending the owner's OK). No double posts, nothing uploaded twice.
+| Slot (German time) | Reel | Type | Status | Ready/approved (date, commit) |
+|---|---|---|---|---|
+| Sun 2026-11-22 19:09 | 001-airdrop | evergreen | published | 2026-11-22 (pilot) |
+| Mon 2026-11-23 18:00 | 002-qr-code | evergreen | published 18:29 ([Reel](https://www.instagram.com/reel/DgF6up5AqZy/)) | 2026-11-22, 833a45a (published version; the later fix was not approved in time) |
+| Tue 2026-11-24 18:00 | 003-tap-to-pay | evergreen (share) | published 18:55 ([Reel](https://www.instagram.com/reel/DgIijNImQZO/)) | 2026-11-24, 81fed83 |
+| Wed 2026-11-25 18:00 | 004-wifi-kitchen | evergreen (share) | published 20:40 ([Reel](https://www.instagram.com/reel/DgLTT_sTOuw/); worker restart) | 2026-11-24, faabf1c (re-voiced at natural pace; content approved 2026-11-22) |
+| Thu 2026-11-26 18:00 | 006-song-recognition | evergreen (share) | published 19:15 ([Reel](https://www.instagram.com/reel/DgNucHehPgn/); worker restart) | 2026-11-24, faabf1c (re-voiced at natural pace; content approved 2026-11-23) |
+| Fri 2026-11-27 18:00 | 005-face-id | evergreen (search, T3: Fri–Sun) | published 19:58 ([Reel](https://www.instagram.com/reel/DgQYEehtbFt/); worker restart) | 2026-11-24, faabf1c (re-voiced at natural pace; content approved 2026-11-22) |
+| Sat 2026-11-28 18:00 | 007-cold-battery | evergreen (search, seasonal) | published 21:49 ([Reel](https://www.instagram.com/reel/DgTJqSrBXv9/); worker restart) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) |
+| Sun 2026-11-29 18:00 | 011-flight-tracking | topical-seasonal (US Thanksgiving return travel) | published 18:53 ([Reel](https://www.instagram.com/reel/DgVaTbsOfqW/); worker restart) | 2026-11-26, e8cd92b |
+| Mon 2026-11-30 18:00 | 009-package-tracking | topical-seasonal (Cyber Monday) | published 18:18 ([Reel](https://www.instagram.com/reel/DgX7BUPz48f/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) |
+| Tue 2026-12-01 18:00 | 010-login-codes | evergreen (share) | published 18:01 ([Reel](https://www.instagram.com/reel/Dgad8F3Bzr6/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) |
+| Wed 2026-12-02 18:00 | 008-noise-cancelling | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgdCumXFq1I/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) |
+| Thu 2026-12-03 18:00 | 017-song-plays | topical (Spotify Wrapped 2026, launched 2 Dec; fast lane) | published 18:01 ([Reel](https://www.instagram.com/reel/DgfneBASFAi/)) | 2026-12-03, 99611f0 |
+| Fri 2026-12-04 18:00 | 013-dark-mode | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgiMNA4gl6w/)) | 2026-11-26, e8cd92b |
+| Sat 2026-12-05 18:00 | 021-listening-age | topical (Spotify Wrapped follow-up to 017; fast lane) | ready | 2026-12-05, a14bef2 |
+| Sun 2026-12-06 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 |
+| Mon 2026-12-07 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 |
+| Tue 2026-12-08 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 |
+| Wed 2026-12-09 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b |
+| Thu 2026-12-10 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 |
+| Fri 2026-12-11 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 |
+| Sat 2026-12-12 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 |
 
 **Production batches:** Mon and Thu (scheduled task 09:13). Extra batch
 003–005 produced on 2026-11-22 for the switch to daily posting. Next batch:
