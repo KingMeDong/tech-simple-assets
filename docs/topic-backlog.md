@@ -44,10 +44,12 @@ Batch Thu 2026-12-03 (ready): 018 Portrait mode (Thu 10.12) · 019
 Touchscreen and gloves (Fri 11.12) · 020 Fast charging (Sat 12.12).
 
 Next (batch Mon 2026-12-07, after the first report, first Reels under
-playbook B1–B4): **#23 "I'm not a robot"** · **#29 Incognito mode** ·
-**#26 Smart speaker listening**. Then (Thu 2026-12-10): #25 Video starts
-blurry · #21 Microwave inside out · #31 Charging stops at 80%. #22 eSIM
-waits (fails the "your" test so far).
+playbook B1–B4; the owner asked for cooler topics on 2026-12-05):
+**#32 TV remote on camera** · **#33 Black screenshot** · **#29 Incognito
+mode**. Then (Thu 2026-12-10): #34 Christmas lights and Wi-Fi (before
+Christmas) · #23 "I'm not a robot" · #26 Smart speaker listening. Later: #25
+Video starts blurry · #21 Microwave inside out · #31 Charging stops at 80%.
+#22 eSIM waits (fails the "your" test so far).
 
 ## Topical lane
 
@@ -125,6 +127,10 @@ takes the next 18:00 slot.
 | 29 | idea ★ | Does incognito mode hide what you browse? | From people using your device, yes. From websites, your school or work network and your internet provider, no. | A browser window with an eye-mask; the history list stays empty, but the request still travels past the router, the provider and the website. | Google Chrome Help on how Incognito works; Mozilla support "Common myths about private browsing"; Apple Safari Private Browsing support page. Factual only, no fear framing. | share |
 | 30 | idea | Do more signal bars mean faster internet? | Bars show signal strength, not speed. | Full bars on a crowded stadium phone, a crawling progress bar; one bar in an empty field, fast. | Needs a primary source that defines what the bars show (phone maker or carrier docs, 3GPP signal measures). Drop it if none is found. | share |
 | 31 | idea ★ | Why does your phone stop charging at 80%? | It's on purpose: it protects the battery. | A battery gauge pauses at 80%, a calendar icon shows the morning alarm, the last 20% fills just before it. | Apple "About Optimized Battery Charging" and iPhone 80% limit; Google Pixel Adaptive Charging and charging limit help pages. Distinct from Reel 020 (how fast charging negotiates power). | search |
+
+| 32 | idea ★ | Why can your phone camera see your TV remote's light? | Your remote flashes a light your eyes can't see; your camera can. Try it now. | A remote pointed at a phone: nothing to the eye, a flashing dot on the camera screen; the spectrum bar shows where human sight ends and the sensor keeps going. | IR LED wavelength (e.g. 940 nm, LED maker datasheet); limit of human vision (CIE); silicon sensor sensitivity into near-infrared (sensor maker data). Say "many remotes" (some use Bluetooth or radio and show nothing) and "many cameras filter most infrared, so try another camera" only with a source. | share |
+| 33 | idea ★ | Why does your screenshot of a movie come out black? | Your phone isn't broken: the app tells it to hide the screen. | A screenshot flash, then a black rectangle where the film was while the rest of the screen is captured normally. | Android developer docs `FLAG_SECURE` (window content kept out of screenshots and non-secure displays); Apple docs only for what they state about protected (DRM) video and screen capture. Name no streaming app on screen. | share |
+| 34 | idea ★ | Can Christmas lights slow down your Wi-Fi? | The UK telecoms regulator lists them among things that can interfere. | A tree with fairy lights between a router and a laptop; a signal bar flickers; moving the router fixes it. | Ofcom's own press release / Wi-Fi guidance naming fairy lights; keep the size of the effect to what Ofcom states. Different angle from Reel 004 (microwave): household things around the router, plus what to do. Publish before 25 Dec. | share |
 
 ★ = in the queue priority above.
 
