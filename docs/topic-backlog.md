@@ -3,13 +3,16 @@
 Reel ideas for @tech.simple.explained. Claude keeps this list current. The
 owner adds ideas any time, in chat or directly in this file.
 
-**How an idea moves:** `idea` → `outlined` (hook, stakes, 3 steps, payoff) →
+**How an idea moves:** `idea` → `outlined` (hook, stakes, 3 steps or a 3–4 fact chain, payoff) →
 `scripted` (facts verified against primary sources) → `produced` (in
 `reels/<NNN>-<slug>/`) → `published` (logged in `analytics/publishing-log.md`).
 
 **Rules for every idea** (from `docs/playbook.md`):
 - Something people touch every day, opened with the topic question and an
   immediate curiosity twist (G3, workflow section 1).
+- **Since 2026-12-05 (playbook B1–B4):** about the viewer ("your …"), ideally
+  a belief check ("Does X really…?") with a number or rule they can use. A
+  mechanism-only idea waits until it has such an angle.
 - A distinct angle and its own visual idea, never a copy of an earlier Reel (E7).
 - No health-effect or money-advice topics (E6). Other apps' logos never appear
   on screen (E1).
@@ -40,8 +43,11 @@ Topical 2026-12-05: 021 Listening age (Sat 5.12; queue moved back one day).
 Batch Thu 2026-12-03 (ready): 018 Portrait mode (Thu 10.12) · 019
 Touchscreen and gloves (Fri 11.12) · 020 Fast charging (Sat 12.12).
 
-Next (batch Mon 2026-12-07, after the first report): **#23 "I'm not a
-robot"** · **#22 eSIM** · **#25 Video starts blurry**.
+Next (batch Mon 2026-12-07, after the first report, first Reels under
+playbook B1–B4): **#23 "I'm not a robot"** · **#29 Incognito mode** ·
+**#26 Smart speaker listening**. Then (Thu 2026-12-10): #25 Video starts
+blurry · #21 Microwave inside out · #31 Charging stops at 80%. #22 eSIM
+waits (fails the "your" test so far).
 
 ## Topical lane
 
@@ -107,13 +113,18 @@ takes the next 18:00 slot.
 | 18 | produced (Reel 018) | How does portrait mode blur the background? | The blur isn't from the lens. It's computed. | A photo splits into a depth map (near = white, far = black); the far layers blur step by step. | Google AI blog on Pixel portrait mode (dual-pixel depth); Apple docs on depth capture. | share |
 | 19 | idea | How does your phone know it's at your ear? | It shines invisible light at your face. | An infrared beam bounces off a cheek; the screen goes dark; pull away, it wakes. | Proximity sensor principle (IR emitter + detector) from Android sensor docs and a sensor maker's datasheet. | share |
 | 20 | produced (Reel 020) | How does fast charging know how much power to send? | The charger and phone talk before the power flows. | A handshake animation over the USB-C cable: "5 V?" "I can take 9 V", then the power bar jumps. | USB Power Delivery spec / USB-IF (negotiated voltage and current). | search |
-| 21 | idea | Does a microwave cook food from the inside out? | No: it heats the outer few centimetres, then heat travels inward. | Cross-section of a potato: an orange layer near the surface, warmth slowly spreading to the cold centre. | FDA "Microwave oven radiation" page (penetration depth / heating). No health claims. | search |
-| 22 | idea ★ | How does an eSIM work without a SIM card? | Your SIM card was always just a tiny computer. | A SIM card shrinks into a chip on the circuit board; a QR code downloads a profile into it. | GSMA eSIM specifications (SGP.22, remote SIM provisioning). | search |
-| 23 | idea ★ | How does the "I'm not a robot" box know you're human? | The click isn't the test. What you did before it is. | A cursor path: a human's wobbly line vs. a bot's straight jump; the check mark appears. | Google reCAPTCHA developer docs (risk analysis, signals). Keep claims to what Google states. | share |
+| 21 | idea ★ | Does a microwave cook food from the inside out? | No: it heats the outer few centimetres, then heat travels inward. | Cross-section of a potato: an orange layer near the surface, warmth slowly spreading to the cold centre. | FDA "Microwave oven radiation" page (penetration depth / heating). No health claims. | search |
+| 22 | idea (needs a "your" angle) | How does an eSIM work without a SIM card? | Your SIM card was always just a tiny computer. | A SIM card shrinks into a chip on the circuit board; a QR code downloads a profile into it. | GSMA eSIM specifications (SGP.22, remote SIM provisioning). | search |
+| 23 | idea ★ | Does the "I'm not a robot" box just check your click? | No: the click is the least of it. What you did before it counts. | A cursor path: a human's wobbly line vs. a bot's straight jump; the check mark appears. | Google reCAPTCHA developer docs (risk analysis, signals). Keep claims to what Google states. | share |
 | 24 | produced (Reel 014, owner's idea) | How does Ctrl+Z know what you just did? | Your computer doesn't keep old copies of your work; it keeps a list of what you did, and undo plays it backwards. Type something new after undoing, and your redo is gone. | A stack of action cards ("typed 'hello'", "made bold", "deleted line"); each Ctrl+Z pops the top card and reverses it; a new action throws the redo pile in the bin. Generic keyboard and document, no app logos. | Undo/redo stacks and "register the inverse action": Apple UndoManager docs, Microsoft docs; app-specific limits (e.g. a program's documented number of undo steps) only with that program's own docs; say "most apps" where apps differ (some store snapshots). Mention Cmd+Z on Mac. Origin story (Xerox PARC) only with a primary source such as the Computer History Museum. | share |
-| 25 | idea ★ | Why does a video start blurry, then get sharp? | The app isn't loading one video. It keeps switching between copies. | A film strip in several quality ladders; the player jumps up a rung as the connection proves fast enough, drops down in a tunnel. | Adaptive bitrate streaming: Apple HTTP Live Streaming docs and RFC 8216 (variant streams, segments); MPEG-DASH (ISO/IEC 23009-1) overview. Say "many apps"; no app-specific claims without their docs. | share |
-| 26 | idea | How does a smart speaker know you said its name? | It is listening all the time, but only for one word, on the device itself. | A tiny on-device detector scores every short slice of sound; only a match opens the gate to the cloud. | Apple Machine Learning Research "Hey Siri" (on-device detector); Amazon and Google help pages on wake words and what is sent. No privacy speculation beyond what they state. | share |
-| 27 | idea | How does autocorrect know what you meant? | It doesn't read your mind; it weighs which key you probably meant and which word usually comes next. | Fat-finger taps land between keys; probability bubbles pick the likely word. | Google Research / Gboard blog posts (spatial model + language model, federated learning); Apple docs only for what they state. | share |
+| 25 | idea ★ | Why does your video start blurry, then get sharp? | The app isn't loading one video. It keeps switching between copies. | A film strip in several quality ladders; the player jumps up a rung as the connection proves fast enough, drops down in a tunnel. | Adaptive bitrate streaming: Apple HTTP Live Streaming docs and RFC 8216 (variant streams, segments); MPEG-DASH (ISO/IEC 23009-1) overview. Say "many apps"; no app-specific claims without their docs. | share |
+| 26 | idea ★ | Is your smart speaker always listening? | Yes, but only for one word, and on the device itself. | A tiny on-device detector scores every short slice of sound; only a match opens the gate to the cloud. | Apple Machine Learning Research "Hey Siri" (on-device detector); Amazon and Google help pages on wake words and what is sent. No privacy speculation beyond what they state. | share |
+| 27 | idea | Why does autocorrect "fix" words you typed right? | It doesn't read your mind; it weighs which key you probably meant and which word usually comes next. | Fat-finger taps land between keys; probability bubbles pick the likely word. | Google Research / Gboard blog posts (spatial model + language model, federated learning); Apple docs only for what they state. | share |
+
+| 28 | idea | Does closing your apps save battery? | Usually not, and it can cost more. | An app switcher swiped clean; apps freeze in the background, then cold-start again with a battery meter ticking. | Apple support "force an app to close" (only when unresponsive); Android developer docs on cached background processes. Only claims those pages state; no general battery numbers without a primary source. | search |
+| 29 | idea ★ | Does incognito mode hide what you browse? | From people using your device, yes. From websites, your school or work network and your internet provider, no. | A browser window with an eye-mask; the history list stays empty, but the request still travels past the router, the provider and the website. | Google Chrome Help on how Incognito works; Mozilla support "Common myths about private browsing"; Apple Safari Private Browsing support page. Factual only, no fear framing. | share |
+| 30 | idea | Do more signal bars mean faster internet? | Bars show signal strength, not speed. | Full bars on a crowded stadium phone, a crawling progress bar; one bar in an empty field, fast. | Needs a primary source that defines what the bars show (phone maker or carrier docs, 3GPP signal measures). Drop it if none is found. | share |
+| 31 | idea ★ | Why does your phone stop charging at 80%? | It's on purpose: it protects the battery. | A battery gauge pauses at 80%, a calendar icon shows the morning alarm, the last 20% fills just before it. | Apple "About Optimized Battery Charging" and iPhone 80% limit; Google Pixel Adaptive Charging and charging limit help pages. Distinct from Reel 020 (how fast charging negotiates power). | search |
 
 ★ = in the queue priority above.
 

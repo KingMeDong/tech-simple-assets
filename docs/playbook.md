@@ -66,7 +66,7 @@ The length evidence from 2026 lines up. Buffer compared 2.7M Reels against each 
 | V2 | The hook is either the question in viewers' words ("How does AirDrop work without internet?"), a surprising fact, or an expert framing. The payoff is promised by about 3 s. | DATA (usage) + OPN | M | [OpusClip](https://www.opus.pro/research/how-to-make-viral-video), [OpusClip Shorts](https://www.opus.pro/research/how-to-go-viral-youtube-shorts) |
 | V3 | Test a visual-first opener (the object transforms before the first word) against text-led openers. | DATA → inf. | L | [OpusClip](https://www.opus.pro/research/how-to-make-viral-video) |
 | V4 | Default length 35–60 s. Go to 60–90 s when the topic needs it, and 90–150 s only as a test once retention is healthy. Never 180 s or more. | DATA + OFF | H | [Buffer](https://buffer.com/resources/instagram-reels-length/), [Socialinsider](https://www.socialinsider.io/social-media-benchmarks/social-media-video-statistics), [Creators Jan 2025](https://creators.instagram.com/blog/the-latest-with-instagram?) |
-| V5 | Structure: hook 0–2 s → stakes 2–6 s → three numbered steps that build to the most surprising one → a one-sentence payoff → a loop or a CTA of 2 s or less. Give part of the answer early and save the surprising "why" for the end. | OPN | M | [Socialync](https://www.socialync.io/blog/short-form-video-structure-guide-2026), [OpusClip blog](https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention) |
+| V5 | Structure: hook 0–2 s → stakes 2–6 s → either three numbered steps that build to the most surprising one, or a chain of 3–4 surprising facts without step labels (experiment 10, since 2026-12-05) → a one-sentence payoff → a loop or a CTA of 2 s or less. Give part of the answer early and save the surprising "why" for the end. | OPN | M | [Socialync](https://www.socialync.io/blog/short-form-video-structure-guide-2026), [OpusClip blog](https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention) |
 | V6 | A meaningful visual change every 2–4 s (a new element, a zoom, a highlight, a counter). No static frame longer than about 5 s, and no more than about 8 s of speech without a visual change. | OPN | M | [OpusClip blog](https://www.opus.pro/blog/ideal-youtube-shorts-length-format-retention), [Socialync](https://www.socialync.io/blog/short-form-video-structure-guide-2026) |
 | V7 | End on a seamless loop (the last frame runs into the first), or cut within 2 s of the payoff. | OFF (replays) + OPN | M | [SMT Views](https://socialmediatoday.com/news/instagram-updates-metrics-to-focus-creators-on-views/723645/), [Socialync](https://www.socialync.io/blog/short-form-video-structure-guide-2026) |
 | V8 | Every Reel stands alone for a stranger: no "as I said last time", and every term is defined the first time it appears. | OFF | H | [Creators](https://creators.instagram.com/blog/helping-creators-of-all-sizes-break-through) |
@@ -226,7 +226,7 @@ Every Reel must pass all items. Rule IDs point to the evidence above.
 7. At t = 0 there is motion plus hook text, the voice starts immediately, and there is no intro sting or filler opener (V1).
 8. With the sound off, the first 3 s still state the question or claim, and the payoff is promised by about 3 s (V1, V2).
 9. Duration is 35–60 s, or up to 90 s if justified, and never 180 s or more (V4).
-10. There is a meaningful visual change every 2–4 s, no static frame longer than about 5 s, and three numbered steps that build up (V5, V6).
+10. There is a meaningful visual change every 2–4 s, no static frame longer than about 5 s, and either three numbered steps that build up or a chain of 3–4 surprising facts, as the Reel's experiment arm says (V5, V6).
 11. The payoff is a single sentence worth sending, and the Reel ends within 2 s of it with a loop or a micro-CTA of 2 s or less (S1, V7, C5).
 12. A stranger understands the Reel without context: no callbacks, and every term is defined on first use (V8).
 13. Burned-in captions cover 100% of the narration, are in sync and in high contrast, and sit on a separate layer from the headline text (V10).
@@ -240,6 +240,7 @@ Every Reel must pass all items. Rule IDs point to the evidence above.
 21. Publish parameters: `share_to_feed=true`, `cover_url` set, no `trial_params` until eligibility is confirmed, and `user_tags` only for real, relevant accounts (G4).
 22. The slot is 18:00 German time (or the assigned test slot), 24 h after the previous Reel, the Reel is marked `ready` (or `approved`) in `docs/schedule.md` and not vetoed by the owner, and the slot has been checked against any daylight-saving gap (T1–T5).
 23. The publishing log has the Reel's variables (hook type, length, slot, weekday, CTA type, topic, music), and the current follower count has been noted for the follow proxy (M1).
+24. The topic passes the "your" test, the hook checks something viewers believe or do, and the answer gives a concrete number or rule they can use; the hook's claim is true and delivered, never bait (B1–B3, E5).
 
 
 ## Production lessons (Reels 001–010)
@@ -262,6 +263,55 @@ the checklist or the scheduled tasks.
 | L11 | The scheduled-task "dry run" text isn't delivered when a task fires into its own session, so the normal prompt runs. Only test the publish task on a day with no `ready` Reel. | Operations |
 | L12 | jsDelivr refuses repos over 50 MB, so a daily queue of ~10 MB videos broke the hosting. CRF 25 halved the size; `main` holds at most ~8 unpublished videos. | V13, `check.py` |
 
+## What our first breakouts taught us (Reels 013, 017, 021; 2026-12-05)
+
+Every Reel before 017 stopped at or below the first test audience of about
+100 strangers (most at 102–118; 002, 009, 010 and 008 at 14–61). 017 (Spotify Wrapped play counting) and 013 (dark mode) went past it
+to about 1,000–1,300 within the first hours, and 021 (Listening Age) had 276
+after 2.4 h. Almost all of our reach comes from non-followers (we have 2
+followers), and the extra reach arrived within hours, then stopped (017: 1,260
+at 24 h, 1,267 at two days). So the first viewers decide.
+
+| Reel | Reach | Avg watch | Share of video watched | Skipped in first 3 s | Likes ÷ reach |
+|---|---|---|---|---|---|
+| 017 song plays | 1,267 | 18.4 s | 50% | 30% | 2.7% |
+| 013 dark mode | 1,058 | 17.8 s | 43% | 46% | 2.9% |
+| 021 listening age (at 2.4 h) | 276 | 17.2 s | 44% | 25% | 1.4% |
+| 11 earlier Reels (median) | 105 | 6.5 s | 16% | 51% | 0% |
+
+**What the three share and the earlier Reels lack:**
+- They are about the viewer: their own Wrapped, the dark-mode switch on their
+  own phone. The earlier Reels explain how a machine works (barcodes, login
+  codes, noise cancelling), which is interesting but not about the viewer.
+- The question tests something viewers believe or do ("Does dark mode really
+  save battery?", "When does a song count as a play? Not when you press
+  play."), and the answer is a rule or number they can apply (30 seconds;
+  3–9% indoors vs about 40% at full brightness).
+- Two of the three rode a moment everyone was talking about (Spotify Wrapped
+  week, `#spotifywrapped`).
+- 017 and 013 have no "Step one, two, three"; they run as a chain of
+  surprising facts. 021 uses steps and still held viewers, so this is the
+  weakest signal and is tested in experiment 10.
+
+**What did not differ:** slot (010 and 008 also went live at 18:01 and
+flopped), length (37–42 s), look, voice, cover template, CTA type and number
+of hashtags. Why 009, 010 and 008 fell below the usual first test is unclear
+from our data (002 had the slowed voice, L1).
+
+**Rules since 2026-12-05.** Only n = 3, so these are working rules: review
+them in every two-weekly report.
+
+| ID | Rule | Evidence | Conf. |
+|---|---|---|---|
+| B1 | **The "your" test.** Every topic is about something the viewer does, owns or sees right now (a setting on their phone, a result they just got, a daily habit), and the hook can be phrased with "you" or "your". A mechanism-only topic ("How does X work?") waits until it has such an angle. | OWN DATA (n = 3) | L–M |
+| B2 | **Check a belief.** Prefer hooks that test something people assume or do ("Does X really…?", "When does X count?", "Is your X really…?") over a neutral "How does X work?". The twist in the first 3 s says the assumption is wrong or incomplete, and only primary sources may settle it. | OWN DATA (n = 3) | L–M |
+| B3 | **A usable payoff.** The answer contains a concrete number or rule the viewer can check or use today, often on their own phone, and the Reel ends on a takeaway worth sending. | OWN DATA (n = 3) | L–M |
+| B4 | **Topical first.** Moments everyone is talking about this week (annual features like Wrapped, launches, seasonal habits) keep priority through the fast lane (CLAUDE.md 6a). | OWN DATA (2 of 3) | M |
+
+Unchanged: the topic question as the first words and the on-screen title,
+length, look, voice and the hard rules. B2 never turns into bait: the claim
+in the hook must be true and answered in the video (E5).
+
 ## Open questions and experiments
 
 1. **AI label mechanics:** can the in-app AI label be added to a Reel published through the API, and does it show prominently? Check on Reel #1. Then compare disclosure in the caption only with caption plus a 1 s on-screen "AI voice" end tag, measuring skip rate, watch time and comment sentiment.
@@ -273,3 +323,4 @@ the checklist or the scheduled tasks.
 7. **Hashtags:** 0 vs 3, testing Metricool's correlational negative result on our own account.
 8. **Trial Reels threshold:** at 200 followers, attempt one trial publish via Windsor and record the response; repeat at 1,000 if it is refused.
 9. **Follow attribution:** does the 48-hour follower change track shares ÷ reach or views better? If neither does, follows depend on the profile and series more than on single Reels.
+10. **Structure (since 2026-12-05):** three numbered steps (V5) vs a chain of 3–4 surprising facts without step labels (as in 013 and 017), on topics that pass B1–B3. Arms alternate in slot order, at least 6 Reels per arm, measured by average watch time, share of the video watched, skip rate and reach. The arm is logged in the publishing log's hook column (e.g. "question + twist · facts").

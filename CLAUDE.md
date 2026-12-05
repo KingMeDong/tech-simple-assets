@@ -1,6 +1,6 @@
 # tech.simple.explained — Workflow
 
-**Version:** v1.8 · **Last updated:** 2026-12-05
+**Version:** v1.9 · **Last updated:** 2026-12-05
 
 This file is the single source of truth for how we run the channel. Every
 Claude and Echo session reads it first and follows it. The owner has delegated content
@@ -29,6 +29,10 @@ playbook explains them.
     18:00 Europe/Berlin as the shared target (section 4).
 - **Concept:** Everyday technology explained simply and excitingly
   (e.g. "How does AirDrop work?").
+- **Angle (since 2026-12-05, from our first breakouts):** topics about the
+  viewer's own phone, habits and results ("your …"), ideally a check of
+  something they believe, answered with a number or rule they can use;
+  topical moments first (playbook B1–B4).
 - **Goal:** As much reach and engagement as possible (views, likes, shares,
   saves, follows). Decisions are data-driven: research plus our own
   analytics. We never post blind.
@@ -216,7 +220,9 @@ playbook explains them.
 ## 6. Per-post workflow
 
 1. **Topic and script (Claude):** Pick the topic from `docs/topic-backlog.md`,
-   based on the playbook and analytics. Write the script and verify every fact against primary sources.
+   based on the playbook (topic rules B1–B4) and analytics. Write the script
+   and verify every fact against primary sources. Structure follows the
+   Reel's arm in playbook experiment 10 (steps or fact chain).
 2. **Production (Claude):** Visuals, voiceover, captions, cover, render.
 3. **Quality check (Claude):** Run the playbook's pre-publish checklist and the
    automated spec check.
@@ -618,3 +624,11 @@ analytics/                publishing log, metrics.csv, followers.csv,
   tasks (daily publish, radar, batch) no longer have YouTube steps. A first
   v1.8 draft the same morning paused YouTube altogether by mistake; it was
   reverted.
+- **2026-12-05 · v1.9:** Production adapted to our first breakouts (013
+  dark mode, 017 song plays, 021 listening age: 276–1,267 reach and about
+  45% of the video watched, vs. a median of 105 and 16% before). New topic
+  rules in the playbook (B1 "your" test, B2 check a belief, B3 usable
+  payoff, B4 topical first), checklist item 24, and experiment 10 (three
+  steps vs. a chain of facts). Backlog re-angled; next batch #23, #29, #26.
+  New-angle Reels are slotted between the already produced ones so both
+  kinds alternate. Only n = 3, so the rules are reviewed in every report.
