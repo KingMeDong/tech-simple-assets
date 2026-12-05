@@ -1,6 +1,6 @@
 # tech.simple.explained — Workflow
 
-**Version:** v1.7 · **Last updated:** 2026-12-04
+**Version:** v1.8 · **Last updated:** 2026-12-05
 
 This file is the single source of truth for how we run the channel. Every
 Claude and Echo session reads it first and follows it. The owner has delegated content
@@ -9,6 +9,9 @@ and logs every change in the changelog at the bottom. **Since 2026-11-23 the
 owner has also delegated publishing:** Claude publishes finished Instagram Reels at the
 agreed slots without per-Reel approval. Echo is the designated YouTube
 publisher, with the transition and activation described in section 4. The owner keeps a veto (hard rule 1).
+**Division of work (owner decision 2026-12-05):** Claude makes the Reels and
+publishes them on Instagram. YouTube is entirely Echo's job; Claude does no
+YouTube uploads, checks, plan pages or logging.
 
 Detailed rules, evidence and the pre-publish checklist live in
 [`docs/playbook.md`](docs/playbook.md). This file states the decisions; the
@@ -54,8 +57,10 @@ playbook explains them.
 - **Claude:** Decides topics, scripts, style and workflow. Does research,
   production, captions, Instagram publishing at the agreed slots, analytics
   and reports. Owns the shared schedule, ready commits and quality gate.
-- **Echo:** Handles YouTube Studio browser uploads, matching metadata, native
-  scheduling and verification once the owner activates the recurring workflow.
+  Writes each Reel's `youtube.txt` as part of production, but does no other
+  YouTube work (owner decision 2026-12-05).
+- **Echo:** Owns YouTube: Studio browser uploads, matching metadata, native
+  scheduling, verification and the YouTube links in the schedule and log.
   Does not change topics, production, Instagram publishing or slot order independently.
 
 ## 3. Hard rules
@@ -148,10 +153,9 @@ playbook explains them.
     or scheduled upload. If one platform fails, report the discrepancy rather
     than publishing a different Reel. Never claim success on an unverified
     upload, schedule or publication.
-  - **YouTube-Plan page:** Claude may continue generating the existing plan
-    artifact from the shared schedule and pinned `youtube.txt` as a manual
-    fallback; the owner no longer needs to manually schedule each batch once
-    the new workflow is activated and its operation verified.
+  - **YouTube-Plan page:** retired 2026-12-05 (Claude does no YouTube work).
+    For the manual fallback, the owner uses the ready commit's `youtube.txt`
+    (title, description and pinned video link).
   - **Title:** topic question, max 100 characters. **Description:** exact
     checked YouTube text, including sources and AI-voice disclosure.
   - **Altered or synthetic content:** evaluate the actual Studio disclosure
@@ -218,11 +222,10 @@ playbook explains them.
    automated spec check.
 4. **Upload (Claude):** Push the video and cover to `main` and verify the
    public URLs. Files sitting in the repo are not published yet.
-5. **Preview (owner, optional):** Claude sends the video, cover, caption,
-   YouTube title and planned slot for information, and republishes the
-   YouTube-Plan page (section 4). No answer is needed. The owner can ask for
-   changes or veto with "Stopp <NNN>" until the Reel goes live. Echo prepares the new Shorts in YouTube Studio after activation;
-   the manual owner workflow remains the fallback until then.
+5. **Preview (owner, optional):** Claude sends the video, cover, caption and
+   planned slot for information. No answer is needed. The owner can ask for
+   changes or veto with "Stopp <NNN>" until the Reel goes live. Echo prepares
+   the Shorts in YouTube Studio from the shared schedule (section 4).
 6. **Publish (Claude: Instagram; Echo: YouTube after activation):**
    - Publish via Windsor at the planned slot, using the jsDelivr URLs, and
      record the `media_id` in the publishing log. Then delete `video.mp4`
@@ -230,8 +233,8 @@ playbook explains them.
    - YouTube: Echo checks the shared plan, uploads ahead and schedules the
      identical Short for the same slot (section 4). Claude and Echo verify
      actual publication and record the link without racing each other.
-   - Publishing covers both platforms, so every preview includes
-     `youtube.txt`.
+   - Claude does not check or log YouTube; every Reel still ships with a
+     `youtube.txt` for Echo.
 7. **Track (Claude):** Pull metrics after 72 h and after 7 days.
 
 ## 6a. Production rhythm, queue and topical fast lane
@@ -270,8 +273,7 @@ playbook explains them.
     checks the URLs and publishes **at once, without waiting and without
     ending the turn first**, today's
     Reel on Instagram if `docs/schedule.md` marks it `ready` or `approved` and
-    the owner hasn't vetoed it, then checks that the owner's scheduled Short
-    went live on YouTube. Then it updates the log,
+    the owner hasn't vetoed it. Then it updates the log,
     pulls due 72 h / 7 d metrics and checks the queue.
   - **Morning tech news radar, 07:47:** topical fast lane.
   - **Reel batch production, Mon + Thu 09:13.**
@@ -300,7 +302,8 @@ playbook explains them.
   46% skip rate and 9.9 s average watch time; Reel 002 (slowed voice) had 78%
   and 4.8 s. That's why every queued Reel was re-voiced at the natural pace.
   Treat it as a hint until the 2026-12-07 report.
-- **YouTube metrics:** not yet part of the daily pull (planned, section 9).
+- **YouTube metrics:** not part of Claude's daily pull (YouTube is Echo's
+  area since 2026-12-05).
 - **Trial Reels:** Not used until we have followers. At 200 followers, try one
   trial publish; if it is refused, retry at 1,000.
 
@@ -317,7 +320,7 @@ playbook explains them.
 - **Once (done 2026-11-22):** Name field "Tech Simple Explained · How tech
   works" and bio with the AI-narration line, both verified via the API.
 - **YouTube fallback only:** If Echo cannot complete the scheduled upload,
-  the owner can schedule it manually from the YouTube-Plan page. Notify Echo
+  the owner can schedule it manually from the ready commit's `youtube.txt`. Notify Echo
   to prevent duplication; re-authenticate the cloud browser if required.
 - **After every publish (about 30 s):** Add Meta's in-app "AI info" label to
   the new Reel (playbook A2). Verified on Reel #1: the label can be added to
@@ -428,6 +431,8 @@ analytics/                publishing log, metrics.csv, followers.csv,
 - **YouTube uploads:** Echo's browser route passed a private test. Recurring
   job is active; public scheduling is permitted only for a matching,
   uncontested current-day slot. Claude's existing Instagram tasks remain unchanged.
+- **Division of work (owner, 2026-12-05):** Echo stays on YouTube; Claude
+  concentrates on making Reels and on Instagram.
 
 ---
 
@@ -606,3 +611,10 @@ analytics/                publishing log, metrics.csv, followers.csv,
   coordination is mandatory. Existing publication collision is unresolved;
   the owner then activated the daily 17:35 job, with conflicting slots held.
   No change to Instagram automation.
+- **2026-12-05 · v1.8:** **Owner decision: Echo stays on YouTube; Claude
+  concentrates on making Reels and on Instagram.** Claude still writes each
+  Reel's `youtube.txt` and owns the shared schedule and ready commits, but
+  does no YouTube checks, logging or plan page (retired). The three scheduled
+  tasks (daily publish, radar, batch) no longer have YouTube steps. A first
+  v1.8 draft the same morning paused YouTube altogether by mistake; it was
+  reverted.
