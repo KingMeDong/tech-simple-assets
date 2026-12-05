@@ -6,7 +6,7 @@
     {"id": "hook", "text": "How does Spotify guess your listening age?", "pause": 0.3},
     {"id": "twist", "text": "It doesn't just look at how old your songs are. It compares you with people your age.", "pause": 0.4},
     {"id": "s1", "text": "Step one: it takes the songs you played most this year and checks when each one was released.", "pause": 0.4},
-    {"id": "s2", "text": "Step two: it compares that with what other people your age listen to.", "pause": 0.4},
+    {"id": "s2", "text": "Step two: it compares that with what other people your age play.", "pause": 0.4},
     {"id": "s3", "text": "Step three: it finds the five-year span of music you played more than they did, and uses that span to estimate your listening age.", "pause": 0.4},
     {"id": "why", "text": "The idea behind it: we often feel especially connected to the music from our late teens. It's known as the reminiscence bump.", "pause": 0.4},
     {"id": "elig", "text": "To get one, your account needs a birth date, and you need at least five songs from the same five-year span.", "pause": 0.4},
