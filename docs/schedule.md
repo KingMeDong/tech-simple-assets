@@ -32,15 +32,16 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Wed 2026-12-02 18:00 | 008-noise-cancelling | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgdCumXFq1I/)) | 2026-11-24, b897f00 (re-voiced at natural pace; content approved 2026-11-23) | YouTube [Js_zOwdWr9k](https://www.youtube.com/shorts/Js_zOwdWr9k) 3 Dec 18:00 (one day late) |
 | Thu 2026-12-03 18:00 | 017-song-plays | topical (Spotify Wrapped 2026, launched 2 Dec; fast lane) | published 18:01 ([Reel](https://www.instagram.com/reel/DgfneBASFAi/)) | 2026-12-03, 99611f0 | YouTube: not live at 18:02 (the 3 Dec YouTube slot went to 008) |
 | Fri 2026-12-04 18:00 | 013-dark-mode | evergreen (search) | published 18:01 ([Reel](https://www.instagram.com/reel/DgiMNA4gl6w/)) | 2026-11-26, e8cd92b | YouTube: not live at 18:02 (the 4 Dec YouTube slot went to 012); Studio shows 013 scheduled for 5 Dec |
-| Sat 2026-12-05 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 | private Echo test upload verified 2026-12-04; not scheduled |
-| Sun 2026-12-06 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
-| Mon 2026-12-07 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | new 2026-11-30; owner schedules in YouTube Studio |
-| Tue 2026-12-08 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | already on YouTube: [Fgat2n6Obbg](https://www.youtube.com/shorts/Fgat2n6Obbg) went live 4 Dec 18:00 |
-| Wed 2026-12-09 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
-| Thu 2026-12-10 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
-| Fri 2026-12-11 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | new 2026-12-03; owner schedules in YouTube Studio |
+| Sat 2026-12-05 18:00 | 021-listening-age | topical (Spotify Wrapped follow-up to 017; fast lane) | ready | 2026-12-05, a14bef2 | YouTube today: 013 (already scheduled for 5 Dec by the owner; leave it). 021 on YouTube: owner decides (no YouTube slot yet) |
+| Sun 2026-12-06 18:00 | 014-undo | evergreen (share; owner's idea) | ready | 2026-11-30, 8250809 | YouTube: same video 014 (Echo's private upload from 4 Dec can be scheduled for 6 Dec 18:00) |
+| Mon 2026-12-07 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | YouTube: same video 015 |
+| Tue 2026-12-08 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | YouTube: same video 016 |
+| Wed 2026-12-09 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | YouTube already has 012 ([Fgat2n6Obbg](https://www.youtube.com/shorts/Fgat2n6Obbg), 4 Dec): never upload it again. Proposed YouTube video for this slot: 017-song-plays (ready commit 99611f0, never on YouTube). **Waiting for the owner's OK; hold this YouTube slot until then** |
+| Thu 2026-12-10 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 018 |
+| Fri 2026-12-11 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 019 |
+| Sat 2026-12-12 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
 
-**Transition note (2026-12-04):** YouTube already has 013 scheduled on 5 Dec, while the shared plan currently calls for 014 on Instagram that day. Reel 014 exists as a private test upload. The daily job is active, but before scheduling this conflicting slot the owner and publishers must reconcile it; do not double-post, skip a veto, or silently change the order. Reel 012 is already public on YouTube and must not be uploaded again.
+**Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; YouTube is proposed to get 017, pending the owner's OK). No double posts, nothing uploaded twice.
 
 **Production batches:** Mon and Thu (scheduled task 09:13). Extra batch
 003–005 produced on 2026-11-22 for the switch to daily posting. Next batch:

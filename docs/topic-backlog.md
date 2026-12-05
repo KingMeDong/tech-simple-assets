@@ -35,8 +35,10 @@ charging (Sun 6.12) · 016 Indoor location (Mon 7.12).
 Topical 2026-12-03: 017 Song plays (Spotify Wrapped, Thu 3.12; 012 moved to
 Tue 8.12).
 
-Batch Thu 2026-12-03 (ready): 018 Portrait mode (Wed 9.12) · 019
-Touchscreen and gloves (Thu 10.12) · 020 Fast charging (Fri 11.12).
+Topical 2026-12-05: 021 Listening age (Sat 5.12; queue moved back one day).
+
+Batch Thu 2026-12-03 (ready): 018 Portrait mode (Thu 10.12) · 019
+Touchscreen and gloves (Fri 11.12) · 020 Fast charging (Sat 12.12).
 
 Next (batch Mon 2026-12-07, after the first report): **#23 "I'm not a
 robot"** · **#22 eSIM** · **#25 Video starts blurry**.

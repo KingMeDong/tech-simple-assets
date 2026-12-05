@@ -10,4 +10,4 @@ Sources: Spotify Newsroom (2026 Wrapped Explained; 2025 Wrapped).
 #spotifywrapped #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@<commit>/reels/021-listening-age/video.mp4
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@a14bef213bd422b58c4a69e2eabb82b1c156813a/reels/021-listening-age/video.mp4

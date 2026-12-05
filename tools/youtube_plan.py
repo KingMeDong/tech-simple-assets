@@ -32,6 +32,8 @@ def ready_rows():
         c = [x.strip() for x in ln.strip("|").split("|")]
         if len(c) < 5 or c[3] != "ready":
             continue
+        if len(c) > 5 and "never upload it again" in c[5]:
+            continue  # already public on YouTube (the platforms ran out of step); don't list it twice
         m = re.search(r"\b([0-9a-f]{7,40})\b", c[4])
         d = re.search(r"\d{4}-\d{2}-\d{2}", c[0])
         if m and d:
