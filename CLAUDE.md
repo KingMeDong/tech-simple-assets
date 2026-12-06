@@ -248,6 +248,12 @@ playbook explains them.
 - **Batch production:** Claude produces Reels in two batches a week, on
   **Monday and Thursday** (3–4 Reels each), and sends each batch to the owner
   in one go as a preview (no approval needed; veto possible).
+  - **Analyse first, then produce (owner, 2026-12-06):** every batch starts
+    with the newest data (the two-weekly report on report Mondays, otherwise
+    a check of the 72 h results since the last batch). Its decisions go into
+    the playbook and the backlog first; only then are this batch's topics
+    picked and produced. Topics listed in the backlog in advance are
+    provisional.
 - **Queue:** At least **3 ready Reels** at all times; target 5–7
   (about a week). If it drops below 3, Claude produces an extra batch at once.
   `main` holds at most about 8 unpublished videos (45 MB limit), so a batch
@@ -632,3 +638,8 @@ analytics/                publishing log, metrics.csv, followers.csv,
   steps vs. a chain of facts). Backlog re-angled; next batch #23, #29, #26.
   New-angle Reels are slotted between the already produced ones so both
   kinds alternate. Only n = 3, so the rules are reviewed in every report.
+- **2026-12-06 · v1.9:** Owner: analyse first, then produce. Every batch
+  now starts with the newest data, writes its decisions into the playbook
+  and backlog, and only then picks and produces topics (section 6a; batch
+  task updated). `analytics/report.py` fixed: decimal Reel lengths were read
+  wrongly (39.5 s as 5 s), which inflated "Avg watch %".

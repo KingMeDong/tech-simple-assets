@@ -43,8 +43,9 @@ Topical 2026-12-05: 021 Listening age (Sat 5.12; queue moved back one day).
 Batch Thu 2026-12-03 (ready): 018 Portrait mode (Thu 10.12) · 019
 Touchscreen and gloves (Fri 11.12) · 020 Fast charging (Sat 12.12).
 
-Next (batch Mon 2026-12-07, after the first report, first Reels under
-playbook B1–B4; the owner asked for cooler topics on 2026-12-05):
+Next (batch Mon 2026-12-07, first Reels under playbook B1–B4; the owner
+asked for cooler topics on 2026-12-05; **provisional**: the batch re-picks
+after the report if the data says so):
 **#32 TV remote on camera** · **#33 Black screenshot** · **#29 Incognito
 mode**. Then (Thu 2026-12-10): #34 Christmas lights and Wi-Fi (before
 Christmas) · #23 "I'm not a robot" · #26 Smart speaker listening. Later: #25
