@@ -36,6 +36,8 @@ def load_log():
     lines = (A / "publishing-log.md").read_text().splitlines()
     header = None
     for ln in lines:
+        if header is not None and ln.startswith("## "):
+            break  # only the first table (Instagram); the YouTube table has other columns
         if not ln.startswith("|"):
             continue
         cells = [c.strip() for c in ln.strip("|").split("|")]
@@ -48,7 +50,7 @@ def load_log():
         reel = r.get("Reel", "")
         if not reel:
             continue
-        m = re.search(r"(\d+)\s*s", r.get("Length", ""))
+        m = re.search(r"(\d+(?:\.\d+)?)\s*s\b", r.get("Length", ""))  # decimals: "39.5 s" must not become 5
         r["length_s"] = float(m.group(1)) if m else None
         r["weekday"] = r.get("Weekday / slot", "").split("/")[0].strip()
         rows[reel] = r
