@@ -250,10 +250,13 @@ playbook explains them.
   in one go as a preview (no approval needed; veto possible).
   - **Analyse first, then produce (owner, 2026-12-06):** every batch starts
     with the newest data (the two-weekly report on report Mondays, otherwise
-    a check of the 72 h results since the last batch). Its decisions go into
-    the playbook and the backlog first; only then are this batch's topics
-    picked and produced. Topics listed in the backlog in advance are
-    provisional.
+    a check of the 72 h results since the last batch). It first reviews the
+    effect of the previous decisions (`analytics/decisions.md`: did each one
+    move its metric against its comparison group? keep, adjust, reverse or
+    still open), then makes new decisions, each logged with its expected
+    effect and check date. The decisions go into the playbook and the
+    backlog first; only then are this batch's topics picked and produced.
+    Topics listed in the backlog in advance are provisional.
 - **Queue:** At least **3 ready Reels** at all times; target 5–7
   (about a week). If it drops below 3, Claude produces an extra batch at once.
   `main` holds at most about 8 unpublished videos (45 MB limit), so a batch
@@ -303,6 +306,10 @@ playbook explains them.
   weekday, CTA type, topic, music.
 - **Experiments:** Change one variable at a time, with at least 6 Reels per
   variant, in alternating order. The experiment list is in the playbook.
+- **Decision log:** `analytics/decisions.md` lists every data-driven
+  decision with its expected effect, comparison group and check date, and
+  the result at each review. The publishing log's `Rules` and `Structure`
+  columns mark which Reels were made under which decision.
 - **Reports:** A report every 2 weeks (every second Monday in the batch run,
   first on 2026-12-07). Reliable patterns need roughly 20–30 Reels.
 - **How and when** (details in `analytics/README.md`): a follower snapshot
@@ -408,7 +415,7 @@ reels/<NNN>-<slug>/       per Reel: script.json (text + sources), scene.js,
                           youtube.txt, cover.jpg, video.mp4 (removed from
                           main once published)
 analytics/                publishing log, metrics.csv, followers.csv,
-                          report.py, reports/ (no usernames)
+                          decisions.md, report.py, reports/ (no usernames)
 ```
 
 
@@ -643,3 +650,10 @@ analytics/                publishing log, metrics.csv, followers.csv,
   and backlog, and only then picks and produces topics (section 6a; batch
   task updated). `analytics/report.py` fixed: decimal Reel lengths were read
   wrongly (39.5 s as 5 s), which inflated "Avg watch %".
+- **2026-12-06 · v1.9:** Owner: every analysis also checks the effect of
+  the previous analysis. New decision log `analytics/decisions.md` (open
+  decisions D4 topic rules and D5 structure experiment; D1 natural voice and
+  D3 topical lane closed as keep). The publishing log gets `Rules` and
+  `Structure` columns, and `report.py` compares those groups (reach, share
+  of the video watched, shares, skip rate) and adds a "Review of previous
+  decisions" section.

@@ -1,0 +1,35 @@
+# Decision log
+
+Every production or content decision we take from the data, with the effect
+we expect and how we will check it. Each batch starts by reviewing the open
+decisions here (CLAUDE.md 6a: analyse first, then produce), and only then
+adds new ones. Aggregated numbers only.
+
+**How to use it:**
+- A new decision gets a row: what changes, why, the expected effect as a
+  metric with a direction, the Reels it applies to, the comparison group
+  (ideally Reels published in the same period without the change) and when
+  to check.
+- At every batch, each open decision gets a dated result line with numbers
+  and a verdict: **keep**, **adjust**, **reverse**, or **open** (too few
+  Reels yet; 6 per group before a verdict, CLAUDE.md 7).
+- The `Rules` and `Structure` columns in `publishing-log.md` mark which Reels
+  were made under which decision, so `report.py` can compare the groups.
+
+## Open
+
+| ID | Date | Decision | Why | Expected effect (metric) | Applies to | Compared with | Check |
+|---|---|---|---|---|---|---|---|
+| D4 | 2026-12-05 | Topic rules B1–B4 (playbook): "your" test, check a belief, usable number or rule, topical first | 013, 017 and 021 (about the viewer, belief check, usable numbers) reached 1,058–1,267 with about 45–55% of the video watched; the 11 Reels before them had a median of 105 and 16% | New-rule Reels (`Rules` = B) beat the older Reels shown in the same weeks on 72 h reach and share of the video watched; first goal: median 72 h reach above 105 and watch share above 16% | Reels produced from the batch of Mon 2026-12-07 on | Older ready Reels published in between (015, 016, 012, 018, 019, 020; `Rules` = pre-B), alternating | First look at every batch from Thu 2026-12-10; verdict once each group has 6 Reels (report of Mon 2026-12-21 or the batch after) |
+| D5 | 2026-12-05 | Experiment 10: chain of 3–4 surprising facts vs. three numbered steps | 017 and 013 had no step labels; 021 had steps and also broke out, so the signal is weak | Difference in share of the video watched and skip rate between the arms; no direction assumed | B Reels, alternating arms in slot order | The other arm | Verdict at 6 Reels per arm (late December) |
+
+## Closed
+
+| ID | Date | Decision | Expected effect | Result | Verdict |
+|---|---|---|---|---|---|
+| D1 | 2026-11-24 | Piper at its natural pace (`LENGTH_SCALE` 1.05) instead of the slowed 1.38 | Lower skip rate than 002 (slowed: 73% skipped in the first 3 s) | 72 h skip rate of the natural-pace Reels 003–008: median 51% (n = 9) vs. 73% for 002 (n = 1). Topic and hook differ too, so it is a strong hint, not proof | **keep** |
+| D3 | 2026-12-03 | Topical fast lane for Spotify Wrapped (017, then 021) | Higher reach than evergreen Reels | 017: 1,267 at 72 h (median before: 105); 021: 1,232 at 24 h | **keep** (now rule B4) |
+
+## Result lines
+
+- **2026-12-06:** D4 and D5 opened; no Reels under them yet.

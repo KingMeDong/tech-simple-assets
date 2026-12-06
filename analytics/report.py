@@ -171,14 +171,16 @@ def write_report(label="72h"):
         L.append("")
     L.append("## Variables (experiments)")
     L.append("")
-    for var in ("Hook type", "CTA type", "weekday", "Music"):
+    def med(v, k):
+        return statistics.median([x["k"][k] for x in v if x["k"][k] is not None] or [0])
+    for var in ("Rules", "Structure", "Hook type", "CTA type", "weekday", "Music"):
         groups = {}
         for r in rows:
             groups.setdefault(r["log"].get(var, "?") or "?", []).append(r)
         L.append(f"**{var}:** " + " · ".join(
-            f"{g} (n={len(v)}{'' if len(v) >= MIN_N else ', too few'}): shares/reach "
-            f"{fmt('share_rate', statistics.median([x['k']['share_rate'] for x in v if x['k']['share_rate'] is not None] or [0]))}, "
-            f"skip {fmt('skip_rate', statistics.median([x['k']['skip_rate'] for x in v if x['k']['skip_rate'] is not None] or [0]))}"
+            f"{g} (n={len(v)}{'' if len(v) >= MIN_N else ', too few'}): reach {fmt('reach', med(v, 'reach'))}, "
+            f"watched {fmt('watch_pct', med(v, 'watch_pct'))}, shares/reach {fmt('share_rate', med(v, 'share_rate'))}, "
+            f"skip {fmt('skip_rate', med(v, 'skip_rate'))}"
             for g, v in sorted(groups.items())))
         L.append("")
     fs = followers_series()
@@ -188,7 +190,19 @@ def write_report(label="72h"):
         L.append(f"{fs[0]['date_utc']}: {fs[0]['followers']} → {fs[-1]['date_utc']}: {fs[-1]['followers']} "
                  f"({int(fs[-1]['followers']) - int(fs[0]['followers']):+d}).")
         L.append("")
-    L += ["## Decisions", "", "_Filled in by Claude: what we keep, change or test next, and why._", ""]
+    dp = A / "decisions.md"
+    if dp.exists():
+        txt = dp.read_text()
+        if "## Open" in txt:
+            open_part = txt.split("## Open", 1)[1].split("\n## ", 1)[0].strip()
+            L += ["## Review of previous decisions", "",
+                  "Open decisions from `analytics/decisions.md`. For each: did it have the expected effect? "
+                  "Numbers vs. the comparison group, then a verdict (keep / adjust / reverse / open), "
+                  "also written back to `decisions.md`.", "", open_part, "",
+                  "_Filled in by Claude._", ""]
+    L += ["## Decisions", "", "_Filled in by Claude: what we keep, change or test next, and why. "
+          "Each new decision also goes into `analytics/decisions.md` with its expected effect, "
+          "comparison group and check date._", ""]
     out = A / "reports" / f"{today}.md"
     out.parent.mkdir(exist_ok=True)
     out.write_text("\n".join(L))
