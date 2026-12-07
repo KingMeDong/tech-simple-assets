@@ -36,11 +36,11 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Sat 2026-12-05 18:00 | 021-listening-age | topical (Spotify Wrapped follow-up to 017; fast lane) | published 18:00 ([Reel](https://www.instagram.com/reel/Dgkw-UnKgvC/)) | 2026-12-05, a14bef2 | YouTube today: 013 (already scheduled for 5 Dec by the owner; leave it). 021 on YouTube: for Echo and the owner (no YouTube slot yet) |
 | Sun 2026-12-06 18:00 | 014-undo | evergreen (share; owner's idea) | published 18:00 ([Reel](https://www.instagram.com/reel/DgnVxjpIKGE/)) | 2026-11-30, 8250809 | YouTube: scheduled and verified for 6 Dec 18:00 CET in Studio (014; not yet public) |
 | Mon 2026-12-07 18:00 | 015-wireless-charging | evergreen (search) | ready | 2026-11-30, 8250809 | YouTube: same video 015 |
-| Tue 2026-12-08 18:00 | 022-tv-remote | evergreen, B rules (share; facts arm; question ending) | in production | — | YouTube: same video 022 |
+| Tue 2026-12-08 18:00 | 022-tv-remote | evergreen, B rules (share; facts arm; question ending) | ready | 2026-12-07, a1672af | YouTube: same video 022 |
 | Wed 2026-12-09 18:00 | 016-indoor-location | evergreen (share) | ready | 2026-11-30, 8250809 | YouTube: same video 016 |
-| Thu 2026-12-10 18:00 | 023-black-screenshot | evergreen, B rules (share; steps arm; send ending) | in production | — | YouTube: same video 023 |
+| Thu 2026-12-10 18:00 | 023-black-screenshot | evergreen, B rules (share; steps arm; send ending) | ready | 2026-12-07, a1672af | YouTube: same video 023 |
 | Fri 2026-12-11 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | YouTube already has 012 ([Fgat2n6Obbg](https://www.youtube.com/shorts/Fgat2n6Obbg), 4 Dec): never upload it again. What YouTube gets in this slot is for Echo and the owner (017-song-plays is ready at 99611f0 and not on YouTube yet) |
-| Sat 2026-12-12 18:00 | 024-incognito | evergreen, B rules (share; facts arm; save ending) | in production | — | YouTube: same video 024 |
+| Sat 2026-12-12 18:00 | 024-incognito | evergreen, B rules (share; facts arm; save ending) | ready | 2026-12-07, a1672af | YouTube: same video 024 |
 | Sun 2026-12-13 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 018 |
 | Mon 2026-12-14 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 019 |
 | Tue 2026-12-15 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
