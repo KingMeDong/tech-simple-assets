@@ -298,6 +298,11 @@ flopped), length (37–42 s), look, voice, cover template, CTA type and number
 of hashtags. Why 009, 010 and 008 fell below the usual first test is unclear
 from our data (002 had the slowed voice, L1).
 
+**Update 2026-12-07:** 014 (Ctrl+Z, an older mechanism Reel with steps) went
+live the day after the third breakout and stayed at the first test level (107
+reach, 20% watched, 57% skipped at 15 h). So the account was not simply
+"warmed up": each Reel is judged on its own first viewers. n = 1, a hint.
+
 **Rules since 2026-12-05.** Only n = 3, so these are working rules: review
 them in every two-weekly report.
 

@@ -22,6 +22,7 @@ adds new ones. Aggregated numbers only.
 |---|---|---|---|---|---|---|---|
 | D4 | 2026-12-05 | Topic rules B1–B4 (playbook): "your" test, check a belief, usable number or rule, topical first | 013, 017 and 021 (about the viewer, belief check, usable numbers) reached 1,058–1,267 with about 45–55% of the video watched; the 11 Reels before them had a median of 105 and 16% | New-rule Reels (`Rules` = B) beat the older Reels shown in the same weeks on 72 h reach and share of the video watched; first goal: median 72 h reach above 105 and watch share above 16% | Reels produced from the batch of Mon 2026-12-07 on | Older ready Reels published in between (015, 016, 012, 018, 019, 020; `Rules` = pre-B), alternating | First look at every batch from Thu 2026-12-10; verdict once each group has 6 Reels (report of Mon 2026-12-21 or the batch after) |
 | D5 | 2026-12-05 | Experiment 10: chain of 3–4 surprising facts vs. three numbered steps | 017 and 013 had no step labels; 021 had steps and also broke out, so the signal is weak | Difference in share of the video watched and skip rate between the arms; no direction assumed | B Reels, alternating arms in slot order | The other arm | Verdict at 6 Reels per arm (late December) |
+| D6 | 2026-12-07 | Profile before Reels for follows: the owner uploads the profile picture and pins 017, 021 and 013 to the top of the grid; no follow CTA in the Reels yet | About 3,600 non-followers saw the three breakouts and no one followed (2 → 2); a CTA change inside the Reels would blur D4 | At least 1 new follower per 1,000 non-follower reach (was 0 per 3,600), from `followers.csv` vs. account reach | All Reels from the day the profile is updated | The two weeks before (0 follows) | Report of Mon 2026-12-21; if still 0, test a follow reason inside the Reels as its own experiment after D4 |
 
 ## Closed
 
@@ -33,3 +34,4 @@ adds new ones. Aggregated numbers only.
 ## Result lines
 
 - **2026-12-06:** D4 and D5 opened; no Reels under them yet.
+- **2026-12-07 (report):** D4 open: no B Reel published yet (first: 022 on Tue 8 Dec). Hint in favour: 014 (older mechanism Reel, steps), published right after three breakouts, stayed at 107 reach and 20% watched at 15 h, so the account was not simply "warmed up". D5 open: no B Reels yet. D6 opened (profile before Reels for follows). Daily posting kept (review in CLAUDE.md §11).

@@ -336,6 +336,9 @@ playbook explains them.
   `brand/avatar.png` on Instagram (Edit profile → Change picture) and in
   YouTube Studio → Customization → Branding, plus `brand/youtube-banner.png`
   as the YouTube banner. Claude can't upload images through the APIs.
+- **Pin the best Reels (open, 2026-12-07, decision D6):** pin 017, 021 and
+  013 to the top of the profile grid in the app, so viewers who open the
+  profile see our best work first. Re-pin when a newer Reel beats them.
 - **Once (done 2026-11-22):** Name field "Tech Simple Explained · How tech
   works" and bio with the AI-narration line, both verified via the API.
 - **YouTube fallback only:** If Echo cannot complete the scheduled upload,
@@ -443,8 +446,9 @@ analytics/                publishing log, metrics.csv, followers.csv,
   channel as a 30-day test, and only then more. Money and health niches are
   out (error risk and YouTube's strictness).
 - **Posting frequency:** daily for now (Buffer: 6–9 posts/week gave more reach
-  per post as long as quality held). Review it in the 2026-12-07 report; fall
-  back to 5/week if quality or per-Reel numbers drop.
+  per post as long as quality held). Reviewed in the 2026-12-07 report:
+  **keep daily** (per-Reel reach rose while posting daily). Next review
+  2026-12-21; fall back to 5/week if quality or per-Reel numbers drop.
 - **Costs to watch:** Claude usage (each Reel takes substantial compute) and
   Windsor (trial). Zapier costs nothing while it isn't used.
 - **YouTube uploads:** Echo's browser route passed a private test. Recurring
@@ -657,3 +661,10 @@ analytics/                publishing log, metrics.csv, followers.csv,
   `Structure` columns, and `report.py` compares those groups (reach, share
   of the video watched, shares, skip rate) and adds a "Review of previous
   decisions" section.
+- **2026-12-07 · v1.9:** First two-weekly report (`analytics/reports/2026-12-07.md`).
+  Daily posting kept. D4 and D5 still open (no B Reel published yet); 014,
+  an older mechanism Reel published after three breakouts, stayed at 107
+  reach, a hint that each Reel is judged on its own. New decision D6: about
+  3,600 non-followers saw the breakouts and nobody followed, so the profile
+  comes first (owner uploads the profile picture and pins 017, 021, 013); no
+  follow CTA inside the Reels yet. This batch: #32, #33, #29 as planned.
