@@ -1,0 +1,13 @@
+TITLE:
+Why can your phone camera see your TV remote's light?
+
+DESCRIPTION:
+Why can your phone camera see your TV remote's light?
+Your TV remote talks in infrared: every button press is a code of short flashes, and each flash blinks tens of thousands of times a second. A typical remote shines at about 940 nanometers, but your eyes only see up to about 700. Some phone cameras still pick it up, so the invisible flashes show up on screen. Point your remote at your camera and press a button: if it flashes, your remote is sending.
+Did your camera see it?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: NASA Science (Infrared Waves; Visible Light); Vishay Semiconductors (Data Formats for IR Remote Control; TSAL6200 940 nm IR emitter datasheet).
+#infrared #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

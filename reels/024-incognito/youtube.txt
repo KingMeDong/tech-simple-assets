@@ -1,0 +1,13 @@
+TITLE:
+Does incognito mode hide what you browse?
+
+DESCRIPTION:
+Does incognito mode hide what you browse?
+In Chrome, once you close every Incognito window, it keeps no record of the sites you visited and removes their cookies and site data. Downloads and bookmarks stay. And it doesn't make you invisible: websites and whoever manages your network, like your school, employer or internet provider, may still see your activity.
+Save this for your next incognito tab.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Google Chrome Help (Browse in Incognito mode).
+#incognito #privacy #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

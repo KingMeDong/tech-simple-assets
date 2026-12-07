@@ -1,0 +1,13 @@
+TITLE:
+Why does your screenshot of a movie come out black?
+
+DESCRIPTION:
+Why does your screenshot of a movie come out black?
+Your phone isn't broken. On Android, an app can mark its window as secure with the FLAG_SECURE setting, and Android then keeps that window out of screenshots. Screen recordings and screen sharing by other apps show it blank too. Protected video can add a second lock: secure video decoders keep the picture in protected memory.
+Send this to the friend who thinks their phone is broken.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Android Developers (WindowManager.LayoutParams FLAG_SECURE; Display; MediaProjection; DisplayManager; Screenshot detection).
+#androidtips #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

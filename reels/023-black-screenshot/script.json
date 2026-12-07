@@ -1,0 +1,55 @@
+{
+  "id": "023-black-screenshot",
+  "title": "Why does your screenshot of a movie come out black?",
+  "series": "How it actually works #23",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Why does your screenshot of a movie come out black?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Your phone isn't broken. On Android, the app does it on purpose.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: the app marks the window that shows the film as secure. It takes one line of code.",
+      "pause": 0.4
+    },
+    {
+      "id": "s2",
+      "text": "Step two: you take a screenshot. Android keeps secure windows out of it.",
+      "pause": 0.4
+    },
+    {
+      "id": "s3",
+      "text": "Step three: record or share your screen with an app, and that window stays blank there too.",
+      "pause": 0.4
+    },
+    {
+      "id": "why",
+      "text": "Protected video can have a second lock: the decoder keeps the picture in protected memory.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "So that black screenshot isn't your phone failing. It's the app protecting the picture.",
+      "pause": 0.4
+    },
+    {
+      "id": "cta",
+      "text": "Send this to the friend who thinks their phone is broken.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Android Developers, WindowManager.LayoutParams, https://developer.android.com/reference/android/view/WindowManager.LayoutParams : 'FLAG_SECURE: Window flag: treat the content of the window as secure, preventing it from appearing in screenshots or from being viewed on non-secure displays.'",
+    "Android Developers, Screenshot detection (Android 14 features), https://developer.android.com/about/versions/14/features/screenshot-detection : 'If you don't want the contents of an app's activity to appear in screenshots, or on non-secure displays, set the FLAG_SECURE display flag.' (code sample: activity.getWindow().setFlags(LayoutParams.FLAG_SECURE, LayoutParams.FLAG_SECURE))",
+    "Android Developers, Display, https://developer.android.com/reference/android/view/Display : 'Secure surfaces are used to prevent content rendered into those surfaces by applications from appearing in screenshots or from being viewed on non-secure displays. Protected buffers are used by secure video decoders for a similar purpose. An application creates a window with a secure surface by specifying the WindowManager.LayoutParams.FLAG_SECURE window flag.'; FLAG_SUPPORTS_PROTECTED_BUFFERS: 'Secure (DRM) video decoders may allocate protected graphics buffers to request that a hardware-protected path be provided between the video decoder and the external display sink.'; 'the user may see a blank region on the screen instead of the contents of secure surfaces or protected buffers.'",
+    "Android Developers, MediaProjection, https://developer.android.com/reference/android/media/projection/MediaProjection : 'A token granting applications the ability to capture screen contents and/or record system audio.'; createVirtualDisplay: 'Creates a VirtualDisplay to capture the contents of the screen.'",
+    "Android Developers, DisplayManager, https://developer.android.com/reference/android/hardware/display/DisplayManager : VIRTUAL_DISPLAY_FLAG_SECURE: 'Creating a secure virtual display requires the CAPTURE_SECURE_VIDEO_OUTPUT permission. This permission is reserved for use by system components and is not available to third-party applications. Non-secure virtual displays: When this flag is not set, the virtual display is considered unsecure. The content of secure windows will be blanked if shown on this display.'"
+  ]
+}

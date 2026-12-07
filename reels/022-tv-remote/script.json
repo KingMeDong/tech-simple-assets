@@ -1,0 +1,54 @@
+{
+  "id": "022-tv-remote",
+  "title": "Why can your phone camera see your TV remote's light?",
+  "series": "How it actually works #22",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Why can your phone camera see your TV remote's light?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Your remote flashes a light your eyes can't see.",
+      "pause": 0.35
+    },
+    {
+      "id": "code",
+      "text": "Every button press sends a code of short infrared flashes. Inside each flash, the light blinks tens of thousands of times a second.",
+      "pause": 0.35
+    },
+    {
+      "id": "nm",
+      "text": "A typical remote shines at about nine hundred and forty nanometers.",
+      "pause": 0.3
+    },
+    {
+      "id": "eye",
+      "text": "Your eyes only see up to about seven hundred.",
+      "pause": 0.35
+    },
+    {
+      "id": "cam",
+      "text": "But some phone cameras still pick up nine hundred and forty. On their screen, the invisible flashes turn into a light you can see.",
+      "pause": 0.35
+    },
+    {
+      "id": "try",
+      "text": "So point your remote at your phone camera and press a button. If it flashes, your remote is sending. Nothing there? Try another camera.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Did your camera see it?",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "NASA Science, 'Infrared Waves' (Tour of the Electromagnetic Spectrum), https://science.nasa.gov/ems/07_infraredwaves: 'A remote control uses light waves just beyond the visible spectrum of light—infrared light waves—to change channels on your TV.'; 'A typical television remote control uses infrared energy at a wavelength around 940 nanometers. While you cannot \"see\" the light emitting from a remote, some digital and cell phone cameras are sensitive to that wavelength of radiation. Try it out!' (basis for the twist, 'a typical remote shines at about 940 nanometers', 'some phone cameras still pick up 940' and the try-it-now payoff)",
+    "NASA Science, 'Visible Light', https://science.nasa.gov/ems/09_visiblelight: 'Typically, the human eye can detect wavelengths from 380 to 700 nanometers.' (basis for 'Your eyes only see up to about 700' and the 380–700 rainbow on the spectrum bar)",
+    "Vishay Semiconductors, 'Data Formats for IR Remote Control', application note, Document Number 80071, Rev. 2.3, 26-Jun-2024, https://www.vishay.com/docs/80071/dataform.pdf: remote controls for 'home entertainment equipment' use 'a reliable and power saving transmission method in which bursts of the carrier frequency are transmitted'; 'there are no legal restrictions for IR transmission in the frequency band between 30 kHz and 56 kHz'; receivers are made 'for the frequencies 30 kHz, 33 kHz, 36 kHz, 38 kHz, 40 kHz, and 56 kHz'; 'The NEC code uses bursts at a carrier frequency of 38 kHz'; 'Almost all codes have address bits and data bits'; 'Usually the data command is repeatedly sent as long as the key is being pressed' (basis for 'every button press sends a code of short infrared flashes' and 'inside each flash, the light blinks tens of thousands of times a second', i.e. 30,000–56,000 times a second; on screen: 'e.g. 38,000 per second' for the NEC code)",
+    "Vishay Semiconductors, TSAL6200 datasheet, 'High Power Infrared Emitting Diode, 940 nm, GaAlAs, MQW', Document Number 81010, https://www.vishay.com/docs/81010/tsal6200.pdf: 'TSAL6200 is an infrared, 940 nm emitting diode'; 'Peak wavelength: λp = 940 nm'; 'APPLICATIONS • Infrared remote control units with high power' (a remote-control LED maker's figure, matching NASA's 940 nm)"
+  ]
+}

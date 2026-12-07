@@ -1,0 +1,22 @@
+{
+  "id": "024-incognito",
+  "title": "Does incognito mode hide what you browse?",
+  "series": "How it actually works #24",
+  "segments": [
+    {"id": "hook", "text": "Does incognito mode hide what you browse?", "pause": 0.3},
+    {"id": "twist", "text": "On your device, mostly yes. On the network, no.", "pause": 0.35},
+    {"id": "device", "text": "In Chrome, once you close every incognito window, it keeps no record of the sites you visited, and no cookies or site data from them.", "pause": 0.35},
+    {"id": "stay", "text": "But some things stay. Files you downloaded stay on your device, and bookmarks you saved show up in normal browsing too.", "pause": 0.35},
+    {"id": "network", "text": "And it doesn't make you invisible. Google says the websites you visit, and whoever runs your network, like your school, your employer or your internet provider, may still see what you do.", "pause": 0.35},
+    {"id": "pay", "text": "So incognito cleans up after you on your device. It doesn't hide you on the network.", "pause": 0.3},
+    {"id": "cta", "text": "Save this for your next incognito tab.", "pause": 0.1}
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Google Chrome Help, 'Browse in Incognito mode' (Computer and Android versions, same text, fetched 2026-12-07), https://support.google.com/chrome/answer/95464 : 'When you open an Incognito window, Chrome starts a separate browsing session. Your Incognito session ends when you close all Incognito windows.' (basis for 'once you close every incognito window')",
+    "Same page: 'After your Incognito session ends, Chrome doesn't retain site data or a record of the sites you visited' and 'During your Incognito session, Chrome temporarily keeps some information, like cookies and site data, to help websites work and support navigation. This information is removed when the Incognito session ends.' (basis for 'it keeps no record of the sites you visited, and no cookies or site data from them')",
+    "Same page: 'Chrome retains bookmarks that you save and files that you download when you exit Incognito: Bookmarks you add and reading list items you save will be available in your regular browsing sessions. Files that you download will remain on your device until you delete them.' (basis for 'some things stay', downloads and bookmarks)",
+    "Same page: 'While Incognito can help keep your browsing private on your device, it doesn't make you invisible. Websites you visit, including Google sites, and organizations that manage your network, like your school, employer, or internet service provider, may be able to observe your activity in Incognito.' (basis for 'On your device, mostly yes. On the network, no', 'it doesn't make you invisible', the list school / employer / internet provider, 'may still see what you do', and the payoff)",
+    "Same page: 'When you're browsing in Incognito, Chrome limits the information that's saved to your device.' (supports 'mostly yes' on the device rather than 'completely')"
+  ]
+}
