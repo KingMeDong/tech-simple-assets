@@ -1,7 +1,7 @@
 # 023 · Why does your screenshot of a movie come out black?
 
 **Type:** evergreen (share). **Rules:** B (first batch under playbook B1–B4). **Structure arm (experiment 10):** steps.
-**Length:** LENGTH_PLACEHOLDER
+**Length:** 36.0 s (narration 35.4 s, about 189 wpm at `LENGTH_SCALE` 1.05; 111 words).
 **Hook:** topic question + twist ("Your phone isn't broken. On Android, the app does it on purpose.").
 **CTA:** send ("Send this to the friend who thinks their phone is broken.").
 **B-rule check (checklist 24):** B1 "your screenshot", something viewers do; B2 checks the belief that a black screenshot means the phone is broken; B3 usable rule: a black screenshot (and a blank screen recording or screen share from another app) means the app protects that window, not a fault. The hook's claim is answered in the video.
@@ -43,4 +43,7 @@ All from Android Developers (developer.android.com), fetched 2026-12-07.
 
 ## Lessons
 
-LESSONS_PLACEHOLDER
+- Piper kept saying "flag" as "flack", "asked" as "asks" and "blanked" as "blank" over five takes. Rewording ("It takes one line of code", "does it on purpose", "stays blank") gave a clean first take.
+- FLAG_SECURE works per window, so the honest picture is the whole app window going black in the copy, not a black video rectangle inside an otherwise captured screen.
+- A camera flash at t ≈ 0.5 s turned the first frames into a white phone; flash on the second keyword ("movie") so the film is seen playing first.
+- With a two-line headline, keep tags, labels and REC pills below y ≈ 560, or they sit on the headline.

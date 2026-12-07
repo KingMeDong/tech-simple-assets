@@ -43,14 +43,16 @@ Topical 2026-12-05: 021 Listening age (Sat 5.12; queue moved back one day).
 Batch Thu 2026-12-03 (ready): 018 Portrait mode (Thu 10.12) · 019
 Touchscreen and gloves (Fri 11.12) · 020 Fast charging (Sat 12.12).
 
-Next (batch Mon 2026-12-07, first Reels under playbook B1–B4; the owner
-asked for cooler topics on 2026-12-05; **provisional**: the batch re-picks
-after the report if the data says so):
-**#32 TV remote on camera** · **#33 Black screenshot** · **#29 Incognito
-mode**. Then (Thu 2026-12-10): #34 Christmas lights and Wi-Fi (before
-Christmas) · #23 "I'm not a robot" · #26 Smart speaker listening. Later: #25
-Video starts blurry · #21 Microwave inside out · #31 Charging stops at 80%.
-#22 eSIM waits (fails the "your" test so far).
+Batch Mon 2026-12-07 (first Reels under playbook B1–B4, ready): 022 TV
+remote on camera (Tue 8.12, facts) · 023 Black screenshot (Thu 10.12, steps)
+· 024 Incognito mode (Sat 12.12, facts). Older ready Reels alternate with
+them (016 Wed 9, 012 Fri 11, 018 Sun 13, 019 Mon 14, 020 Tue 15).
+
+Next (batch Thu 2026-12-10, **provisional**: re-picked after the 72 h check):
+#34 Christmas lights and Wi-Fi (before Christmas) · #23 "I'm not a robot" ·
+#26 Smart speaker listening. Later: #25 Video starts blurry · #21 Microwave
+inside out · #31 Charging stops at 80% · #35 Can Instagram tell a photo is
+AI? #22 eSIM waits (fails the "your" test so far).
 
 ## Topical lane
 
@@ -128,12 +130,12 @@ takes the next 18:00 slot.
 | 27 | idea | Why does autocorrect "fix" words you typed right? | It doesn't read your mind; it weighs which key you probably meant and which word usually comes next. | Fat-finger taps land between keys; probability bubbles pick the likely word. | Google Research / Gboard blog posts (spatial model + language model, federated learning); Apple docs only for what they state. | share |
 
 | 28 | idea | Does closing your apps save battery? | Usually not, and it can cost more. | An app switcher swiped clean; apps freeze in the background, then cold-start again with a battery meter ticking. | Apple support "force an app to close" (only when unresponsive); Android developer docs on cached background processes. Only claims those pages state; no general battery numbers without a primary source. | search |
-| 29 | idea ★ | Does incognito mode hide what you browse? | From people using your device, yes. From websites, your school or work network and your internet provider, no. | A browser window with an eye-mask; the history list stays empty, but the request still travels past the router, the provider and the website. | Google Chrome Help on how Incognito works; Mozilla support "Common myths about private browsing"; Apple Safari Private Browsing support page. Factual only, no fear framing. | share |
+| 29 | produced (Reel 024) | Does incognito mode hide what you browse? | From people using your device, yes. From websites, your school or work network and your internet provider, no. | A browser window with an eye-mask; the history list stays empty, but the request still travels past the router, the provider and the website. | Google Chrome Help on how Incognito works; Mozilla support "Common myths about private browsing"; Apple Safari Private Browsing support page. Factual only, no fear framing. | share |
 | 30 | idea | Do more signal bars mean faster internet? | Bars show signal strength, not speed. | Full bars on a crowded stadium phone, a crawling progress bar; one bar in an empty field, fast. | Needs a primary source that defines what the bars show (phone maker or carrier docs, 3GPP signal measures). Drop it if none is found. | share |
 | 31 | idea ★ | Why does your phone stop charging at 80%? | It's on purpose: it protects the battery. | A battery gauge pauses at 80%, a calendar icon shows the morning alarm, the last 20% fills just before it. | Apple "About Optimized Battery Charging" and iPhone 80% limit; Google Pixel Adaptive Charging and charging limit help pages. Distinct from Reel 020 (how fast charging negotiates power). | search |
 
-| 32 | idea ★ | Why can your phone camera see your TV remote's light? | Your remote flashes a light your eyes can't see; your camera can. Try it now. | A remote pointed at a phone: nothing to the eye, a flashing dot on the camera screen; the spectrum bar shows where human sight ends and the sensor keeps going. | IR LED wavelength (e.g. 940 nm, LED maker datasheet); limit of human vision (CIE); silicon sensor sensitivity into near-infrared (sensor maker data). Say "many remotes" (some use Bluetooth or radio and show nothing) and "many cameras filter most infrared, so try another camera" only with a source. | share |
-| 33 | idea ★ | Why does your screenshot of a movie come out black? | Your phone isn't broken: the app tells it to hide the screen. | A screenshot flash, then a black rectangle where the film was while the rest of the screen is captured normally. | Android developer docs `FLAG_SECURE` (window content kept out of screenshots and non-secure displays); Apple docs only for what they state about protected (DRM) video and screen capture. Name no streaming app on screen. | share |
+| 32 | produced (Reel 022) | Why can your phone camera see your TV remote's light? | Your remote flashes a light your eyes can't see; your camera can. Try it now. | A remote pointed at a phone: nothing to the eye, a flashing dot on the camera screen; the spectrum bar shows where human sight ends and the sensor keeps going. | IR LED wavelength (e.g. 940 nm, LED maker datasheet); limit of human vision (CIE); silicon sensor sensitivity into near-infrared (sensor maker data). Say "many remotes" (some use Bluetooth or radio and show nothing) and "many cameras filter most infrared, so try another camera" only with a source. | share |
+| 33 | produced (Reel 023) | Why does your screenshot of a movie come out black? | Your phone isn't broken: the app tells it to hide the screen. | A screenshot flash, then a black rectangle where the film was while the rest of the screen is captured normally. | Android developer docs `FLAG_SECURE` (window content kept out of screenshots and non-secure displays); Apple docs only for what they state about protected (DRM) video and screen capture. Name no streaming app on screen. | share |
 | 34 | idea ★ | Can Christmas lights slow down your Wi-Fi? | The UK telecoms regulator lists them among things that can interfere. | A tree with fairy lights between a router and a laptop; a signal bar flickers; moving the router fixes it. | Ofcom's own press release / Wi-Fi guidance naming fairy lights; keep the size of the effect to what Ofcom states. Different angle from Reel 004 (microwave): household things around the router, plus what to do. Publish before 25 Dec. | share |
 
 | 35 | idea | Can Instagram tell if a photo is AI? | Mostly by reading hidden labels inside the file, and those can be stripped. | A photo opens like an envelope: metadata tags and an invisible watermark light up; a "re-saved" copy loses them; the "AI info" tag appears or not. | Meta newsroom (2024) on labelling AI images via C2PA and IPTC signals and invisible markers, and its own statement that markers can be removed; Instagram's 2 Dec 2026 announcement on recommendations and the camera label. Only what Meta states; no claims about other detectors. | share |
