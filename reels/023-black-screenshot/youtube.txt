@@ -10,4 +10,4 @@ Sources: Android Developers (WindowManager.LayoutParams FLAG_SECURE; Display; Me
 #androidtips #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@4f9c1c3167372ad8eae73e11fd38d3458e2c4f1d/reels/023-black-screenshot/video.mp4
