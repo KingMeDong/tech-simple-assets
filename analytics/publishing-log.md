@@ -21,6 +21,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 14 | 021-listening-age | 2026-12-05 18:00 | 18188853787452389 | https://www.instagram.com/reel/Dgkw-UnKgvC/ | 39.5 s | Sat / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send | Spotify Wrapped Listening Age (topical fast lane, follow-up to 017) | none | 2 | pre-B | steps |
 | 15 | 014-undo | 2026-12-06 18:00 | 17944460562402884 | https://www.instagram.com/reel/DgnVxjpIKGE/ | 36.5 s | Sun / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send | Ctrl+Z / undo stack (owner's idea) | none | 2 | pre-B | steps |
 | 16 | 015-wireless-charging | 2026-12-07 18:00 | 18117126659201133 | https://www.instagram.com/reel/Dgp6j0AhcLs/ | 44.0 s | Mon / 18:00 slot (on time; call timed out after 60 s, media list showed the Reel at 18:00:42, no retry) | question + twist | send | wireless charging / induction coils | none | 2 | pre-B | steps |
+| 17 | 022-tv-remote | 2026-12-08 18:00 | 18108429845019427 | https://www.instagram.com/reel/DgsfZ-NhhFk/ | 36.8 s | Tue / 18:00 slot (on time; call timed out after 60 s, media list showed the Reel at 18:00:42 on the third check, no retry) | question + twist | question | TV remote infrared on a phone camera (first B Reel) | none | 2 | B | facts |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
