@@ -97,6 +97,7 @@ takes the next 18:00 slot.
 | 2026-12-06 | Instagram stops recommending unlabelled realistic AI posts (announced Wed 2 Dec; photorealistic images now need the AI label too, plus a new "Captured with a camera" label) | Can Instagram tell if a photo is AI? | Instagram's 2 Dec announcement (primary page to confirm at scripting); Meta newsroom 2024 on detecting C2PA/IPTC signals and invisible markers, and that markers can be stripped | **no for the fast lane**: four days old, past the 48 h window, and the radar missed it on 3–5 Dec. Strong B1–B3 angle, so it goes to Ideas (#35) |
 | 2026-12-06 | Google's December Android Drop (1 Dec: Tap to Share on more phones, Family Hub) | — | Google announcement | **no**: Android only, staggered rollout, five days old |
 | 2026-12-07 | No new consumer-tech launch, outage or viral moment with a primary source since the 6 Dec radar (searches found only items already logged: Instagram AI labels, Android December Drop) | — | — | **no** |
+| 2026-12-08 | No consumer-tech launch, outage or viral moment with a primary source in the last 48 h (searches found only older items: Instagram AI labels, Android December Drop, NSA post-quantum guidance, Microsoft To Do end in 2027) | — | — | **no** |
 
 ## Ideas
 
