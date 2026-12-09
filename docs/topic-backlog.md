@@ -98,6 +98,7 @@ takes the next 18:00 slot.
 | 2026-12-06 | Google's December Android Drop (1 Dec: Tap to Share on more phones, Family Hub) | — | Google announcement | **no**: Android only, staggered rollout, five days old |
 | 2026-12-07 | No new consumer-tech launch, outage or viral moment with a primary source since the 6 Dec radar (searches found only items already logged: Instagram AI labels, Android December Drop) | — | — | **no** |
 | 2026-12-08 | No consumer-tech launch, outage or viral moment with a primary source in the last 48 h (searches found only older items: Instagram AI labels, Android December Drop, NSA post-quantum guidance, Microsoft To Do end in 2027) | — | — | **no** |
+| 2026-12-09 | No consumer-tech launch, outage or viral moment with a primary source and a clear date in the last 48 h (an undated aggregator line about a partial Spotify outage could not be confirmed) | — | — | **no**: nothing confirmed; outage causes would be speculation anyway |
 
 ## Ideas
 
