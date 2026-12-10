@@ -99,6 +99,7 @@ takes the next 18:00 slot.
 | 2026-12-07 | No new consumer-tech launch, outage or viral moment with a primary source since the 6 Dec radar (searches found only items already logged: Instagram AI labels, Android December Drop) | — | — | **no** |
 | 2026-12-08 | No consumer-tech launch, outage or viral moment with a primary source in the last 48 h (searches found only older items: Instagram AI labels, Android December Drop, NSA post-quantum guidance, Microsoft To Do end in 2027) | — | — | **no** |
 | 2026-12-09 | No consumer-tech launch, outage or viral moment with a primary source and a clear date in the last 48 h (an undated aggregator line about a partial Spotify outage could not be confirmed) | — | — | **no**: nothing confirmed; outage causes would be speculation anyway |
+| 2026-12-10 | Google Year in Search 2026 not out yet (the 2025 edition came on 4 Dec 2025); otherwise nothing new with a primary source in 48 h | Is Google's "top search of the year" the most searched thing? (no: it ranks queries that grew fastest compared with the year before) | Google's Year in Search post (2025 method: trending = fastest growth vs. the previous year, not most searched); the 2026 post once published | **watch**: go on the day Google publishes the 2026 edition; explain only the method, list no news, politics or tragedy items |
 
 ## Ideas
 
