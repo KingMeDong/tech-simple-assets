@@ -1,0 +1,5 @@
+Why does your video start blurry, then get sharp?
+Many video apps keep several copies of the same video, from tiny to full HD, each cut into short pieces. For every next piece, the player picks the copy your connection can handle, so it can start soft and climb to sharp without stopping. Apple's own guidelines suggest a middle copy as the default.
+Save this for your next blurry start.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#streaming #techexplained #howitworks

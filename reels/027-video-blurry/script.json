@@ -1,0 +1,55 @@
+{
+  "id": "027-video-blurry",
+  "title": "Why does your video start blurry, then get sharp?",
+  "series": "How it actually works #27",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Why does your video start blurry, then get sharp?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Many video apps don't load just one video. They have several copies, and keep switching between them.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: the same video is stored in different qualities. Apple's example list has nine copies, from tiny to full HD.",
+      "pause": 0.4
+    },
+    {
+      "id": "s2",
+      "text": "Step two: every copy is cut into short pieces. Apple recommends about six seconds each.",
+      "pause": 0.4
+    },
+    {
+      "id": "s3",
+      "text": "Step three: for each next piece, the player picks the copy your connection can handle. Apple even suggests a middle copy as the default, not the sharpest.",
+      "pause": 0.4
+    },
+    {
+      "id": "why",
+      "text": "The goal: keep playing without stopping, at the best quality your connection allows.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "So that blurry start isn't a broken video. It's the player playing it safe, then climbing up.",
+      "pause": 0.4
+    },
+    {
+      "id": "cta",
+      "text": "Save this for your next blurry start.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "RFC 8216, HTTP Live Streaming (IETF, 2017), https://www.rfc-editor.org/rfc/rfc8216 , section 1: 'HTTP Live Streaming provides a reliable, cost-effective means of delivering continuous and long-form video over the Internet. It allows a receiver to adapt the bit rate of the media to the current network conditions in order to maintain uninterrupted playback at the best possible quality.' and 'Since the Internet-Draft was first posted in 2009, HTTP Live Streaming has been implemented and deployed by a wide array of content producers, tools vendors, distributors, and device manufacturers.'",
+    "RFC 8216, section 2: 'A Master Playlist provides a set of Variant Streams, each of which describes a different version of the same content. A Variant Stream includes a Media Playlist that specifies media encoded at a particular bit rate, in a particular format, and at a particular resolution for media containing video.' and 'Clients should switch between different Variant Streams to adapt to network conditions.'",
+    "RFC 8216, section 3: 'A Media Playlist contains a series of Media Segments that make up the overall presentation.' Section 6.2.4: 'The server MUST meet the following constraints when producing Variant Streams in order to allow clients to switch between them seamlessly: Each Variant Stream MUST present the same content. Matching content in Variant Streams MUST have matching timestamps.'",
+    "Apple Developer, HTTP Live Streaming (HLS) authoring specification for Apple devices, https://developer.apple.com/documentation/http-live-streaming/hls-authoring-specification-for-apple-devices : item 1.25 'There are many possible choices of bit rates for variants. The following tables provide one possible set of bit rate variants.' (16:9 H.264 table: nine variants, 416 x 234 at 145 kbit/s up to 1920 x 1080 at 7800 kbit/s, including 960 x 540 at 2000); item 1.32 'The default video variants SHOULD be the 2000 kbit/s (average bit rate) variant. (Defaults are the first variant listed in the Multivariant Playlist within a group of variants having compatible audio).'; item 7.5 'Target durations SHOULD be 6 seconds.' and 7.6 'Segment durations SHOULD be nominally 6 seconds'.",
+    "Apple Developer, HTTP Live Streaming, https://developer.apple.com/streaming/ : 'HLS is designed for reliability and dynamically adapts to network conditions by optimizing playback for the available speed of wired and wireless connections.'"
+  ]
+}

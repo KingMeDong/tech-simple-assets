@@ -1,0 +1,54 @@
+{
+  "id": "025-not-a-robot",
+  "title": "Does the \"I'm not a robot\" box just check your click?",
+  "series": "How it actually works #25",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Does the I'm not a robot box just check your click?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "No. The click is only part of it. Google says its check looks at everything you do with the box: before, during and after.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: what you do before you even click already counts.",
+      "pause": 0.3
+    },
+    {
+      "id": "s2",
+      "text": "Step two: you tick the box. Most of the time, you're through.",
+      "pause": 0.3
+    },
+    {
+      "id": "s3",
+      "text": "Step three: only when it can't tell if you're a human or a bot, you get the picture puzzle, to collect more clues.",
+      "pause": 0.4
+    },
+    {
+      "id": "why",
+      "text": "Why not a typing test? Back in twenty fourteen, Google said AI could already read even the hardest warped text ninety-nine point eight percent of the time.",
+      "pause": 0.4
+    },
+    {
+      "id": "score",
+      "text": "Another version has no box at all. Each check just gets a score from zero to one. Close to zero looks like a bot.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Send this to the friend who always gets the picture puzzle.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Google Online Security Blog, 'Are you a robot? Introducing \"No CAPTCHA reCAPTCHA\"', Vinay Shet, 2014-12-03, https://security.googleblog.com/2014/12/are-you-robot-introducing-no-captcha.html : 'our research recently showed that today's Artificial Intelligence technology can solve even the most difficult variant of distorted text at 99.8% accuracy. Thus distorted text, on its own, is no longer a dependable test. To counter this, last year we developed an Advanced Risk Analysis backend for reCAPTCHA that actively considers a user's entire engagement with the CAPTCHA—before, during, and after—to determine whether that user is a human.'; 'Now, humans can just check the box and in most cases, they're through the challenge.'; 'In cases when the risk analysis engine can't confidently predict whether a user is a human or an abusive agent, it will prompt a CAPTCHA to elicit more cues, increasing the number of security checkpoints to confirm the user is valid.'; 'In this version of the CAPTCHA challenge, you're asked to select all of the images that correspond with the clue.'",
+    "Google for Developers, reCAPTCHA, 'Choosing the type of reCAPTCHA', https://developers.google.com/recaptcha/docs/versions (last updated 2025-11-19): 'The \"I'm not a robot\" Checkbox requires the user to click a checkbox indicating the user is not a robot. This will either pass the user immediately (with No CAPTCHA) or challenge them to validate whether or not they are human.'; 'reCAPTCHA v3 allows you to verify if an interaction is legitimate without any user interaction. It is a pure JavaScript API returning a score'",
+    "Google for Developers, reCAPTCHA v3, https://developers.google.com/recaptcha/docs/v3 : 'reCAPTCHA v3 returns a score for each request without user friction. The score is based on interactions with your site'; 'reCAPTCHA v3 returns a score (1.0 is very likely a good interaction, 0.0 is very likely a bot).'",
+    "Google Cloud, Fraud Defense (reCAPTCHA) overview, https://cloud.google.com/recaptcha/docs/overview : 'Fraud Defense returns a verdict to the backend based on the evaluated risk of the request. The verdict includes a risk score from 0.0 to 1.0 and reason codes.'"
+  ]
+}

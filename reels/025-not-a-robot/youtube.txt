@@ -1,0 +1,13 @@
+TITLE:
+Does the "I'm not a robot" box just check your click?
+
+DESCRIPTION:
+Does the "I'm not a robot" box just check your click?
+Only partly. Google says its reCAPTCHA check considers your whole engagement with the box: before, during and after. Usually one tick gets you through; only when it can't tell human from bot do you get the picture puzzle. Back in 2014, Google said AI could already read even the hardest distorted text with 99.8% accuracy. Another version shows no box at all and gives each request a score from 0.0 to 1.0.
+Send this to the friend who always gets the picture puzzle.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Google Online Security Blog (No CAPTCHA reCAPTCHA, 2014); Google for Developers (reCAPTCHA versions, reCAPTCHA v3).
+#captcha #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

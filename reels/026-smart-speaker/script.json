@@ -1,0 +1,57 @@
+{
+  "id": "026-smart-speaker",
+  "title": "Is your smart speaker always listening?",
+  "series": "How it actually works #26",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Is your smart speaker always listening?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Yes, but only for its wake phrase, and right on the device itself.",
+      "pause": 0.35
+    },
+    {
+      "id": "snip",
+      "text": "Google says its speakers check short snippets of sound, a few seconds at a time, for Hey Google.",
+      "pause": 0.3
+    },
+    {
+      "id": "drop",
+      "text": "No Hey Google? Then those snippets aren't sent to Google, or saved.",
+      "pause": 0.35
+    },
+    {
+      "id": "wake",
+      "text": "Say it, and the lights on top flash. Only then does your request leave for Google's servers.",
+      "pause": 0.35
+    },
+    {
+      "id": "false",
+      "text": "The surprise: even a noise that only sounds like Hey Google can wake it.",
+      "pause": 0.35
+    },
+    {
+      "id": "pay",
+      "text": "Want it to stop listening? Flip the mic switch. When it's orange, it can't listen. And in My Activity, you can delete your Assistant activity, or set it to delete automatically.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Is yours muted right now?",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Google Home and Nest Help, 'Data security and privacy on devices that work with Assistant' (fetched 2026-12-10), https://support.google.com/googlenest/answer/7072285 : 'Google Assistant is designed to wait in standby mode until it detects an activation, like when it hears \"Hey Google.\" In standby mode, the device processes short snippets of audio (a few seconds) to detect an activation (such as \"Hey Google\").' (basis for 'always listening: yes', 'only for its wake phrase', 'right on the device', 'short snippets of sound, a few seconds at a time, for Hey Google')",
+    "Same page: 'If no activation is detected, then those audio snippets won't be sent or saved to Google.' (basis for 'No Hey Google? Then those snippets aren't sent to Google, or saved.')",
+    "Same page: 'Once it detects an activation, Assistant exits standby mode and sends your request to Google servers.' (basis for 'Only then does your request go to Google's servers')",
+    "Same page: 'The status indicator on your device, such as an on-screen indicator or flashing LEDs on top of your device, lets you know when Assistant is activated.' (basis for 'Say it, and the lights on top flash')",
+    "Same page: 'This can, for example, happen if there is a noise that sounds like \"Hey Google,\" or an unintended manual activation.' (basis for 'even a noise that only sounds like Hey Google can wake it')",
+    "Same page: 'You can delete your activity in My Activity manually, set up automatic deletion, or turn off Web & App Activity entirely' (basis for 'in My Activity, you can delete your Assistant activity, or set it to delete automatically')",
+    "Google Home and Nest Help, 'Control Google smart devices by touch' (Nest Audio / Nest Mini sections, fetched 2026-12-10), https://support.google.com/googlenest/answer/7072889 : 'Turn mic on or off: Toggle the switch next to the power cord. When the mic is on, the lights are white. When the mic is off, the lights and switch are orange. Tip: If you turn off the microphone, your assistant can't listen or interact with you.' (basis for 'Flip the mic switch. When it's orange, it can't listen.')"
+  ]
+}
