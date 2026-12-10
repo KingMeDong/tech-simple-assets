@@ -48,14 +48,17 @@ remote on camera (Tue 8.12, facts) · 023 Black screenshot (Thu 10.12, steps)
 · 024 Incognito mode (Sat 12.12, facts). Older ready Reels alternate with
 them (016 Wed 9, 012 Fri 11, 018 Sun 13, 019 Mon 14, 020 Tue 15).
 
-Batch Thu 2026-12-10 (topics confirmed by the 72 h check; B arms continue in
-slot order): **#23 "I'm not a robot"** (Mon 14.12, steps) · **#26 Smart
-speaker listening** (Wed 16.12, facts) · **#34 Christmas lights and Wi-Fi**
-(Fri 18.12, steps; falls back to #25 if no primary source for the claim).
-Older ready Reels alternate with them (012 Fri 11, 018 Sun 13, 019 Tue 15,
-020 Thu 17). Later: #25 Video starts blurry · #21 Microwave inside out · #31
-Charging stops at 80% · #35 Can Instagram tell a photo is AI? Watch: Google
-Year in Search 2026 (topical lane). #22 eSIM waits.
+Batch Thu 2026-12-10 (ready): 025 "I'm not a robot" (Mon 14.12, steps) ·
+026 Smart speaker listening (Wed 16.12, facts) · 027 Video starts blurry
+(Fri 18.12, steps; replaced #34 Christmas lights, whose Ofcom source could not
+be read). Older ready Reels alternate with them (012 Fri 11, 018 Sun 13, 019
+Tue 15, 020 Thu 17).
+
+Next (batch Mon 2026-12-14, **provisional**: re-picked after the report-free
+72 h check): #21 Microwave inside out · #31 Charging stops at 80% · #35 Can
+Instagram tell a photo is AI? · #34 only if a readable primary source turns up
+before 20 Dec. Watch: Google Year in Search 2026 (topical lane). #22 eSIM
+waits.
 
 ## Topical lane
 
@@ -129,10 +132,10 @@ takes the next 18:00 slot.
 | 20 | produced (Reel 020) | How does fast charging know how much power to send? | The charger and phone talk before the power flows. | A handshake animation over the USB-C cable: "5 V?" "I can take 9 V", then the power bar jumps. | USB Power Delivery spec / USB-IF (negotiated voltage and current). | search |
 | 21 | idea ★ | Does a microwave cook food from the inside out? | No: it heats the outer few centimetres, then heat travels inward. | Cross-section of a potato: an orange layer near the surface, warmth slowly spreading to the cold centre. | FDA "Microwave oven radiation" page (penetration depth / heating). No health claims. | search |
 | 22 | idea (needs a "your" angle) | How does an eSIM work without a SIM card? | Your SIM card was always just a tiny computer. | A SIM card shrinks into a chip on the circuit board; a QR code downloads a profile into it. | GSMA eSIM specifications (SGP.22, remote SIM provisioning). | search |
-| 23 | idea ★ | Does the "I'm not a robot" box just check your click? | No: the click is the least of it. What you did before it counts. | A cursor path: a human's wobbly line vs. a bot's straight jump; the check mark appears. | Google reCAPTCHA developer docs (risk analysis, signals). Keep claims to what Google states. | share |
+| 23 | produced (Reel 025) | Does the "I'm not a robot" box just check your click? | No: the click is the least of it. What you did before it counts. | A cursor path: a human's wobbly line vs. a bot's straight jump; the check mark appears. | Google reCAPTCHA developer docs (risk analysis, signals). Keep claims to what Google states. | share |
 | 24 | produced (Reel 014, owner's idea) | How does Ctrl+Z know what you just did? | Your computer doesn't keep old copies of your work; it keeps a list of what you did, and undo plays it backwards. Type something new after undoing, and your redo is gone. | A stack of action cards ("typed 'hello'", "made bold", "deleted line"); each Ctrl+Z pops the top card and reverses it; a new action throws the redo pile in the bin. Generic keyboard and document, no app logos. | Undo/redo stacks and "register the inverse action": Apple UndoManager docs, Microsoft docs; app-specific limits (e.g. a program's documented number of undo steps) only with that program's own docs; say "most apps" where apps differ (some store snapshots). Mention Cmd+Z on Mac. Origin story (Xerox PARC) only with a primary source such as the Computer History Museum. | share |
-| 25 | idea ★ | Why does your video start blurry, then get sharp? | The app isn't loading one video. It keeps switching between copies. | A film strip in several quality ladders; the player jumps up a rung as the connection proves fast enough, drops down in a tunnel. | Adaptive bitrate streaming: Apple HTTP Live Streaming docs and RFC 8216 (variant streams, segments); MPEG-DASH (ISO/IEC 23009-1) overview. Say "many apps"; no app-specific claims without their docs. | share |
-| 26 | idea ★ | Is your smart speaker always listening? | Yes, but only for one word, and on the device itself. | A tiny on-device detector scores every short slice of sound; only a match opens the gate to the cloud. | Apple Machine Learning Research "Hey Siri" (on-device detector); Amazon and Google help pages on wake words and what is sent. No privacy speculation beyond what they state. | share |
+| 25 | produced (Reel 027) | Why does your video start blurry, then get sharp? | The app isn't loading one video. It keeps switching between copies. | A film strip in several quality ladders; the player jumps up a rung as the connection proves fast enough, drops down in a tunnel. | Adaptive bitrate streaming: Apple HTTP Live Streaming docs and RFC 8216 (variant streams, segments); MPEG-DASH (ISO/IEC 23009-1) overview. Say "many apps"; no app-specific claims without their docs. | share |
+| 26 | produced (Reel 026) | Is your smart speaker always listening? | Yes, but only for one word, and on the device itself. | A tiny on-device detector scores every short slice of sound; only a match opens the gate to the cloud. | Apple Machine Learning Research "Hey Siri" (on-device detector); Amazon and Google help pages on wake words and what is sent. No privacy speculation beyond what they state. | share |
 | 27 | idea | Why does autocorrect "fix" words you typed right? | It doesn't read your mind; it weighs which key you probably meant and which word usually comes next. | Fat-finger taps land between keys; probability bubbles pick the likely word. | Google Research / Gboard blog posts (spatial model + language model, federated learning); Apple docs only for what they state. | share |
 
 | 28 | idea | Does closing your apps save battery? | Usually not, and it can cost more. | An app switcher swiped clean; apps freeze in the background, then cold-start again with a battery meter ticking. | Apple support "force an app to close" (only when unresponsive); Android developer docs on cached background processes. Only claims those pages state; no general battery numbers without a primary source. | search |
@@ -142,7 +145,7 @@ takes the next 18:00 slot.
 
 | 32 | produced (Reel 022) | Why can your phone camera see your TV remote's light? | Your remote flashes a light your eyes can't see; your camera can. Try it now. | A remote pointed at a phone: nothing to the eye, a flashing dot on the camera screen; the spectrum bar shows where human sight ends and the sensor keeps going. | IR LED wavelength (e.g. 940 nm, LED maker datasheet); limit of human vision (CIE); silicon sensor sensitivity into near-infrared (sensor maker data). Say "many remotes" (some use Bluetooth or radio and show nothing) and "many cameras filter most infrared, so try another camera" only with a source. | share |
 | 33 | produced (Reel 023) | Why does your screenshot of a movie come out black? | Your phone isn't broken: the app tells it to hide the screen. | A screenshot flash, then a black rectangle where the film was while the rest of the screen is captured normally. | Android developer docs `FLAG_SECURE` (window content kept out of screenshots and non-secure displays); Apple docs only for what they state about protected (DRM) video and screen capture. Name no streaming app on screen. | share |
-| 34 | idea ★ | Can Christmas lights slow down your Wi-Fi? | The UK telecoms regulator lists them among things that can interfere. | A tree with fairy lights between a router and a laptop; a signal bar flickers; moving the router fixes it. | Ofcom's own press release / Wi-Fi guidance naming fairy lights; keep the size of the effect to what Ofcom states. Different angle from Reel 004 (microwave): household things around the router, plus what to do. Publish before 25 Dec. | share |
+| 34 | idea (blocked: Ofcom's pages answer automated reads with a bot check, 2026-12-10; needs another primary source or a readable Ofcom page; drop after 20 Dec) | Can Christmas lights slow down your Wi-Fi? | The UK telecoms regulator lists them among things that can interfere. | A tree with fairy lights between a router and a laptop; a signal bar flickers; moving the router fixes it. | Ofcom's own press release / Wi-Fi guidance naming fairy lights; keep the size of the effect to what Ofcom states. Different angle from Reel 004 (microwave): household things around the router, plus what to do. Publish before 25 Dec. | share |
 
 | 35 | idea | Can Instagram tell if a photo is AI? | Mostly by reading hidden labels inside the file, and those can be stripped. | A photo opens like an envelope: metadata tags and an invisible watermark light up; a "re-saved" copy loses them; the "AI info" tag appears or not. | Meta newsroom (2024) on labelling AI images via C2PA and IPTC signals and invisible markers, and its own statement that markers can be removed; Instagram's 2 Dec 2026 announcement on recommendations and the camera label. Only what Meta states; no claims about other detectors. | share |
 

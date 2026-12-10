@@ -42,8 +42,11 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Fri 2026-12-11 18:00 | 012-bluetooth-trackers | evergreen (share) | ready | 2026-11-26, e8cd92b | YouTube already has 012 ([Fgat2n6Obbg](https://www.youtube.com/shorts/Fgat2n6Obbg), 4 Dec): never upload it again. What YouTube gets in this slot is for Echo and the owner (017-song-plays is ready at 99611f0 and not on YouTube yet) |
 | Sat 2026-12-12 18:00 | 024-incognito | evergreen, B rules (share; facts arm; save ending) | ready | 2026-12-07, a1672af | YouTube: same video 024 |
 | Sun 2026-12-13 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 018 |
-| Mon 2026-12-14 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 019 |
-| Tue 2026-12-15 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
+| Mon 2026-12-14 18:00 | 025-not-a-robot | evergreen, B rules (share; steps arm; send ending) | in production | — | YouTube: same video 025 |
+| Tue 2026-12-15 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 019 |
+| Wed 2026-12-16 18:00 | 026-smart-speaker | evergreen, B rules (share; facts arm; question ending) | in production | — | YouTube: same video 026 |
+| Thu 2026-12-17 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
+| Fri 2026-12-18 18:00 | 027-video-blurry | evergreen, B rules (share; steps arm; save ending) | in production | — | YouTube: same video 027 |
 
 **Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; what YouTube gets that day is for Echo and the owner). No double posts, nothing uploaded twice.
 
