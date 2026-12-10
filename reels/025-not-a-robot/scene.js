@@ -263,7 +263,7 @@ function SCENE(t, T) {
     // needle sweeps 0 → 1 → settles low at "close to zero"
     let v = 0.5 + 0.45 * Math.sin((t - a) * 2.2);
     if (t >= tClose) v = lerp(v, 0.1, appear(t, tClose, 0.6, ease.out));
-    let svg = at(widget(t, { tick: 0 }) + slash(260, gone, C.red), WX, 660, { s: lerp(0.9, 0.6, gone), o: lerp(1, 0.6, bar) * (1 - bar * 0.4) });
+    let svg = at(widget(t, { tick: 0 }) + (gone > 0.02 ? slash(260, gone, C.red) : ""), WX, 660, { s: lerp(0.9, 0.6, gone), o: lerp(1, 0.6, bar) * (1 - bar * 0.4) });
     svg += lbl("no box", WX, 780, 34, C.red, gone * (1 - bar));
     svg += at(scoreBar(v, bar), WX, 950, { s: lerp(0.8, 1, bar) });
     const top = t >= tClose - 0.1

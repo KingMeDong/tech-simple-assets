@@ -200,7 +200,7 @@ function SCENE(t, T) {
     const swapTop = t >= T.word("twist", "several") - 0.1;
     const top = swapTop
       ? headline(`Several ${hi("copies", C.blue)}, and it ${hi("keeps switching", C.accent)}`, 80)
-      : headline(`Not ${hi("one video", C.red)}`, 84);
+      : headline(`Not just ${hi("one video", C.red)}`, 84);
     return { top, topO: inA, svg, glow: C.blue };
   }
 
