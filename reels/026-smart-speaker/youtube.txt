@@ -1,0 +1,13 @@
+TITLE:
+Is your smart speaker always listening?
+
+DESCRIPTION:
+Is your smart speaker always listening?
+Yes, but only for its wake phrase. Google says its speakers check short snippets of sound, a few seconds at a time, for "Hey Google"; without it, they aren't sent or saved. Hear it, or a noise that sounds like it, and the lights flash as your request goes to Google's servers. Flip the mic switch to orange and it can't listen; delete your Assistant activity in My Activity.
+Is yours muted right now?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Google Home and Nest Help (Data security and privacy on devices that work with Assistant; Control Google smart devices by touch).
+#smartspeaker #privacy #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

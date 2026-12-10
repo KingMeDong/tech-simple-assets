@@ -1,7 +1,7 @@
 # 025 · Does the "I'm not a robot" box just check your click?
 
 **Type:** evergreen (share). **Rules:** B (playbook B1–B3: about the viewer's own clicks, checks a belief, usable rule and number). **Structure arm:** steps (experiment 10). **CTA:** send.
-**Length:** about 43 s (narration about 42 s, about 205 wpm at `LENGTH_SCALE` 1.05).
+**Length:** 42.9 s (narration 42.3 s, about 203 wpm at `LENGTH_SCALE` 1.05).
 **Hook:** topic question + twist ("No. The click is only part of it.").
 
 ## Beats
