@@ -48,11 +48,14 @@ remote on camera (Tue 8.12, facts) · 023 Black screenshot (Thu 10.12, steps)
 · 024 Incognito mode (Sat 12.12, facts). Older ready Reels alternate with
 them (016 Wed 9, 012 Fri 11, 018 Sun 13, 019 Mon 14, 020 Tue 15).
 
-Next (batch Thu 2026-12-10, **provisional**: re-picked after the 72 h check):
-#34 Christmas lights and Wi-Fi (before Christmas) · #23 "I'm not a robot" ·
-#26 Smart speaker listening. Later: #25 Video starts blurry · #21 Microwave
-inside out · #31 Charging stops at 80% · #35 Can Instagram tell a photo is
-AI? #22 eSIM waits (fails the "your" test so far).
+Batch Thu 2026-12-10 (topics confirmed by the 72 h check; B arms continue in
+slot order): **#23 "I'm not a robot"** (Mon 14.12, steps) · **#26 Smart
+speaker listening** (Wed 16.12, facts) · **#34 Christmas lights and Wi-Fi**
+(Fri 18.12, steps; falls back to #25 if no primary source for the claim).
+Older ready Reels alternate with them (012 Fri 11, 018 Sun 13, 019 Tue 15,
+020 Thu 17). Later: #25 Video starts blurry · #21 Microwave inside out · #31
+Charging stops at 80% · #35 Can Instagram tell a photo is AI? Watch: Google
+Year in Search 2026 (topical lane). #22 eSIM waits.
 
 ## Topical lane
 
