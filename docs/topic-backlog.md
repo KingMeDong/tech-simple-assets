@@ -54,6 +54,8 @@ Batch Thu 2026-12-10 (ready): 025 "I'm not a robot" (Mon 14.12, steps) ·
 be read). Older ready Reels alternate with them (012 Fri 11, 018 Sun 13, 019
 Tue 15, 020 Thu 17).
 
+Topical 2026-12-11: 028 Google Year in Search 2026 (Fri 11.12, facts; queue moved back one day).
+
 Next (batch Mon 2026-12-14, **provisional**: re-picked after the report-free
 72 h check): #21 Microwave inside out · #31 Charging stops at 80% · #35 Can
 Instagram tell a photo is AI? · #34 only if a readable primary source turns up
