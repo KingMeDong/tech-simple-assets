@@ -10,4 +10,4 @@ Sources: Google Trends, Year in Search: Data Methodology; Google Blog, Year in S
 #yearinsearch #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@f7e7d3a8bdbafb90c5ef35d348794980151554c3/reels/028-year-in-search/video.mp4
