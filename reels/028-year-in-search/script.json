@@ -1,0 +1,49 @@
+{
+  "id": "028-year-in-search",
+  "title": "Is Google's top search of the year what we searched most?",
+  "series": "How it actually works #28",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Is Google's top search of the year what we searched most?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Not at all. Google says weather is one of the most searched terms. But the list is about searches that suddenly shot up.",
+      "pause": 0.4
+    },
+    {
+      "id": "f1",
+      "text": "To even qualify, a search has to grow at least ten times in a single month, compared to that month last year.",
+      "pause": 0.4
+    },
+    {
+      "id": "f2",
+      "text": "And Google's year stops early: on November twenty-third.",
+      "pause": 0.4
+    },
+    {
+      "id": "f3",
+      "text": "That's why superstars rarely make it. People search for them all year, so it's much harder for their name to jump ten times, unless they have a big moment, like a surprise album.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "So the top search isn't what we all searched most. It's what suddenly took off.",
+      "pause": 0.4
+    },
+    {
+      "id": "cta",
+      "text": "Send this to the friend whose favorite star didn't make the list.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Google Trends, Year in Search: Data Methodology, https://trends.withgoogle.com/year-in-search/data-methodology/ (read 2026-12-11): 'Rather than ranking the highest-volume everyday searches, Year in Search highlights what trended — the queries that surged in 2026 (from January 1 to November 23, 2026 ).'",
+    "Same page: 'First, a search has to surge at least 10x: We look at searches from January 1 to November 23, 2026, and use only the queries where search interest grew by 10 times or more in at least one month compared to the same month in 2025. Then, we rank them: From that pool of searches with 10x+ growth. For example, while \"weather\" is one of the most searched terms, a sudden 10x surge in \"tropical storm warning\" tells the story of a defining moment within a year. That is what it means to be Top Trending.'",
+    "Same page: 'When an artist, athlete, or public figure is already one of the most famous people on the planet, their search interest is sky-high 365 days a year. Because millions of people are always searching for them, it is much harder for their overall name search to multiply 10x in any given month year-over-year. Unless a superstar has a major moment that sparks a 10x surge in searches, or inspires a breakout new search like a surprise album or blockbuster film, you are less likely to see them on the lists.'",
+    "Google Blog, Simon Rogers, 'Year in Search 2026: Explore this year's top trending searches' (2026-12-09), https://blog.google/products-and-platforms/products/search/year-in-search-2026/ : 'Today, we're releasing 2026 Year in Search, our annual look back at the moments that piqued our curiosity the most.' (date and framing)"
+  ]
+}
