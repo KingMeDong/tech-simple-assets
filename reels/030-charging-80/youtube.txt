@@ -10,4 +10,4 @@ Sources: Apple Support (About Charge Limit and Optimized Battery Charging on iPh
 #battery #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@ad89f0eecfc0e62bd8cc3d2960d546e1c13a0f91/reels/030-charging-80/video.mp4
