@@ -1,0 +1,52 @@
+{
+  "id": "030-charging-80",
+  "title": "Why does your phone stop charging at 80%?",
+  "series": "How it actually works #30",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Why does your phone stop charging at 80 percent?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "It's not broken. It's waiting, for you.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: hours at a full charge wear the battery. So an iPhone can pause at 80 percent.",
+      "pause": 0.3
+    },
+    {
+      "id": "s2",
+      "text": "Step two: it learns when you usually unplug. That takes about two weeks.",
+      "pause": 0.3
+    },
+    {
+      "id": "s3",
+      "text": "Step three: it fills the last 20 percent just before then. Google says about an hour before you unplug.",
+      "pause": 0.4
+    },
+    {
+      "id": "travel",
+      "text": "The odd part: it learns places too. Apple needs at least nine charges of five hours or more in one spot. So on a trip, it may not pause at all.",
+      "pause": 0.4
+    },
+    {
+      "id": "tip",
+      "text": "Need it full now? The notification shows when it'll be done, and on iPhone you can tap Charge Now.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Save this for the next time it stops at 80 percent.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Apple Support, 'About Charge Limit and Optimized Battery Charging on iPhone', https://support.apple.com/en-us/108055 (published 2025-12-08, read 2026-12-14): 'To improve the lifespan of your battery, your iPhone learns from your daily charging habits.'; 'Optimized Battery Charging is designed to reduce the wear on your battery and improve its lifespan by reducing the time your iPhone spends fully charged.'; 'When the feature is enabled, your iPhone will delay charging past 80 percent in certain situations. Your iPhone uses on-device machine learning to learn your daily charging routine so that Optimized Battery Charging activates only when your iPhone predicts it will be connected to a charger for an extended period of time. The algorithm aims to ensure that your iPhone is still fully charged when unplugged.'; 'When Optimized Battery Charging is active, a notification on the Lock Screen says when your iPhone will be fully charged. If you need to have your iPhone fully charged sooner, touch and hold the notification and then tap Charge Now.'; 'Optimized Battery Charging is on by default when you set up your iPhone.'; '* Optimized Battery Charging needs at least 14 days to learn your charging habits, so it won't engage before then. Also, your iPhone needs to experience at least 9 charges of 5 hours or more in a given location for Optimized Battery Charging to engage.'; 'As lithium-ion batteries chemically age, the amount of charge they can hold diminishes, resulting in reduced battery life and reduced peak performance.'",
+    "Google Pixel Phone Help, 'Get the most life from your Pixel phone battery', https://support.google.com/pixelphone/answer/6090612 (read 2026-12-14): 'By learning your charging habits, your phone lessens the time it spends fully charged.'; 'Adaptive Charging: To optimize battery health while charging to 100%, tap this option. This setting completes charging right before you typically unplug, so your phone isn't at 100% for a long time. This can strain the battery long term. This feature needs about 14 days to learn your charging habits. If your charging habits become different like when you travel, Adaptive Charging may not turn on. When Adaptive Charging is turned on, a notification shows the time your battery will be fully charged.'; 'When you charge your phone for a long time or overnight, Adaptive Charging may turn on to charge to 100% one hour before you unplug.'; 'To help extend the lifespan of your Pixel's battery, you can limit charging of your phone to 80%. This feature is available on Pixel 6a and later devices.'"
+  ]
+}

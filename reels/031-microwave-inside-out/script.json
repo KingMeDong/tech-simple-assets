@@ -1,0 +1,60 @@
+{
+  "id": "031-microwave-inside-out",
+  "title": "Does a microwave cook food from the inside out?",
+  "series": "How it actually works #31",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Does a microwave cook food from the inside out?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "Not at all. And that's exactly why the middle can stay cold.",
+      "pause": 0.35
+    },
+    {
+      "id": "water",
+      "text": "Microwaves make the water molecules in your food vibrate, and that vibration turns into heat.",
+      "pause": 0.3
+    },
+    {
+      "id": "veg",
+      "text": "That's why watery food, like fresh vegetables, can cook faster.",
+      "pause": 0.35
+    },
+    {
+      "id": "outer",
+      "text": "But in thick food, it's mostly the outer layers that get heated this way.",
+      "pause": 0.3
+    },
+    {
+      "id": "middle",
+      "text": "The middle gets its heat second-hand, passed inward from the hot outside.",
+      "pause": 0.35
+    },
+    {
+      "id": "fda",
+      "text": "That's why the FDA says: stir, rotate, and always allow standing time. The standing time finishes the cooking.",
+      "pause": 0.3
+    },
+    {
+      "id": "pay",
+      "text": "In thick food, the middle is the last to get the heat.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Send this to someone with cold leftovers.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "U.S. FDA, 'Microwave Oven Radiation' (content current as of 10/12/2023, fetched 2026-12-14), https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation : 'Although heat is produced directly in the food, microwave ovens do not cook food from the \"inside out.\"' (basis for the hook answer 'No')",
+    "Same page: 'When thick foods are cooked, the outer layers are heated and cooked primarily by microwaves while the inside is cooked mainly by the conduction of heat from the hot outer layers.' (basis for 'in thick food, it's mostly the outer layers that get heated this way', 'the middle gets its heat second-hand, passed inward from the hot outside', 'in thick food, the middle is the last to get the heat', and the twist 'the middle can stay cold' as the consequence, worded with 'can')",
+    "Same page: 'Microwaves cause water molecules in food to vibrate, producing heat that cooks the food.' and 'The microwaves reflect off the metal interior of the oven and cause the water molecules in food to vibrate. This vibration results in friction between molecules, which produces heat that cooks the food.' (basis for 'Microwaves make the water molecules in your food vibrate, and that vibration turns into heat')",
+    "Same page: 'That's why foods that are high in water content, like fresh vegetables, can be cooked more quickly than other foods.' (basis for 'watery food, like fresh vegetables, can cook faster')",
+    "U.S. FDA, 'Safe Food Handling' (fetched 2026-12-14), https://www.fda.gov/food/buy-store-serve-safe-food/safe-food-handling : 'When cooking in a microwave oven, cover food, stir, and rotate for even cooking. If there is no turntable, rotate the dish by hand once or twice during cooking. Always allow standing time, which completes the cooking, before checking the internal temperature with a food thermometer.' (basis for 'the FDA says: stir, rotate, and always allow standing time. The standing time finishes the cooking')"
+  ]
+}

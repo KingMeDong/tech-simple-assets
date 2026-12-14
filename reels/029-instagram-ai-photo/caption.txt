@@ -1,0 +1,5 @@
+Can Instagram tell if a photo is AI?
+One clue is hidden inside the file: AI and editing tools can add signals such as C2PA and IPTC, and Instagram adds an AI label when it detects them. Since Dec 2, creators must also label realistic AI photos themselves. The label itself doesn't cost reach, but unlabeled realistic AI posts stop being recommended.
+Would you label yours?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#instagramtips #aiimages #techexplained

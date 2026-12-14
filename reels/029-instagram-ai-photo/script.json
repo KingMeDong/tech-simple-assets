@@ -1,0 +1,51 @@
+{
+  "id": "029-instagram-ai-photo",
+  "title": "Can Instagram tell if a photo is AI?",
+  "series": "How it actually works #29",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Can Instagram tell if a photo is AI?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "One big clue isn't in the picture at all. It's hidden inside the file.",
+      "pause": 0.4
+    },
+    {
+      "id": "f1",
+      "text": "Some AI and editing tools tuck a hidden note into the file: made with AI. If Instagram finds it, the post gets an AI label.",
+      "pause": 0.4
+    },
+    {
+      "id": "f2",
+      "text": "The second clue is you. Since this month, if someone could mistake your AI photo for a real one, you have to label it yourself.",
+      "pause": 0.4
+    },
+    {
+      "id": "f3",
+      "text": "But that hidden note can be stripped out, and Instagram says its systems can miss some.",
+      "pause": 0.4
+    },
+    {
+      "id": "f4",
+      "text": "And the surprise: the label itself doesn't cost you reach. But if Instagram spots a realistic AI post without one, it stops recommending it.",
+      "pause": 0.4
+    },
+    {
+      "id": "cta",
+      "text": "Would you label yours?",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Instagram for Creators, 'Evolving Our Approach to Labeling AI-Generated Content on Instagram' (2026-12-02), https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content (read 2026-12-14): 'Since 2024, we've labeled content when creators disclose that they used AI or when we detect industry-standard signals, such as C2PA and IPTC, that AI was involved in its creation.'",
+    "Same post: 'we have heard that some are surprised when AI labels are displayed as a result of creation and editing tools attaching AI signals to their media files. [...] they'll see whether there are signals in their file indicating if the content was created or edited with AI'",
+    "Same post: 'Now, in addition to disclosing photorealistic video or realistic-sounding audio, creators must also disclose AI-generated photorealistic images. A simple way to think about it is if someone could reasonably mistake AI-generated content for a real photo, video, or audio recording, it needs a label.'",
+    "Same post: 'not everyone discloses when they use AI. Industry-standard signals we look for can also be missing.' and 'Our technology also isn't perfect. It can make mistakes, and it can miss content that should be labeled.'",
+    "Same post: 'Instagram does not penalize content on the basis of an AI label. However, if our systems identify such AI content as unlabeled, it won't be eligible to appear in recommendations.' and 'Starting today, we are rolling out changes to make unlabeled realistic AI content and, in some instances, profiles posting such content ineligible to appear in recommendations on Instagram.'",
+    "Meta Newsroom, Nick Clegg, 'Labeling AI-Generated Images on Facebook, Instagram and Threads' (2024-02-06, updated 2025-04-01), https://about.fb.com/news/2024/02/labeling-ai-generated-images-on-facebook-instagram-and-threads/ (read 2026-12-14): 'both invisible watermarks and metadata embedded within image files' and 'But it's not yet possible to identify all AI-generated content, and there are ways that people can strip out invisible markers.'"
+  ]
+}
