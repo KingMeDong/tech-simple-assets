@@ -27,6 +27,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 20 | 028-year-in-search | 2026-12-11 18:01 | 17970629943238751 | https://www.instagram.com/reel/Dg0N1B9NX3T/ | 37.5 s | Fri / 18:00 slot (call timed out after 60 s; Reel went live at 18:01:27 and showed in the media list at 18:02:52, no retry) | question + twist | send | Google Year in Search 2026 method (topical fast lane) | none | 2 | B | facts |
 | 21 | 012-bluetooth-trackers | 2026-12-12 18:00 | 18407525191167308 | https://www.instagram.com/reel/Dg2yiijOFVL/ | 40.6 s | Sat / 18:00 slot (on time; call timed out after 60 s, media list showed the Reel at 18:00:46, no retry) | question + twist | send | Bluetooth trackers / crowd-sourced finding networks | none | 2 | pre-B | steps |
 | 22 | 024-incognito | 2026-12-13 18:00 | 18083135999427146 | https://www.instagram.com/reel/Dg5XVLfousE/ | 37.6 s | Sun / 18:00 slot (on time; call returned at once, no timeout) | question + twist | save | incognito mode / what private browsing hides | none | 2 | B | facts |
+| 23 | 018-portrait-mode | 2026-12-14 18:00 | 18352913704254835 | https://www.instagram.com/reel/Dg78JzmuO0j/ | 43.5 s | Mon / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send (seamless loop ending) | portrait mode / depth maps | none | 2 | pre-B | steps |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
