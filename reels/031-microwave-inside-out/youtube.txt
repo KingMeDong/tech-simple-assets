@@ -1,0 +1,13 @@
+TITLE:
+Does a microwave cook food from the inside out?
+
+DESCRIPTION:
+Does a microwave cook food from the inside out?
+Not at all. Microwaves make the water molecules in food vibrate, and that makes heat, so watery food like fresh vegetables can cook faster. In thick food, it's mostly the outer layers that heat this way; the middle gets its heat from the hot outside. That's why the FDA says to stir, rotate and always allow standing time, which finishes the cooking.
+Send this to someone with cold leftovers.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: U.S. FDA (Microwave Oven Radiation; Safe Food Handling).
+#microwave #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)
