@@ -56,11 +56,16 @@ Tue 15, 020 Thu 17).
 
 Topical 2026-12-11: 028 Google Year in Search 2026 (Fri 11.12, facts; queue moved back one day).
 
-Next (batch Mon 2026-12-14, **provisional**: re-picked after the report-free
-72 h check): #21 Microwave inside out · #31 Charging stops at 80% · #35 Can
-Instagram tell a photo is AI? · #34 only if a readable primary source turns up
-before 20 Dec. Watch: Google Year in Search 2026 (topical lane). #22 eSIM
-waits.
+Batch Mon 2026-12-14 (topics confirmed by the 72 h check; B arms continue in
+slot order after 027): **#35 Can Instagram tell a photo is AI?** (Sun 20.12,
+facts) · **#31 Charging stops at 80%** (Mon 21.12, steps) · **#21 Microwave
+inside out** (Tue 22.12, facts). The older pre-B Reels are used up after 020
+(Fri 18.12), so the new ones follow 027 in a row.
+
+Next (batch Thu 2026-12-17, **provisional**): a Christmas or New Year angle
+for 24–31 Dec if a primary source allows (B4); #34 only with a readable
+source; #30 signal bars only with a primary source. Watch the topical lane.
+#22 eSIM waits.
 
 ## Topical lane
 

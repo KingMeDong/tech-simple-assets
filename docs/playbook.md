@@ -303,6 +303,12 @@ live the day after the third breakout and stayed at the first test level (107
 reach, 20% watched, 57% skipped at 15 h). So the account was not simply
 "warmed up": each Reel is judged on its own first viewers. n = 1, a hint.
 
+**Update 2026-12-14:** 024 (incognito, a B Reel) stayed at 98 reach with 66%
+skipped at 15 h. Its twist answered the whole question in the first 3 s, so
+there was nothing left to wait for. The breakouts gave only part of the answer
+first and raised the next question ("Not when you press play"). Keep the twist
+a partial answer (V5); n = 1, a hint.
+
 **Rules since 2026-12-05.** Only n = 3, so these are working rules: review
 them in every two-weekly report.
 
