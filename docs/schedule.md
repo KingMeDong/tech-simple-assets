@@ -48,9 +48,9 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Thu 2026-12-17 18:00 | 026-smart-speaker | evergreen, B rules (share; facts arm; question ending) | ready | 2026-12-10, d1c5df6 | YouTube: same video 026 |
 | Fri 2026-12-18 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
 | Sat 2026-12-19 18:00 | 027-video-blurry | evergreen, B rules (share; steps arm; save ending) | ready | 2026-12-10, d1c5df6 | YouTube: same video 027 |
-| Sun 2026-12-20 18:00 | 029-instagram-ai-photo | evergreen-topical (Instagram AI-label rule of 2 Dec), B rules (share; facts arm; question ending) | in production | — | YouTube: same video 029 |
-| Mon 2026-12-21 18:00 | 030-charging-80 | evergreen, B rules (search; steps arm; save ending) | in production | — | YouTube: same video 030 |
-| Tue 2026-12-22 18:00 | 031-microwave-inside-out | evergreen, B rules (share; facts arm; send ending) | in production | — | YouTube: same video 031 |
+| Sun 2026-12-20 18:00 | 029-instagram-ai-photo | evergreen-topical (Instagram AI-label rule of 2 Dec), B rules (share; facts arm; question ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 029 |
+| Mon 2026-12-21 18:00 | 030-charging-80 | evergreen, B rules (search; steps arm; save ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 030 |
+| Tue 2026-12-22 18:00 | 031-microwave-inside-out | evergreen, B rules (share; facts arm; send ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 031 |
 
 **Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; what YouTube gets that day is for Echo and the owner). No double posts, nothing uploaded twice.
 
