@@ -1,0 +1,13 @@
+TITLE:
+Why does your phone stop charging at 80%?
+
+DESCRIPTION:
+Why does your phone stop charging at 80%?
+It isn't broken. Hours at a full charge wear the battery, so an iPhone with Optimized Battery Charging can pause at 80%, and Pixel's Adaptive Charging finishes right before you usually unplug. Both need about two weeks to learn your routine, and on a trip the pause may not kick in. The notification shows when it'll be full.
+Save this for the next time it stops at 80%.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support (About Charge Limit and Optimized Battery Charging on iPhone); Google Pixel Help (Get the most life from your Pixel phone battery).
+#battery #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

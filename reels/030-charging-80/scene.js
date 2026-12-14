@@ -266,8 +266,8 @@ function SCENE(t, T) {
     let svg = notif(nk, appear(t, cn - 0.15, 0.35), t);
     const ck = appear(t, dn - 0.2, 0.35);
     svg += at(clockIcon(6, 0, C.accent, 38), 955, 835, { s: ck });
-    const full = ease.out(prog(t, cn + 0.2, cn + 1.0));
-    if (full > 0) svg += lbl(`${Math.round(80 + 20 * full)}%`, 540, 1080, 44, CHG, full * 3, "middle", 800);
+    const full = prog(t, cn + 0.2, cn + 6); // charging simply resumes; no instant top-up
+    if (t > cn + 0.2) svg += lbl(`${Math.round(80 + 20 * full)}% · charging resumes`, 540, 1080, 38, CHG, appear(t, cn + 0.2, 0.3, ease.out), "middle", 800);
     return { top: headline(`Need it ${hi("full now?")}`, 84), svg, glow: C.accent };
   }
 
