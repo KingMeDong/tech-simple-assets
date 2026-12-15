@@ -28,6 +28,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 21 | 012-bluetooth-trackers | 2026-12-12 18:00 | 18407525191167308 | https://www.instagram.com/reel/Dg2yiijOFVL/ | 40.6 s | Sat / 18:00 slot (on time; call timed out after 60 s, media list showed the Reel at 18:00:46, no retry) | question + twist | send | Bluetooth trackers / crowd-sourced finding networks | none | 2 | pre-B | steps |
 | 22 | 024-incognito | 2026-12-13 18:00 | 18083135999427146 | https://www.instagram.com/reel/Dg5XVLfousE/ | 37.6 s | Sun / 18:00 slot (on time; call returned at once, no timeout) | question + twist | save | incognito mode / what private browsing hides | none | 2 | B | facts |
 | 23 | 018-portrait-mode | 2026-12-14 18:00 | 18352913704254835 | https://www.instagram.com/reel/Dg78JzmuO0j/ | 43.5 s | Mon / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send (seamless loop ending) | portrait mode / depth maps | none | 2 | pre-B | steps |
+| 24 | 025-not-a-robot | 2026-12-15 18:00 | 18082745246578739 | https://www.instagram.com/reel/Dg-g6OmRnFb/ | 42.9 s | Tue / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send | "I'm not a robot" box / reCAPTCHA risk analysis | none | 2 | B | steps |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
