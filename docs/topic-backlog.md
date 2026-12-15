@@ -116,6 +116,7 @@ takes the next 18:00 slot.
 | 2026-12-12 | Google's Nano Banana 3 image model (9 Dec) and Microsoft's December Patch Tuesday; nothing else new with a primary source in 48 h | — | Google and Microsoft announcements | **no**: a new AI model's internals are not public (no clear "how" answer), and a patch bundle is not something viewers use or see |
 | 2026-12-13 | YouTube Recap 2026 (rolling out since 1 Dec); otherwise only older items (Instagram AI labels, Patch Tuesday, Canva's AI assistant) | — | YouTube help / blog | **no**: YouTube Recap is twelve days old, far past the 48 h window; nothing new in the last 48 h |
 | 2026-12-14 | Apple services outage on 8–9 Dec (App Store, Music, TV; cause not disclosed); Reddit age prediction expanding (around 8 Dec) | — | Apple System Status; Reddit announcement | **no**: both five to six days old; the outage cause is undisclosed (no speculation); nothing new in 48 h |
+| 2026-12-15 | Only small or beta items in 48 h (Samsung Enhance-X app update, WhatsApp username beta); nothing widely used with a primary source | — | — | **no**: niche or beta, no primary source dated this week |
 
 ## Ideas
 
