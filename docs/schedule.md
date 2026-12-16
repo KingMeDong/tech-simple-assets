@@ -44,7 +44,7 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Sun 2026-12-13 18:00 | 024-incognito | evergreen, B rules (share; facts arm; save ending) | published 18:00 ([Reel](https://www.instagram.com/reel/Dg5XVLfousE/)) | 2026-12-07, a1672af | YouTube: 024 uploaded and saved as a nonpublic Studio draft; 18:00 slot missed, no late publication. |
 | Mon 2026-12-14 18:00 | 018-portrait-mode | evergreen (share; seamless loop ending) | published 18:00 ([Reel](https://www.instagram.com/reel/Dg78JzmuO0j/)) | 2026-12-03, d91ead1 | YouTube: same video 018 |
 | Tue 2026-12-15 18:00 | 025-not-a-robot | evergreen, B rules (share; steps arm; send ending) | published 18:00 ([Reel](https://www.instagram.com/reel/Dg-g6OmRnFb/)) | 2026-12-10, d1c5df6 | YouTube: same video 025 |
-| Wed 2026-12-16 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 019 |
+| Wed 2026-12-16 18:00 | 019-touchscreen-gloves | evergreen-seasonal (share; open-question ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhBFtj-PWTX/)) | 2026-12-03, d91ead1 | YouTube: same video 019 |
 | Thu 2026-12-17 18:00 | 026-smart-speaker | evergreen, B rules (share; facts arm; question ending) | ready | 2026-12-10, d1c5df6 | YouTube: same video 026 |
 | Fri 2026-12-18 18:00 | 020-fast-charging | evergreen (search; save ending) | ready | 2026-12-03, d91ead1 | YouTube: same video 020 |
 | Sat 2026-12-19 18:00 | 027-video-blurry | evergreen, B rules (share; steps arm; save ending) | ready | 2026-12-10, d1c5df6 | YouTube: same video 027 |
