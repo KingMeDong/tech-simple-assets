@@ -117,6 +117,7 @@ takes the next 18:00 slot.
 | 2026-12-13 | YouTube Recap 2026 (rolling out since 1 Dec); otherwise only older items (Instagram AI labels, Patch Tuesday, Canva's AI assistant) | — | YouTube help / blog | **no**: YouTube Recap is twelve days old, far past the 48 h window; nothing new in the last 48 h |
 | 2026-12-14 | Apple services outage on 8–9 Dec (App Store, Music, TV; cause not disclosed); Reddit age prediction expanding (around 8 Dec) | — | Apple System Status; Reddit announcement | **no**: both five to six days old; the outage cause is undisclosed (no speculation); nothing new in 48 h |
 | 2026-12-15 | Only small or beta items in 48 h (Samsung Enhance-X app update, WhatsApp username beta); nothing widely used with a primary source | — | — | **no**: niche or beta, no primary source dated this week |
+| 2026-12-16 | AI launches around 14 Dec (Gemini agent that can call and pay in the US, OpenAI computer use for paid macOS users, an open DeepSeek model) | — | Google and OpenAI announcements | **no**: early or paid-only features most viewers don't use yet; model launches have no clear "how does it work" answer for a phone user |
 
 ## Ideas
 
