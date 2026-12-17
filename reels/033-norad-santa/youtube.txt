@@ -10,4 +10,4 @@ Sources: NORAD Tracks Santa, NORAD's official site (noradsanta.org: Why We Track
 #noradsanta #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@4ab33f0e92a3de156397422f21829200d24854bc/reels/033-norad-santa/video.mp4

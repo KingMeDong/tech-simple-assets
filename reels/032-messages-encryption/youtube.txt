@@ -10,4 +10,4 @@ Sources: WhatsApp (Privacy; Blog: End-to-end encryption; WhatsApp Encryption Ove
 #whatsapp #privacy #techexplained
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@4ab33f0e92a3de156397422f21829200d24854bc/reels/032-messages-encryption/video.mp4
