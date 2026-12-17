@@ -1,0 +1,58 @@
+{
+  "id": "033-norad-santa",
+  "title": "Why does the military track Santa on Christmas Eve?",
+  "series": "How it actually works #33",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Why does the military track Santa on Christmas Eve?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "It started with a wrong number.",
+      "pause": 0.4
+    },
+    {
+      "id": "f1",
+      "text": "In nineteen fifty-five, a newspaper ad told kids to call Santa. One child accidentally dialed an unlisted number at a military air defense center.",
+      "pause": 0.4
+    },
+    {
+      "id": "f2",
+      "text": "The colonel who answered told his staff to check the radar for Santa.",
+      "pause": 0.4
+    },
+    {
+      "id": "f3",
+      "text": "In nineteen fifty-eight, NORAD took it over. Now over a thousand volunteers answer hundreds of thousands of calls every Christmas Eve.",
+      "pause": 0.4
+    },
+    {
+      "id": "f4",
+      "text": "And it costs almost no government money, since companies donate the servers, the website, and even the phone lines.",
+      "pause": 0.4
+    },
+    {
+      "id": "pay",
+      "text": "Want to try? The number is one eight seven seven, H I NORAD.",
+      "pause": 0.4
+    },
+    {
+      "id": "cta",
+      "text": "Send this to someone who tracks Santa every year.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "NORAD Tracks Santa (NORAD's official site), NORAD HQ > Why We Track, https://www.noradsanta.org/en/noradhq (site text read 2026-12-17 from the site's own published script bundle, https://www.noradsanta.org/assets/index-DUG2lWeS.js): \"The modern tradition of tracking Santa began in 1955 when a young child accidentally dialed the unlisted phone number of the CONAD Operations Center upon seeing an newspaper advertisement telling kids to call Santa. The Director of Operations, Colonel Harry Shoup, answered the phone and instructed his staff to check the radar for indications of Santa making his way south from the North Pole. Thus a tradition was born, and continued when NORAD was formed in 1958.\"",
+    "Same page, FAQ: \"While the tradition of tracking Santa began purely by accident, NORAD continues to track Santa.\"",
+    "Same page, FAQ: \"NORAD's predecessor, the Continental Air Defense Command (CONAD), began tracking Santa in 1955. NORAD replaced CONAD in 1958 and took over the mission of tracking Santa's flight around the world, and they have been tracking Santa every year since!\"",
+    "Same page, FAQ (How many people support this effort?): \"More than 1,000 Canadian and American uniformed personnel, Department of War civilians, program contributors, and local participants volunteer their time on December 24th to answer the hundreds of thousands of phone calls that flood in from around the world.\"",
+    "Same page, Our Team: \"And while NORAD has the history and the necessary technology to track Santa, the NTS program spends only minimal government funds.\" and \"So, how do we do it? The NTS program is funded through generous contributions from our corporate team. Everything from computer servers, web site design, video imaging, Santa's tracking map, and telephone services are donated.\"",
+    "Same page, FAQ (How much money is spent on this project?): \"The NORAD Tracks Santa program is made possible by volunteers and through the generous support of corporate licensees who bear virtually all of the costs.\"",
+    "Same page, FAQ: \"Yes! The NORAD Tracks Santa Operations Center is fully operational beginning at 4 AM MST on December 24th. You can call 1 877 HI-NORAD (1 877 446-6723) to talk directly to a Santa Tracker at the NORAD Tracks Santa Operations Center who will be able to tell you Santa's current location. Operators are available until midnight MST.\"",
+    "Same page, Why We Track: \"NORAD receives calls from around the world on Dec. 24 asking for Santa's location. Children, families and fans also keep track of Santa's location on the NORAD Tracks Santa® website and our social media platforms.\""
+  ]
+}

@@ -51,6 +51,9 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Sun 2026-12-20 18:00 | 029-instagram-ai-photo | evergreen-topical (Instagram AI-label rule of 2 Dec), B rules (share; facts arm; question ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 029 |
 | Mon 2026-12-21 18:00 | 030-charging-80 | evergreen, B rules (search; steps arm; save ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 030 |
 | Tue 2026-12-22 18:00 | 031-microwave-inside-out | evergreen, B rules (share; facts arm; send ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 031 |
+| Wed 2026-12-23 18:00 | 032-messages-encryption | evergreen, B rules (share; steps arm; send ending) | ready | 2026-12-17, (set at commit) | YouTube: same video 032 |
+| Thu 2026-12-24 18:00 | 033-norad-santa | timely (NORAD Tracks Santa on Christmas Eve; D7), B rules (share; facts arm; send ending) | ready | 2026-12-17, (set at commit) | YouTube: same video 033 |
+| Fri 2026-12-25 18:00 | 034-new-phone-transfer | seasonal (new phones set up at Christmas; D7), B rules (search; steps arm; save ending) | ready | 2026-12-17, (set at commit) | YouTube: same video 034 |
 
 **Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; what YouTube gets that day is for Echo and the owner). No double posts, nothing uploaded twice.
 

@@ -1,0 +1,13 @@
+TITLE:
+How does your new phone copy everything from your old one?
+
+DESCRIPTION:
+How does your new phone copy everything from your old one?
+First, the two phones have to find each other. On iPhone, the old phone needs Bluetooth and Wi-Fi on, with the new one nearby; a new Pixel shows a QR code that the old phone scans. Then the data moves: on iPhone, download from iCloud and you can use the new phone right away, or transfer directly and both phones are busy until it's done. Keep both phones close and plugged in until it's finished. The surprise: from another Android phone to a Pixel, your texts and photos come along, but your home screen layout doesn't (Pixel to Pixel, it does).
+Save this before you set up your new phone.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support (Use Quick Start to transfer data to a new iPhone or iPad); Google Pixel Phone Help (Transfer data from your previous device to a Pixel phone).
+#newphone #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

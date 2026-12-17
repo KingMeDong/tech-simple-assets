@@ -61,12 +61,12 @@ facts) · **#31 Charging stops at 80%** (Mon 21.12, steps) · **#21 Microwave
 inside out** (Tue 22.12, facts). The older pre-B Reels are used up after 020
 (Fri 18.12), so the new ones follow 027 in a row.
 
-Batch Thu 2026-12-17 (D7: timely first; B arms continue after 031):
-**#13 Can anyone read your messages on the way?** (Wed 23.12, steps) ·
-**NORAD Santa history** (Thu 24.12, facts; falls back to #27 autocorrect if
-NORAD's pages can't be read) · **How does your new phone copy everything from
-the old one?** (Fri 25.12, steps; Christmas new-phone setup; falls back to #19
-screen dark at your ear).
+Batch Thu 2026-12-17 (ready; D7: timely first; B arms continue after 031):
+**#13 Can anyone read your WhatsApp messages on the way?** (Reel 032, Wed
+23.12, steps) · **#37 Why does the military track Santa?** (Reel 033, Thu
+24.12, facts; NORAD's own site was readable, so no fallback) · **#36 How does
+your new phone copy everything from the old one?** (Reel 034, Fri 25.12,
+steps).
 
 Next (batch Mon 2026-12-21, **provisional**): New Year's Eve hook for Thu
 31.12 (e.g. how your phone knows it's midnight: network time), plus evergreen
@@ -126,7 +126,7 @@ takes the next 18:00 slot.
 | 2026-12-15 | Only small or beta items in 48 h (Samsung Enhance-X app update, WhatsApp username beta); nothing widely used with a primary source | — | — | **no**: niche or beta, no primary source dated this week |
 | 2026-12-16 | AI launches around 14 Dec (Gemini agent that can call and pay in the US, OpenAI computer use for paid macOS users, an open DeepSeek model) | — | Google and OpenAI announcements | **no**: early or paid-only features most viewers don't use yet; model launches have no clear "how does it work" answer for a phone user |
 | 2026-12-17 | Nothing new with a primary source in 48 h (Google Lyria 4 music model, ChatGPT computer use on macOS for paid users, Oracle earnings) | — | — | **no**: niche or paid-only, or business news |
-| 2026-12-17 | NORAD Tracks Santa 2026 (site live since 1 Dec, phone line and tracker on 24 Dec; widely covered every year) | Why does the military track Santa on Christmas Eve? | NORAD's own Santa site and NORAD/DoD news pages on the 1955 misprinted phone number and the volunteer call centre | **later**: candidate for Thu 24 Dec only if NORAD primary pages are readable; tell the real history and how the call centre works, never present the fiction as fact (no "radar sees the sleigh" claims) |
+| 2026-12-17 | NORAD Tracks Santa 2026 (site live since 1 Dec, phone line and tracker on 24 Dec; widely covered every year) | Why does the military track Santa on Christmas Eve? | NORAD's own Santa site (noradsanta.org: Why We Track, FAQ, Our Team) on the 1955 wrong-number call and the volunteer call centre | **go for Thu 24 Dec: produced as Reel 033 (#37)** on 17 Dec. NORAD's text says the child dialed the unlisted number by accident; it says nothing about a misprint, so the Reel claims none. No "radar sees the sleigh" claims. |
 
 ## Ideas
 
@@ -143,7 +143,7 @@ takes the next 18:00 slot.
 | 10 | published (Reel 006) | How does an app recognise a song in 3 seconds? | It ignores almost all of the music. | A spectrogram shrinks to its peaks: the "fingerprint". | Audio fingerprinting with spectrogram peak pairs (Wang 2003 paper). Name no app on screen. | share |
 | 11 | produced (Reel 019) | How does a touchscreen know it's your finger? | That's why it fails with gloves on. | A sensor grid; the finger bends the electric field. | Projected capacitive sensing; gloves insulate; conductive gloves work. | search |
 | 12 | produced (Reel 015) | How does wireless charging work without touching? | There's still a "wire": a magnetic field. | Two coils, field lines jump between them. | Inductive coupling between coils (Qi standard, Wireless Power Consortium). | search |
-| 13 | idea | What happens when you hit "send" on a message? | Not even the server can read it. | A message is scrambled, travels as gibberish, unlocks only at the end. | Only true for end-to-end encrypted apps; say so. Public-key basics. | share |
+| 13 | produced (Reel 032, WhatsApp only) | What happens when you hit "send" on a message? | Not even the server can read it. | A message is scrambled, travels as gibberish, unlocks only at the end. | Only true for end-to-end encrypted apps; say so. Public-key basics. | share |
 | 14 | published (Reel 010) | Why do login codes change every 30 seconds? | Your phone and the server never talk: they share a secret and the clock. | A secret key + a ticking clock go into a blender; the same 6 digits pop out on phone and server at once. | TOTP, RFC 6238 (30 s time step) and RFC 4226 (HOTP). | share |
 | 15 | produced (Reel 013) | Does dark mode really save battery? | On some screens it saves nothing at all. | Two phones side by side: OLED pixels switching off vs. an LCD backlight that stays on behind black pixels. | OLED pixels emit their own light; LCD uses a backlight. Google's Android Dev Summit 2018 measurements on dark mode power. | search |
 | 16 | produced (Reel 012) | How does a Bluetooth tracker find your lost keys… with no GPS? | Strangers' phones help, without knowing it. | Keys in a café, a passer-by's phone silently relays an encrypted location, a map pin appears on your phone. | Apple Find My network docs / Platform Security guide (end-to-end encrypted, anonymous relays); Google Find My Device network docs. | share |
@@ -169,6 +169,8 @@ takes the next 18:00 slot.
 | 34 | idea (blocked: Ofcom's pages answer automated reads with a bot check, 2026-12-10; needs another primary source or a readable Ofcom page; drop after 20 Dec) | Can Christmas lights slow down your Wi-Fi? | The UK telecoms regulator lists them among things that can interfere. | A tree with fairy lights between a router and a laptop; a signal bar flickers; moving the router fixes it. | Ofcom's own press release / Wi-Fi guidance naming fairy lights; keep the size of the effect to what Ofcom states. Different angle from Reel 004 (microwave): household things around the router, plus what to do. Publish before 25 Dec. | share |
 
 | 35 | produced (Reel 029) | Can Instagram tell if a photo is AI? | Mostly by reading hidden labels inside the file, and those can be stripped. | A photo opens like an envelope: metadata tags and an invisible watermark light up; a "re-saved" copy loses them; the "AI info" tag appears or not. | Meta newsroom (2024) on labelling AI images via C2PA and IPTC signals and invisible markers, and its own statement that markers can be removed; Instagram's 2 Dec 2026 announcement on recommendations and the camera label. Only what Meta states; no claims about other detectors. | share |
+| 36 | produced (Reel 034) | How does your new phone copy everything from the old one? | The phones pair up first, then copy directly or through the cloud. | Two phones side by side, a QR code or Bluetooth handshake, a progress bar. | Apple 102659 (Quick Start, Bluetooth and Wi-Fi on, iCloud vs. direct) and Google 7129740 (Pixel transfer, QR code, what stays behind). | search |
+| 37 | produced (Reel 033) | Why does the military track Santa on Christmas Eve? | It started with a wrong number. | A 1955 newspaper ad, a kid's phone, a military operations center with a radar; then CONAD to NORAD and the volunteer call centre. | NORAD's own site only (1955 call, 1958 handover, 1,000+ volunteers, donated tech, the 1-877-HI-NORAD line). No misprint claim, no sleigh on radar. | share |
 
 ★ = in the queue priority above.
 

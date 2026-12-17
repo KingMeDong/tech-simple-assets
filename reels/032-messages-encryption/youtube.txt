@@ -1,0 +1,13 @@
+TITLE:
+Can anyone read your messages on the way?
+
+DESCRIPTION:
+Can anyone read your messages on the way?
+In some chats, not even the company that delivers them. A personal WhatsApp message is locked with end-to-end encryption on your phone before it leaves. It crosses WhatsApp's servers as scrambled data, and only your friend's phone can unlock it, with a new key for every message. You can check the lock yourself: compare the 60-digit number or scan the QR code on both phones. Some business chats are an exception.
+Send this to your group chat.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: WhatsApp (Privacy; Blog: End-to-end encryption; WhatsApp Encryption Overview, October 2026).
+#whatsapp #privacy #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

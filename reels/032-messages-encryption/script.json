@@ -1,0 +1,48 @@
+{
+  "id": "032-messages-encryption",
+  "title": "Can anyone read your messages on the way?",
+  "series": "How it actually works #32",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "Can anyone read your messages on the way?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "In some chats, not even the company that delivers them.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: a personal WhatsApp message gets locked on your phone, before it leaves. Only you and your friend hold the key.",
+      "pause": 0.3
+    },
+    {
+      "id": "s2",
+      "text": "Step two: it travels through WhatsApp's servers as scrambled data. The company says not even WhatsApp can read it.",
+      "pause": 0.3
+    },
+    {
+      "id": "s3",
+      "text": "Step three: only your friend's phone can unlock it. And every single message gets a brand-new key.",
+      "pause": 0.4
+    },
+    {
+      "id": "surprise",
+      "text": "The surprise: you can check the lock yourself. Compare a 60-digit number, or scan a QR code, on both phones. If they match, no one is in the middle. Not even WhatsApp.",
+      "pause": 0.35
+    },
+    {
+      "id": "cta",
+      "text": "Send this to your group chat.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "WhatsApp, 'Privacy' page, https://www.whatsapp.com/privacy (read 2026-12-17): 'With end-to-end encryption on WhatsApp, your personal messages, photos, calls and more stay between you and the people you choose, meaning not even WhatsApp can see them.'; 'Personal messages, calls, photos and videos are secured with a lock with end-to-end encryption on WhatsApp, only the recipient and you have the special key needed to unlock and read them.' (personal messages are locked; only you and the recipient have the key; not even WhatsApp can see them)",
+    "WhatsApp Blog, 'End-to-end encryption', https://blog.whatsapp.com/end-to-end-encryption (read 2026-12-17): 'when you send a message, the only person who can read it is the person or group chat that you send that message to. No one can see inside that message. Not cybercriminals. Not hackers. Not oppressive regimes. Not even us.'; 'end-to-end encryption is on by default and all the time.' (not even the company that delivers them; caption: on by default)",
+    "WhatsApp, 'WhatsApp Encryption Overview' (Technical white paper, Version 10, updated October 30, 2026), https://www.whatsapp.com/security/WhatsApp-Security-Whitepaper.pdf (read 2026-12-17): 'WhatsApp defines end-to-end encryption as communications that remain encrypted from a device controlled by the sender to one controlled by the recipient, where no third parties, not even WhatsApp or our parent company Meta, can access the content in between.'; 'This end-to-end encryption protocol is designed to prevent third parties and WhatsApp from having plaintext access to messages or calls.'; 'Communication between WhatsApp clients and WhatsApp chat servers is layered within a separate encrypted channel'; 'The sender transmits the single ciphertext message to the server, which does server-side fan-out to all group participants.'; 'Note: The WhatsApp server has no access to the client's private keys, though when a business user uses the WhatsApp Business Platform Cloud API (as indicated via a system message), Meta will have access to their private keys.'; 'WhatsApp does not consider communications with Meta services, or communications with businesses using Cloud API, to be end-to-end encrypted.'; 'The Message Key changes for each message transmitted, and is ephemeral, such that the Message Key used to encrypt a message cannot be reconstructed from the session state after a message has been transmitted or received.'; 'WhatsApp users additionally have the option to verify the keys of their devices and the devices of the users with which they are communicating in end-to-end encrypted chats, so that they are able to confirm that an unauthorized third party (or WhatsApp) has not initiated a man-in-the-middle attack. Verification can be done by scanning the QR code or by comparing the 60-digit number between two primary devices.'; 'When either device scans the other's QR code, the keys and the Cloud API companion flag are compared to ensure that what is in the QR code matches the Identity Key and the Cloud API companion flag as retrieved from the server.' (locked on the sender's device and unlocked only on the recipient's; travels through the servers as ciphertext; a new key for every message; the 60-digit number / QR check; scope: not business Cloud API or Meta services chats)"
+  ]
+}

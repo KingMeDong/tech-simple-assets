@@ -1,0 +1,47 @@
+{
+  "id": "034-new-phone-transfer",
+  "title": "How does your new phone copy everything from your old one?",
+  "series": "How it actually works #34",
+  "segments": [
+    {
+      "id": "hook",
+      "text": "How does your new phone copy everything from your old one?",
+      "pause": 0.3
+    },
+    {
+      "id": "twist",
+      "text": "First, the two phones have to find each other.",
+      "pause": 0.4
+    },
+    {
+      "id": "s1",
+      "text": "Step one: they pair up. An iPhone needs Bluetooth and Wi-Fi on, and the new one nearby. A new Pixel shows a QR code, and the old phone scans it.",
+      "pause": 0.3
+    },
+    {
+      "id": "s2",
+      "text": "Step two: the data moves. On iPhone, pick iCloud, and you can use the new phone right away. Go direct, and both phones are busy until it's done.",
+      "pause": 0.3
+    },
+    {
+      "id": "s3",
+      "text": "Step three: keep both phones close and plugged in until it's finished.",
+      "pause": 0.4
+    },
+    {
+      "id": "left",
+      "text": "The surprise: from another Android to a Pixel, your texts and photos come along, but your home screen layout doesn't.",
+      "pause": 0.3
+    },
+    {
+      "id": "cta",
+      "text": "Save this before you set up your new phone.",
+      "pause": 0.1
+    }
+  ],
+  "end_card_seconds": 0.6,
+  "sources": [
+    "Apple Support, 'Use Quick Start to transfer data to a new iPhone or iPad', https://support.apple.com/en-us/102659 (published 2026-11-17, read 2026-12-17): 'If you have another iPhone or iPad with iOS 11, iPadOS 13, or later, you can use Quick Start to automatically set up your new device. Quick Start occupies both devices, so make sure that your devices have been updated to the latest version of iOS or iPadOS and choose a time when you won't need to use your current device for several minutes.'; 'Make sure that your current device is connected to Wi-Fi and Bluetooth is on. Unlock your current device and navigate to the Home Screen. Turn on your new device and place it near your current device.'; 'Choose how you want to transfer your data.'; 'If you download from iCloud, your apps and data download in the background so that you can start using your new device right away.'; 'If you transfer directly from your previous device, you'll need to wait for the transfer to complete on both devices before you can use them.'; 'Keep your devices near each other and plugged in to power until the data migration process is complete. Transfer times can vary based on factors such as network conditions and the amount of data being transferred.'; 'You can also transfer data to a new iPhone using a wired connection or an iCloud or computer backup.'",
+    "Google Pixel Phone Help, 'Transfer data from your previous device to a Pixel phone', https://support.google.com/pixelphone/answer/7129740 (read 2026-12-17): 'Prepare your devices: Fully charge both phones. Make sure both phones have a strong Wi-Fi connection. Keep them near each other. Have a USB-C cable (Optional).'; 'You can transfer data such as texts, photos, music, contacts, calendars, and apps from a current Android device or a current Pixel phone.'; 'You can pair your previous Android or Pixel device with your new Pixel phone to transfer data wirelessly, with a cable, or both. Based on your connection, your Pixel phone automatically detects the best option for data transfer.' (section 'Transfer data to Pixel 8 & later'); 'Step 1: Pair your devices ... On the notification on your previous Android device, tap Set up. A QR code scanner appears. ... To scan the QR code on your new Pixel phone, use your previous Android or Pixel device.'; 'Some data stored in apps that are specific to devices from other manufacturers may not transfer.'; table 'What data does or doesn't automatically transfer to your new Pixel' (columns 'Other Android to Pixel' / 'Pixel to Pixel'): 'Text messages + attachments: Yes / Yes'; 'Photos and Videos: Yes / Yes'; 'Home screen layout: No / Yes'; 'Recordings: No / Yes'; 'Apps: Yes** / Yes' with '**Data will transfer if the app was downloaded or purchased through Google Play Store.'; 'Some apps need time to download and install and may take time to show up.'"
+  ]
+}

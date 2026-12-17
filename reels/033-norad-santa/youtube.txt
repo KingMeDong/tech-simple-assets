@@ -1,0 +1,13 @@
+TITLE:
+Why does the military track Santa on Christmas Eve?
+
+DESCRIPTION:
+Why does the military track Santa on Christmas Eve?
+It started with a wrong number. In 1955, a newspaper ad told kids to call Santa, and one child accidentally dialed the unlisted number of a military air defense operations center (CONAD). The Director of Operations, Colonel Harry Shoup, answered and had his staff check the radar for Santa. NORAD took the tradition over in 1958. Today more than 1,000 volunteers answer hundreds of thousands of calls on December 24, and NORAD says the program uses only minimal government funds: companies donate the servers, website and phone services. You can call 1-877-HI-NORAD (1-877-446-6723) on December 24 from 4 a.m. to midnight MST, or follow along on noradsanta.org.
+Send this to someone who tracks Santa every year.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: NORAD Tracks Santa, NORAD's official site (noradsanta.org: Why We Track, FAQ, Our Team).
+#noradsanta #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)
