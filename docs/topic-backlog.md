@@ -118,6 +118,8 @@ takes the next 18:00 slot.
 | 2026-12-14 | Apple services outage on 8–9 Dec (App Store, Music, TV; cause not disclosed); Reddit age prediction expanding (around 8 Dec) | — | Apple System Status; Reddit announcement | **no**: both five to six days old; the outage cause is undisclosed (no speculation); nothing new in 48 h |
 | 2026-12-15 | Only small or beta items in 48 h (Samsung Enhance-X app update, WhatsApp username beta); nothing widely used with a primary source | — | — | **no**: niche or beta, no primary source dated this week |
 | 2026-12-16 | AI launches around 14 Dec (Gemini agent that can call and pay in the US, OpenAI computer use for paid macOS users, an open DeepSeek model) | — | Google and OpenAI announcements | **no**: early or paid-only features most viewers don't use yet; model launches have no clear "how does it work" answer for a phone user |
+| 2026-12-17 | Nothing new with a primary source in 48 h (Google Lyria 4 music model, ChatGPT computer use on macOS for paid users, Oracle earnings) | — | — | **no**: niche or paid-only, or business news |
+| 2026-12-17 | NORAD Tracks Santa 2026 (site live since 1 Dec, phone line and tracker on 24 Dec; widely covered every year) | Why does the military track Santa on Christmas Eve? | NORAD's own Santa site and NORAD/DoD news pages on the 1955 misprinted phone number and the volunteer call centre | **later**: candidate for Thu 24 Dec only if NORAD primary pages are readable; tell the real history and how the call centre works, never present the fiction as fact (no "radar sees the sleigh" claims) |
 
 ## Ideas
 
