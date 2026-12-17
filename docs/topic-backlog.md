@@ -61,10 +61,17 @@ facts) · **#31 Charging stops at 80%** (Mon 21.12, steps) · **#21 Microwave
 inside out** (Tue 22.12, facts). The older pre-B Reels are used up after 020
 (Fri 18.12), so the new ones follow 027 in a row.
 
-Next (batch Thu 2026-12-17, **provisional**): a Christmas or New Year angle
-for 24–31 Dec if a primary source allows (B4); #34 only with a readable
-source; #30 signal bars only with a primary source. Watch the topical lane.
-#22 eSIM waits.
+Batch Thu 2026-12-17 (D7: timely first; B arms continue after 031):
+**#13 Can anyone read your messages on the way?** (Wed 23.12, steps) ·
+**NORAD Santa history** (Thu 24.12, facts; falls back to #27 autocorrect if
+NORAD's pages can't be read) · **How does your new phone copy everything from
+the old one?** (Fri 25.12, steps; Christmas new-phone setup; falls back to #19
+screen dark at your ear).
+
+Next (batch Mon 2026-12-21, **provisional**): New Year's Eve hook for Thu
+31.12 (e.g. how your phone knows it's midnight: network time), plus evergreen
+B (#27 autocorrect, #19 proximity sensor, #30 signal bars if sourced). #22
+eSIM waits.
 
 ## Topical lane
 

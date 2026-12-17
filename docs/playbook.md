@@ -309,6 +309,13 @@ there was nothing left to wait for. The breakouts gave only part of the answer
 first and raised the next question ("Not when you press play"). Keep the twist
 a partial answer (V5); n = 1, a hint.
 
+**Update 2026-12-17 (D7):** Holding viewers is not enough on its own. 018
+and 025 kept viewers as well as 023 (30–35% watched, 34% skipped) but drew
+no likes and stayed near 110. The Reels that went far were timely (017, 021,
+028) or an everyday debate (013) and drew likes. So B4 comes first: every
+slot with a timely or seasonal hook gets one; evergreen B topics fill the
+rest.
+
 **Rules since 2026-12-05.** Only n = 3, so these are working rules: review
 them in every two-weekly report.
 
