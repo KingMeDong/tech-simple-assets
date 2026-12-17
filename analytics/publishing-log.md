@@ -30,6 +30,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 23 | 018-portrait-mode | 2026-12-14 18:00 | 18352913704254835 | https://www.instagram.com/reel/Dg78JzmuO0j/ | 43.5 s | Mon / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send (seamless loop ending) | portrait mode / depth maps | none | 2 | pre-B | steps |
 | 24 | 025-not-a-robot | 2026-12-15 18:00 | 18082745246578739 | https://www.instagram.com/reel/Dg-g6OmRnFb/ | 42.9 s | Tue / 18:00 slot (on time; call returned at once, no timeout) | question + twist | send | "I'm not a robot" box / reCAPTCHA risk analysis | none | 2 | B | steps |
 | 25 | 019-touchscreen-gloves | 2026-12-16 18:00 | 18139657711781482 | https://www.instagram.com/reel/DhBFtj-PWTX/ | 43.5 s | Wed / 18:00 slot (on time; call returned at once, no timeout) | question + twist | question | touchscreens and gloves / capacitive sensing | none | 2 | pre-B | steps |
+| 26 | 026-smart-speaker | 2026-12-17 18:00 | 17916821337563582 | https://www.instagram.com/reel/DhDqh4IiqFN/ | 37.1 s | Thu / 18:00 slot (on time; call returned at once, no timeout) | question + twist | question | smart speakers / on-device wake-phrase detection | none | 2 | B | facts |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
