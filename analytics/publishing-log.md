@@ -32,6 +32,7 @@ Metrics live in `analytics/metrics.md` (72 h and 7 d pulls).
 | 25 | 019-touchscreen-gloves | 2026-12-16 18:00 | 18139657711781482 | https://www.instagram.com/reel/DhBFtj-PWTX/ | 43.5 s | Wed / 18:00 slot (on time; call returned at once, no timeout) | question + twist | question | touchscreens and gloves / capacitive sensing | none | 2 | pre-B | steps |
 | 26 | 026-smart-speaker | 2026-12-17 18:00 | 17916821337563582 | https://www.instagram.com/reel/DhDqh4IiqFN/ | 37.1 s | Thu / 18:00 slot (on time; call returned at once, no timeout) | question + twist | question | smart speakers / on-device wake-phrase detection | none | 2 | B | facts |
 | 27 | 020-fast-charging | 2026-12-18 18:00 | 18091756961543765 | https://www.instagram.com/reel/DhGPTk0B2xy/ | 45.5 s | Fri / 18:00 slot (on time; call returned at once, no timeout) | question + twist | save | fast charging / USB Power Delivery negotiation | none | 2 | pre-B | steps |
+| 28 | 027-video-blurry | 2026-12-19 18:00 | 18659157163023209 | https://www.instagram.com/reel/DhI0HSLvK5k/ | 44.7 s | Sat / 18:00 slot (on time; call timed out after 60 s, media list showed the Reel at 18:00:49, no retry) | question + twist | save | video streaming / adaptive bitrate (HLS) | none | 2 | B | steps |
 
 **Note 2026-11-23:** The publish call for 002 timed out after 60 s while Instagram was still processing the video. A fresh `get_data` 2 minutes later showed the Reel live (17:29:38 UTC), so no retry was made. Published version: approved commit 833a45a.
 
