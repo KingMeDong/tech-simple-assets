@@ -48,7 +48,7 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Thu 2026-12-17 18:00 | 026-smart-speaker | evergreen, B rules (share; facts arm; question ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhDqh4IiqFN/)) | 2026-12-10, d1c5df6 | YouTube: same video 026 |
 | Fri 2026-12-18 18:00 | 020-fast-charging | evergreen (search; save ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhGPTk0B2xy/)) | 2026-12-03, d91ead1 | YouTube: verified file received by Studio; 18:00 slot missed after upload approval. No scheduling or publication confirmed. |
 | Sat 2026-12-19 18:00 | 027-video-blurry | evergreen, B rules (share; steps arm; save ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhI0HSLvK5k/)) | 2026-12-10, d1c5df6 | YouTube: same video 027 |
-| Sun 2026-12-20 18:00 | 029-instagram-ai-photo | evergreen-topical (Instagram AI-label rule of 2 Dec), B rules (share; facts arm; question ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 029 |
+| Sun 2026-12-20 18:00 | 029-instagram-ai-photo | evergreen-topical (Instagram AI-label rule of 2 Dec), B rules (share; facts arm; question ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhLY59SRWY3/)) | 2026-12-14, 0a3195c | YouTube: same video 029 |
 | Mon 2026-12-21 18:00 | 030-charging-80 | evergreen, B rules (search; steps arm; save ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 030 |
 | Tue 2026-12-22 18:00 | 031-microwave-inside-out | evergreen, B rules (share; facts arm; send ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 031 |
 | Wed 2026-12-23 18:00 | 032-messages-encryption | evergreen, B rules (share; steps arm; send ending) | ready | 2026-12-17, 9e90a55 | YouTube: same video 032 |
