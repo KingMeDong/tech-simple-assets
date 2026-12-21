@@ -446,9 +446,10 @@ analytics/                publishing log, metrics.csv, followers.csv,
   channel as a 30-day test, and only then more. Money and health niches are
   out (error risk and YouTube's strictness).
 - **Posting frequency:** daily for now (Buffer: 6–9 posts/week gave more reach
-  per post as long as quality held). Reviewed in the 2026-12-07 report:
-  **keep daily** (per-Reel reach rose while posting daily). Next review
-  2026-12-21; fall back to 5/week if quality or per-Reel numbers drop.
+  per post as long as quality held). Reviewed in the 2026-12-07 and
+  2026-12-21 reports: **keep daily** (per-Reel reach rose while posting
+  daily; rolling median 106 → 112). Next review 2027-01-04; fall back to
+  5/week if quality or per-Reel numbers drop.
 - **Costs to watch:** Claude usage (each Reel takes substantial compute) and
   Windsor (trial). Zapier costs nothing while it isn't used.
 - **YouTube uploads:** Echo's browser route passed a private test. Recurring
@@ -668,3 +669,10 @@ analytics/                publishing log, metrics.csv, followers.csv,
   3,600 non-followers saw the breakouts and nobody followed, so the profile
   comes first (owner uploads the profile picture and pins 017, 021, 013); no
   follow CTA inside the Reels yet. This batch: #32, #33, #29 as planned.
+- **2026-12-21 · v1.9:** Second two-weekly report (`analytics/reports/2026-12-21.md`).
+  D4 (topic rules B1–B4) closed as keep: B vs. older Reels of the same weeks,
+  median reach 138 vs. 103, 32% vs. 18% watched. Daily posting kept. New
+  decisions: D8 tests a follow reason inside the Reels (in pairs, playbook
+  experiment 11), because followers stayed at 2 through about 7,000 reach;
+  D9 picks evergreen topics from shared worries or annoyances (playbook B5).
+  This batch: #28, #39, #38 and #40 (New Year's Eve).

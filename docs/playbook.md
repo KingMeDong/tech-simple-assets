@@ -119,7 +119,7 @@ Voice: AI text-to-speech. Script written and fact-checked by a human.
 | C1 | The first caption sentence is the exact question in searchers' words, containing the main keyword. | OFF | H | [IG Search](https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works/), [PPC Land](https://ppc.land/instagram-content-becomes-searchable-on-google-starting-july-10/) |
 | C2 | 30–90 words in this order: question → 2–3 plain sentences using 2–3 keyword variants → one CTA → AI disclosure → hashtags. | DATA | M | [Socialinsider](https://www.socialinsider.io/blog/social-media-caption-length-best-practices/) |
 | C3 | Three specific hashtags (hard maximum five): one format tag plus one or two topic tags. No #fyp, #viral or #explore, and no hashtags in comments. | OFF + DATA | H (≤5) / M (3) | [SMT](https://www.socialmediatoday.com/news/instagram-implements-new-limits-on-hashtag-use/808309/), [Metricool](https://metricool.com/press-release-instagram-study-2026/) |
-| C4 | One CTA per Reel, tied to the topic: a targeted send, a utility save, or an open question. Rotate the types; never "comment YES". | OFF + DATA → inf. | M | [SMT Jun 2024](https://www.socialmediatoday.com/news/instagram-clarifies-advice-single-word-ctas-longer-reels/718151/), [Metricool](https://metricool.com/press-release-instagram-study-2026/) |
+| C4 | One CTA per Reel, tied to the topic: a targeted send, a utility save, or an open question. Rotate the types; never "comment YES" During experiment 11, "Follow for one of these every day." is the fourth type, used in pairs. | OFF + DATA → inf. | M | [SMT Jun 2024](https://www.socialmediatoday.com/news/instagram-clarifies-advice-single-word-ctas-longer-reels/718151/), [Metricool](https://metricool.com/press-release-instagram-study-2026/) |
 | C5 | Any on-screen or spoken CTA lasts 2 s or less, comes after the payoff, and never appears in the first 3 s. | OPN | M | [Socialync](https://www.socialync.io/blog/short-form-video-structure-guide-2026) |
 | C6 | Profile: public Creator account. Name field with keywords (e.g. "Tech Simple Explained · How tech works"). Bio states the promise in search words and includes the AI-narration note. Searchability stays on. | OFF | H | [IG Search](https://about.instagram.com/blog/announcements/break-down-how-instagram-search-works/), [PPC Land](https://ppc.land/instagram-content-becomes-searchable-on-google-starting-july-10/) |
 | C7 | Keep the topic signal consistent (everyday consumer tech), so that viewers' editable "Your Algorithm" topics and the ranking can place us. | OFF (feature) → inf. | L | [Keywords Everywhere](https://keywordseverywhere.com/news/instagram-algorithm-updates/) |
@@ -316,6 +316,17 @@ no likes and stayed near 110. The Reels that went far were timely (017, 021,
 slot with a timely or seasonal hook gets one; evergreen B topics fill the
 rest.
 
+**Update 2026-12-21 (report, D4 closed as keep; D8, D9):** Six B Reels
+against the six older Reels shown between them: median reach 138 vs. 103,
+32% vs. 18% of the video watched, 40% vs. 56% skipped, 0.96% vs. 0% likes per
+reach. The rules lift every Reel, so they stay the standard. The big jumps
+still come from timely topics (D7) and from evergreen topics that draw likes:
+023 (black screenshots, 275 reach) and 026 (is your speaker listening, 160)
+were a shared annoyance and a shared worry, while the curiosity topics 022,
+024 and 025 stayed at 99–117. Hence B5 (D9). Followers stayed at 2 through
+about 7,000 reach, so a follow reason inside the Reels is now tested
+(experiment 11, D8).
+
 **Rules since 2026-12-05.** Only n = 3, so these are working rules: review
 them in every two-weekly report.
 
@@ -325,6 +336,7 @@ them in every two-weekly report.
 | B2 | **Check a belief.** Prefer hooks that test something people assume or do ("Does X really…?", "When does X count?", "Is your X really…?") over a neutral "How does X work?". The twist in the first 3 s says the assumption is wrong or incomplete, and only primary sources may settle it. | OWN DATA (n = 3) | L–M |
 | B3 | **A usable payoff.** The answer contains a concrete number or rule the viewer can check or use today, often on their own phone, and the Reel ends on a takeaway worth sending. | OWN DATA (n = 3) | L–M |
 | B4 | **Topical first.** Moments everyone is talking about this week (annual features like Wrapped, launches, seasonal habits) keep priority through the fast lane (CLAUDE.md 6a). | OWN DATA (2 of 3) | M |
+| B5 | **Evergreen = a shared worry or annoyance.** When no timely hook fits, pick something viewers worry about or are annoyed by and argue about (Is my phone listening? Why is my screenshot black? Does closing apps help?), not a curiosity about how a machine works. | OWN DATA (2 vs. 3, D9) | L |
 
 Unchanged: the topic question as the first words and the on-screen title,
 length, look, voice and the hard rules. B2 never turns into bait: the claim
@@ -342,3 +354,4 @@ in the hook must be true and answered in the video (E5).
 8. **Trial Reels threshold:** at 200 followers, attempt one trial publish via Windsor and record the response; repeat at 1,000 if it is refused.
 9. **Follow attribution:** does the 48-hour follower change track shares ÷ reach or views better? If neither does, follows depend on the profile and series more than on single Reels.
 10. **Structure (since 2026-12-05):** three numbered steps (V5) vs a chain of 3–4 surprising facts without step labels (as in 013 and 017), on topics that pass B1–B3. Arms alternate in slot order, at least 6 Reels per arm, measured by average watch time, share of the video watched, skip rate and reach. The arm is logged in the publishing log's hook column (e.g. "question + twist · facts").
+11. **Follow reason (since 2026-12-21, D8):** the one spoken CTA alternates in pairs in slot order: two new Reels end on "Follow for one of these every day.", the next two on a topic CTA (send, save or question). Pairs keep the follow arm from always meeting the same structure arm (experiment 10 alternates one by one). Measured by the follower change between the daily snapshots per 1,000 reach, plus shares and likes per reach; at least 6 Reels per arm. The caption's CTA line repeats the spoken one. A plain follow reason is not engagement bait (E5 lists "comment YES" and "tag 5 friends"); never promise anything the channel doesn't do.
