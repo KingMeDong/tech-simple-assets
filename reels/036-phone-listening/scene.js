@@ -4,7 +4,7 @@
 // see more (Android: which app; iPhone: Control Center says an app recently used it), then switch the mic off
 // for apps that don't need it (Settings > Privacy & Security > Microphone). Payoff: what Meta says it does
 // and doesn't use for ads. Rules = B (B1, B2, B3, B5), structure arm = steps, CTA = follow (experiment 11).
-// Sources: Apple Support 102512 and iPhone User Guide "Control access to hardware features on iPhone";
+// Sources: Apple iPhone User Guide "Control access to hardware features on iPhone";
 // Android Help 13532937 and AOSP "Privacy indicators"; Meta Newsroom 2025-10-01; Facebook for Business 2020-06-11.
 // Accuracy notes for the visuals: phones, panels, cards, toggles and icons are our own drawings in the channel
 // palette, not Apple's, Google's or Meta's design. App names ("Voice Notes", "Flashlight", "Game") and the panel
@@ -140,7 +140,7 @@ function SCENE(t, T) {
       svg += at(phone({ content, glow: i === 0 ? (oK > 0.5 ? ORANGE : null) : (gK > 0.5 ? GREEN : null) }), x, Y1, { s: S1 });
     });
     svg += lbl("iPhone", PH_L, 1050, 36, C.ink, appear(t, ip - 0.1, 0.3, ease.out));
-    svg += lbl("Android", PH_R, 1050, 36, C.ink, appear(t, an - 0.1, 0.3, ease.out));
+    svg += lbl("Android 12+", PH_R, 1050, 36, C.ink, appear(t, an - 0.1, 0.3, ease.out));
     // zoom lenses over each phone's top corner
     const lo = appear(t, or, 0.4) * (1 - off), lg = appear(t, gr, 0.4) * (1 - off);
     svg += at(lens(ORANGE, lo, t, mic(C.ink), 80), PH_L + 90, 560);

@@ -1,51 +1,50 @@
 {
-  "id": "036-phone-listening",
-  "title": "Is your phone listening to you for ads?",
-  "series": "How it actually works #36",
-  "segments": [
-    {
-      "id": "hook",
-      "text": "Is your phone listening to you for ads?",
-      "pause": 0.3
-    },
-    {
-      "id": "twist",
-      "text": "You don't have to guess. Your phone tells you.",
-      "pause": 0.4
-    },
-    {
-      "id": "s1",
-      "text": "Step one: look at the top of your screen. On iPhone, an orange dot means an app is using the mic. On Android, it's a green indicator. No dot? Then no app is listening.",
-      "pause": 0.3
-    },
-    {
-      "id": "s2",
-      "text": "Step two: swipe down. On Android, tap it to see which app. On iPhone, Control Center says when an app recently used it.",
-      "pause": 0.3
-    },
-    {
-      "id": "s3",
-      "text": "Step three: switch the mic off for apps that don't need it. On iPhone, that's in Settings, Privacy and Security, Microphone.",
-      "pause": 0.4
-    },
-    {
-      "id": "meta",
-      "text": "And Meta says it doesn't use your microphone for ads. For ads, it uses what you do in its apps, and what businesses share with it.",
-      "pause": 0.35
-    },
-    {
-      "id": "cta",
-      "text": "Follow for one of these every day.",
-      "pause": 0.1
-    }
-  ],
-  "end_card_seconds": 0.6,
-  "sources": [
-    "Apple Support, 'About the orange and green indicators in your iPhone status bar', https://support.apple.com/en-us/102512 (published October 22, 2026; read 2026-12-21): 'With iOS 14 or later, an orange dot, an orange square, or a green dot indicates when the microphone or camera is being used by an app.'; 'An orange indicator means the microphone is being used by an app on your iPhone.'; 'A green indicator means either the camera only or the camera and microphone are being used by an app on your iPhone.' (step 1: on iPhone an orange dot means an app is using the mic)",
-    "Apple, iPhone User Guide, 'Control access to hardware features on iPhone', https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios (read 2026-12-21): 'Note: Whenever an app uses the camera (including when the camera and microphone are used together), a green indicator appears. An orange indicator appears whenever an app uses the microphone without the camera. Also, a message appears at the top of Control Center to inform you when an app has recently used either.'; 'Go to Settings > Privacy & Security.'; 'Tap a hardware feature, such as Camera, Bluetooth, Local Network, or Microphone.'; 'The list shows the apps that requested access. You can turn access on or off for any app on the list.' (step 1: no dot, no app on the mic; step 2: Control Center says when an app recently used it; step 3: Settings, Privacy and Security, Microphone, switch it off)",
-    "Android Help, 'Check if your Android camera or microphone is on or off', https://support.google.com/android/answer/13532937?hl=en (read 2026-12-21): 'Important : Some of these steps work only on Android 12 and up.'; 'When apps use your camera or mic, a green indicator will show at the top right corner of your screen.'; 'Swipe down and tap on the indicator.'; 'Tap once to check which app or service is using your camera or microphone.'; 'Tap again to manage permissions.'; 'Swiping down may not work on all devices.' (step 1: on Android a green indicator; step 2: swipe down, tap it to see which app; step 3 on Android: manage permissions)",
-    "Android Open Source Project, 'Privacy indicators', https://source.android.com/docs/core/permissions/privacy-indicators (read 2026-12-21): 'Status bar icons show each time an app has ongoing user-sensitive microphone, camera, or location access. Users can tap these icons and see which apps are accessing the microphone, camera, location, or a combination of these items.' (no dot, no app listening, Android side)",
-    "Meta Newsroom, 'Improving Your Recommendations on Our Apps With AI at Meta', https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/ (published 2025-10-01; read 2026-12-21): 'We don’t use your microphone unless you’ve given us permission and are actively using a feature that requires the microphone.' (Meta's current position, supports the attributed line)",
-    "Facebook for Business, 'Good Questions, Real Answers: How Does Facebook Use Machine Learning to Deliver Ads?', https://www.facebook.com/business/news/good-questions-real-answers-how-does-facebook-use-machine-learning-to-deliver-ads (June 11, 2020; read 2026-12-21): 'Facebook does not use the content of people’s text messages or phones’ microphone to inform ads or to change what they see in News Feed.'; 'Audiences are created based on categories like age and gender, as well as actions people take on our apps such as liking a Facebook Page or clicking on an ad.'; 'Examples of behaviors off Facebook that the models consider include things a person does outside of Facebook that businesses share with us via our Business Tools, like visiting a website, purchasing a product or installing an app.' (Meta says it doesn't use your microphone for ads; for ads it uses what you do in its apps and what businesses share with it)"
-  ]
+ "id": "036-phone-listening",
+ "title": "Is your phone listening to you for ads?",
+ "series": "How it actually works #36",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Is your phone listening to you for ads?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "You don't have to guess. Your phone tells you.",
+   "pause": 0.4
+  },
+  {
+   "id": "s1",
+   "text": "Step one: look at the top of your screen. On iPhone, an orange dot means an app is using the mic. On Android twelve and up, it's a green indicator. No dot? Then no app is listening.",
+   "pause": 0.3
+  },
+  {
+   "id": "s2",
+   "text": "Step two: swipe down. On Android, tap it to see which app. On iPhone, Control Center says when an app recently used it.",
+   "pause": 0.3
+  },
+  {
+   "id": "s3",
+   "text": "Step three: switch the mic off for apps that don't need it. On iPhone, that's in Settings, Privacy and Security, Microphone.",
+   "pause": 0.4
+  },
+  {
+   "id": "meta",
+   "text": "And Meta says it doesn't use your microphone for ads. For ads, it uses what you do in its apps, and what businesses share with it.",
+   "pause": 0.35
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple, iPhone User Guide, 'Control access to hardware features on iPhone', https://support.apple.com/guide/iphone/control-access-to-hardware-features-iph168c4bbd5/ios (read 2026-12-21): 'Note: Whenever an app uses the camera (including when the camera and microphone are used together), a green indicator appears. An orange indicator appears whenever an app uses the microphone without the camera. Also, a message appears at the top of Control Center to inform you when an app has recently used either.'; 'Go to Settings > Privacy & Security.'; 'Tap a hardware feature, such as Camera, Bluetooth, Local Network, or Microphone.'; 'The list shows the apps that requested access. You can turn access on or off for any app on the list.' (step 1: no dot, no app on the mic; step 2: Control Center says when an app recently used it; step 3: Settings, Privacy and Security, Microphone, switch it off)",
+  "Android Help, 'Check if your Android camera or microphone is on or off', https://support.google.com/android/answer/13532937?hl=en (read 2026-12-21): 'Important : Some of these steps work only on Android 12 and up.'; 'When apps use your camera or mic, a green indicator will show at the top right corner of your screen.'; 'Swipe down and tap on the indicator.'; 'Tap once to check which app or service is using your camera or microphone.'; 'Tap again to manage permissions.'; 'Swiping down may not work on all devices.' (step 1: on Android a green indicator; step 2: swipe down, tap it to see which app; step 3 on Android: manage permissions)",
+  "Android Open Source Project, 'Privacy indicators', https://source.android.com/docs/core/permissions/privacy-indicators (read 2026-12-21): 'Status bar icons show each time an app has ongoing user-sensitive microphone, camera, or location access. Users can tap these icons and see which apps are accessing the microphone, camera, location, or a combination of these items.' (no dot, no app listening, Android side)",
+  "Meta Newsroom, 'Improving Your Recommendations on Our Apps With AI at Meta', https://about.fb.com/news/2025/10/improving-your-recommendations-apps-ai-meta/ (published 2025-10-01; read 2026-12-21): 'We don’t use your microphone unless you’ve given us permission and are actively using a feature that requires the microphone.' (Meta's current position, supports the attributed line)",
+  "Facebook for Business, 'Good Questions, Real Answers: How Does Facebook Use Machine Learning to Deliver Ads?', https://www.facebook.com/business/news/good-questions-real-answers-how-does-facebook-use-machine-learning-to-deliver-ads (June 11, 2020; read 2026-12-21): 'Facebook does not use the content of people’s text messages or phones’ microphone to inform ads or to change what they see in News Feed.'; 'Audiences are created based on categories like age and gender, as well as actions people take on our apps such as liking a Facebook Page or clicking on an ad.'; 'Examples of behaviors off Facebook that the models consider include things a person does outside of Facebook that businesses share with us via our Business Tools, like visiting a website, purchasing a product or installing an app.' (Meta says it doesn't use your microphone for ads; for ads it uses what you do in its apps and what businesses share with it)"
+ ]
 }
