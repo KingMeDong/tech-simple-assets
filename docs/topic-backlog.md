@@ -132,6 +132,7 @@ takes the next 18:00 slot.
 | 2026-12-19 | Instagram teen break reminders and AI age checks rolling out (Meta, tied to a settlement); Cloudflare CDN slowdown 17–18 Dec | — | — | **no**: teen wellbeing and a legal settlement (health/politics adjacent); the Cloudflare slowdown was brief, barely noticed by users, cause undisclosed |
 | 2026-12-20 | ChatGPT live video chat with GPT-Live-1.2 (OpenAI, 18 Dec): the model listens, speaks and sees at once ("full-duplex") | How can ChatGPT talk and listen at the same time? | OpenAI "Introducing GPT-Live-1.2 with full-duplex video" | **no**: live video and screen sharing are for paid tiers (free users get a lighter voice model); OpenAI describes the design only in its own launch terms, so the how-it-works answer would rest on company claims; like earlier AI launches, it's news for AI followers rather than an everyday habit. A topical slot would also push the date-bound 033/034. |
 | 2026-12-20 | Other items in 48 h: T-Mobile regional outage (17 Dec, about 2 h, three US states), Meta open-weights model, US stake in Intel | — | — | **no**: regional and over, cause undisclosed; developer or business/politics news |
+| 2026-12-21 | Nothing consumer-facing with a primary source in 48 h (AI-lab policy and safety items, chip export bill, security patch for a business platform, acquisitions); winter solstice today is astronomy, not tech | — | — | **no**: industry, policy or business news; no everyday "how does it work?" |
 
 ## Ideas
 
