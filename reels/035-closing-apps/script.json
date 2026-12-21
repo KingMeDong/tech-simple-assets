@@ -1,0 +1,56 @@
+{
+ "id": "035-closing-apps",
+ "title": "Does closing your apps save battery?",
+ "series": "How it actually works #35",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Does closing your apps save battery?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "The apps you swipe away are usually idle, using no power.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "Apple says recently used apps only use power while they're open, or while they do certain background tasks.",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "text": "Those are things like directions, music, syncing photos, or fetching mail. And Apple's own guide says quitting apps you're not using doesn't make your battery last longer.",
+   "pause": 0.4
+  },
+  {
+   "id": "f3",
+   "text": "Android has its own limits too. Apps you haven't used lately get their background network use put on hold.",
+   "pause": 0.4
+  },
+  {
+   "id": "pay",
+   "text": "So close an app only when it's frozen.",
+   "pause": 0.45
+  },
+  {
+   "id": "check",
+   "text": "To see what really drains your battery, open Settings, then Battery.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple Support, \"Close an app on your iPhone or iPod touch\", https://support.apple.com/en-us/109359 (published October 15, 2026; read 2026-12-21): \"You should close an app only if it's unresponsive.\" and \"If your iPhone seems to run slowly or its battery-life drains too quickly, closing all of your apps does not impact your device's overall performance. Recently used apps only use resources and power when they're active or when they're performing specific background tasks or services.\"",
+  "Apple, iPhone User Guide (iOS 27), \"Quit and reopen an app on iPhone\", https://support.apple.com/guide/iphone/quit-and-reopen-an-app-iph83bfec492/ios (read 2026-12-21): \"If an app isn't responding, you can quit it and then reopen it to try and resolve the issue.\" and \"Note: iPhone automatically manages how apps run in the background, so quitting apps you're not using doesn't prolong battery life.\"",
+  "Apple, iPhone User Guide (iOS 27), \"Understand your iPhone battery usage and health\", https://support.apple.com/guide/iphone/understand-iphone-battery-usage-health-iphd453d043a/ios (read 2026-12-21): \"Background: A long duration of background time can explain higher battery usage compared to previous days. Background activities include directions, playing music, syncing photos, fetching mail, and more.\" and \"The App and System Activity section helps you understand what's using your battery by listing the percentage of battery used by each app and system task.\" and \"View today: Tap Battery, then scroll down.\"",
+  "Android Developers, \"Optimize for Doze and App Standby\", https://developer.android.com/training/monitoring-device-state/doze-standby (read 2026-12-21): \"Android has two power-saving features that extend battery life for users by managing how apps behave when a device isn't connected to a power source: Doze and App Standby.\" and \"App Standby defers background network activity for apps with no recent user activity.\"",
+  "Android Developers, \"Processes and app lifecycle\", https://developer.android.com/guide/components/activities/process-lifecycle (read 2026-12-21): \"A well-running system has multiple cached processes always available, for efficient switching between applications, and regularly kills the cached apps as needed.\" (background only; not claimed in the voice)",
+  "Pixel Phone Help, \"Get the most life from your Pixel phone battery\", https://support.google.com/pixelphone/answer/6090612 (read 2026-12-21): \"Open your phone's Settings app. Tap Battery Battery usage. To get battery usage by app, tap View by apps.\""
+ ]
+}

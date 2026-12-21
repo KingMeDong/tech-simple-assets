@@ -1,0 +1,13 @@
+TITLE:
+Your phone or your TV: which New Year's countdown is right?
+
+DESCRIPTION:
+Your phone or your TV: which New Year's countdown is right?
+Usually your phone. With automatic time on (iPhone: Settings > General > Date & Time > Set Time Automatically; Android: Automatic date and time), your phone asks a time server for the time, and the Network Time Protocol corrects for how long the answer took to travel. A live stream arrives in pieces a few seconds long (Apple's spec suggests 6 seconds), and the HLS streaming standard says a player should not start less than three pieces from the end of a live playlist. So when your phone hits midnight, the stream can still be counting down.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support (101619, 101555, 103229, iPhone User Guide "Change the date and time"), Android Help "Set time, date and time zone", Android Open Source Project "Time overview", NIST Internet Time Service, IETF RFC 8216 (HTTP Live Streaming), Apple HLS authoring specification.
+#newyearseve #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

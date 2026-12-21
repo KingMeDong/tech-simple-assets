@@ -1,0 +1,13 @@
+TITLE:
+Why does your new Siri have a daily limit?
+
+DESCRIPTION:
+Why does your new Siri have a daily limit?
+Because the hard questions don't stay on your phone. Apple Intelligence and Siri AI use on-device processing and Private Cloud Compute: some of the AI runs on your iPhone, while more complex requests go to larger, server-based models. Apple says features that rely on those server models have daily usage limits "to ensure a high-quality, reliable experience for everyone". Each device has its own daily limit per feature category (photo editing tools like Clean Up are a separate category). When you reach the Siri AI limit, you're notified and can still make everyday requests like "Set a timer for 3 minutes"; more complex requests are paused until the limit resets. Limits usually reset around midnight in your current time zone (Apple lists exceptions for travel, Family Sharing and devices not signed in), and they don't roll over. Apple offers higher limits with some iCloud+ plans; this isn't available in every country.
+Have you hit yours yet?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support, "Learn about iCloud+ with Apple Intelligence and Siri AI" (support.apple.com/127901, published Dec 14, 2026); Apple Newsroom, "Apple expands Siri AI to be even more helpful with 27.3 software updates" (Dec 2026); Apple Newsroom, "Introducing Apple Intelligence" (June 2024).
+#siri #iphonetips #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

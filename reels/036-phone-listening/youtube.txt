@@ -1,0 +1,15 @@
+TITLE:
+Is your phone listening to you for ads?
+
+DESCRIPTION:
+Is your phone listening to you for ads?
+You don't have to guess: your phone tells you. On iPhone (iOS 14 or later), an orange indicator at the top of the screen means an app is using the microphone, and a green one means the camera (or camera and microphone). On Android 12 and up, a green indicator shows when an app uses the camera or mic. No indicator, no app on the mic.
+Swipe down to check: on Android, tap the indicator to see which app or service is using it; on iPhone, a message at the top of Control Center tells you when an app has recently used the microphone or camera. Then turn microphone access off for apps that don't need it: on iPhone in Settings > Privacy & Security > Microphone; on Android, tap the indicator again to manage permissions.
+Meta says it doesn't use your phone's microphone to inform ads; it says its ads use what you do in its apps and what businesses share with it.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support "About the orange and green indicators in your iPhone status bar"; iPhone User Guide "Control access to hardware features on iPhone"; Android Help "Check if your Android camera or microphone is on or off"; Android Open Source Project "Privacy indicators"; Meta Newsroom (1 Oct 2025); Facebook for Business "How Does Facebook Use Machine Learning to Deliver Ads?" (11 Jun 2020).
+#privacy #phonetips #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

@@ -1,0 +1,5 @@
+Your phone or your TV: which New Year's countdown is right?
+Usually your phone. With automatic time on, it asks a time server and corrects for the travel time. A live stream comes in pieces a few seconds long, and the HLS standard has players start at least three pieces from the end, so the countdown can reach you late. Turn on automatic time and count down with your phone.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#newyearseve #techexplained #howitworks

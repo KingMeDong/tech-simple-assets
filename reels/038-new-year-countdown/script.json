@@ -1,0 +1,55 @@
+{
+ "id": "038-new-year-countdown",
+ "title": "Your phone or your TV: which New Year's countdown is right?",
+ "series": "How it actually works #38",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Your phone or your TV, which New Year's countdown is right?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "Usually, it's the small screen in your hand.",
+   "pause": 0.4
+  },
+  {
+   "id": "s1",
+   "text": "Step one: with automatic time on, your phone asks a time server online what time it is, and corrects for how long the answer took to travel.",
+   "pause": 0.3
+  },
+  {
+   "id": "s2",
+   "text": "Step two: a live stream arrives in pieces, a few seconds each. One common streaming standard tells your player to start at least three pieces from the end.",
+   "pause": 0.3
+  },
+  {
+   "id": "lag",
+   "text": "So when your phone hits midnight, the stream can still be counting down.",
+   "pause": 0.4
+  },
+  {
+   "id": "s3",
+   "text": "Step three: count down with your phone, and make sure automatic time is on, in your date and time settings.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple Support, 'If you can't change the time or time zone on your Apple device', https://support.apple.com/en-us/101619 (read 2026-12-21): 'Open Settings. Tap General, tap Date & Time, then turn on Set Time Automatically. This automatically sets your date and time based on your time zone.' (iPhone setting name and path)",
+  "Apple Support, iPhone User Guide, 'Change the date and time on iPhone', https://support.apple.com/guide/iphone/change-the-date-and-time-iph65f82af3e/ios (read 2026-12-21): 'Tap General, then tap Date & Time.' and 'Turn off Set Time Automatically, then set the date and time.'",
+  "Apple Support, 'Use Apple products on enterprise networks', https://support.apple.com/en-us/101555 (read 2026-12-21), hosts table: 'time-ios.apple.com 123 UDP iOS, iPadOS, tvOS, and visionOS Used by devices to set their date and time' and 'time.apple.com 123 UDP iOS, iPadOS, tvOS, macOS, and visionOS Used by devices to set their date and time' (Apple devices ask Apple's time servers)",
+  "Apple Support, 'TCP and UDP ports used by Apple software products', https://support.apple.com/en-us/103229 (read 2026-12-21): port '123 UDP Network Time Protocol (NTP) 1305 ntp Date & Time preferences, network time server synchronization, Apple TV network time server sync' (port 123 = NTP, network time server synchronization)",
+  "Android Open Source Project, 'Time overview', https://source.android.com/docs/core/connect/time (read 2026-12-21): 'There are two main time detection origins configured for use by default in AOSP: Network : Uses Network Time Protocol (NTP) time servers. Telephony : Uses Network Identity and Time Zone (NITZ) telephony signals.' and 'Users can enable automatic time detection in System > Date and Time in the AOSP Settings app.' (Android phones can also take the time from the mobile network; the Reel says 'asks a time server', which is one of the two default sources)",
+  "Android Help, 'Set time, date and time zone' (Clock app), https://support.google.com/android/answer/2841106 (read 2026-12-21): 'To automatically update the time: Tap Change date and time . Turn Automatic date and time on.' (Android setting name on the step-3 card)",
+  "NIST, 'Internet Time Service (ITS)', https://www.nist.gov/pml/time-and-frequency-division/time-distribution/internet-time-service-its (read 2026-12-21): 'The most popular format, the Network Time Protocol (NTP; RFC 5905 ) is an example of a two-way time transfer technique, where timed signals are sent from client to server and server to client. NTP allows the client (requester) to estimate (and compensate for) the travel time of the signal from server to client.' (corrects for how long the answer took to travel)",
+  "RFC 8216, HTTP Live Streaming (IETF, 2017), https://www.rfc-editor.org/rfc/rfc8216 , section 1: 'Since the Internet-Draft was first posted in 2009, HTTP Live Streaming has been implemented and deployed by a wide array of content producers, tools vendors, distributors, and device manufacturers.' (one common streaming standard); section 3: 'A Media Playlist contains a series of Media Segments that make up the overall presentation.' (a stream arrives in pieces)",
+  "RFC 8216, section 6.3.3 'Playing the Media Playlist File': 'If the EXT-X-ENDLIST tag is not present and the client intends to play the media normally, the client SHOULD NOT choose a segment that starts less than three target durations from the end of the Playlist file. Doing so can trigger playback stalls.' (a live playlist has no EXT-X-ENDLIST; start at least three pieces from the end); section 4.3.3.1: 'The EXT-X-TARGETDURATION tag specifies the maximum Media Segment duration.'; section 6.2.1: 'Any Media Segment that is specified in a Playlist loaded by a client MUST be available for immediate download'",
+  "Apple Developer, 'HTTP Live Streaming (HLS) authoring specification for Apple devices', https://developer.apple.com/documentation/http-live-streaming/hls-authoring-specification-for-apple-devices (read 2026-12-21): '7.5. Target durations SHOULD be 6 seconds.' and '7.6. Segment durations SHOULD be nominally 6 seconds (for example, NTSC 29.97 may be 6.006 seconds).' (pieces a few seconds each)"
+ ]
+}

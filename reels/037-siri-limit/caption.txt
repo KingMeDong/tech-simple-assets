@@ -1,0 +1,5 @@
+Why does your new Siri have a daily limit?
+Its complex requests go to bigger models on Apple's servers. That server power has a daily limit per device, and photo tools like Clean Up have their own. At the limit you get a notice, and everyday requests like a timer still work. It usually resets around midnight. Apple offers higher limits with some iCloud+ plans, not in every country.
+Have you hit yours yet?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#siri #iphonetips #techexplained

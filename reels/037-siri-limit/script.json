@@ -1,0 +1,54 @@
+{
+ "id": "037-siri-limit",
+ "title": "Why does your new Siri have a daily limit?",
+ "series": "How it actually works #37",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why does your new Siri have a daily limit?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "Because the hard questions don't stay on your phone.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "Some of its AI runs right on your iPhone. Complex requests go to Apple's servers, where bigger, more powerful models do the work.",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "text": "That server power is what's limited. Apple says the limit keeps it reliable for everyone. Every device gets its own, and photo tools like Clean Up have a separate one.",
+   "pause": 0.4
+  },
+  {
+   "id": "f3",
+   "text": "Hit the limit, and you get a notice. Everyday requests still work, like setting a three-minute timer. Only the more complex ones pause.",
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "text": "And it usually resets around midnight in your time zone. What you don't use doesn't carry over.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Have you hit yours yet?",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple Support 127901, \"Learn about iCloud+ with Apple Intelligence and Siri AI\", https://support.apple.com/en-us/127901 (published December 14, 2026; read 2026-12-21): \"Some Apple Intelligence and Siri AI features rely on powerful server-side models and have daily usage limits to ensure a high-quality, reliable experience for everyone.\"",
+  "Same page: \"Some features rely on powerful server models and have limits where increased access is available with eligible iCloud+ plans, starting with the 27.3 release. These include, but aren't limited to, features in these categories: Siri AI; Images: Intelligent Photo Editing Tools including Clean Up, Extend, and Spatial Reframing, and Image Playground; …\" and \"Limits may vary by feature category, request complexity, system demand, system policies, and other factors.\"",
+  "Same page: \"Siri AI includes a generous daily usage limit. If you reach it, you will be notified, and you can still make everyday Siri requests like \\\"Set a timer for 3 minutes\\\" or \\\"Text Mark that Annika's party is at 123 Main Street.\\\"\"",
+  "Same page: \"If you reach your limit, advanced requests are paused until your limit resets or you upgrade to an eligible iCloud+ plan. Advanced requests are more complex, like \\\"Text Mark the address for Annika's party, and tell him what time we need to leave from home to make it on time\\\" …\"",
+  "Same page: \"Each device has its own daily usage limit per feature category.\"",
+  "Same page: \"All feature categories reset daily at the same time, and limits do not roll over to subsequent days. Your limit resets around midnight in your current time zone except:\" (traveling internationally: central time zone of the Apple Account's country or region; shared iCloud+ plan: the purchaser's time zone; not signed in: around 24 hours after first use)",
+  "Same page: \"Increased access to select Apple Intelligence features and Siri AI with iCloud+ is subject to availability and is not currently available in China, Brazil, the EU, UK, or South Korea.\" (caption only, stated neutrally; no plan names, prices or advice)",
+  "Apple Newsroom, \"Apple expands Siri AI to be even more helpful with 27.3 software updates\" (December 2026), https://www.apple.com/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/ : \"To protect the privacy of users, Apple Intelligence and Siri AI use on-device processing and Private Cloud Compute.\" and \"Certain Apple Intelligence features that rely on server-side models are subject to daily usage limits, including but not limited to Siri AI, intelligent photo editing tools, Image Playground, and AFM 3 Cloud models in Shortcuts.\"",
+  "Apple Newsroom, \"Introducing Apple Intelligence…\" (June 2024), https://www.apple.com/newsroom/2024/06/introducing-apple-intelligence-for-iphone-ipad-and-mac/ : \"A cornerstone of Apple Intelligence is on-device processing, and many of the models that power it run entirely on device. To run more complex requests that require more processing power, Private Cloud Compute extends the privacy and security of Apple devices into the cloud\" and \"With Private Cloud Compute, Apple Intelligence can flex and scale its computational capacity and draw on larger, server-based models for more complex requests.\""
+ ]
+}

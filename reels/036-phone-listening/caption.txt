@@ -1,0 +1,5 @@
+Is your phone listening to you for ads?
+On iPhone, an orange dot at the top means an app is using the microphone. On Android 12 and up, a green indicator shows mic or camera use. Swipe down to check, and turn the mic off for apps that don't need it (iPhone: Settings > Privacy & Security > Microphone). Meta says it doesn't use your phone's microphone for ads.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#privacy #phonetips #techexplained

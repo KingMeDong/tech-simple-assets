@@ -1,0 +1,5 @@
+Does closing your apps save battery?
+Usually not. Apple says recently used apps only use power while they're open or doing certain background tasks, like directions or music, and that quitting the others doesn't prolong battery life. Android puts background network use on hold for apps you haven't used lately. Close an app only when it's frozen. See what drains yours: iPhone, Settings > Battery; Pixel, Settings > Battery > Battery usage.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#batterytips #techexplained #howitworks

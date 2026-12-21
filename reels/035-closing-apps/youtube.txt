@@ -1,0 +1,13 @@
+TITLE:
+Does closing your apps save battery?
+
+DESCRIPTION:
+Does closing your apps save battery?
+Usually not. Apple says recently used apps only use power while they're open or while they perform certain background tasks, such as directions, playing music, syncing photos or fetching mail, and its iPhone User Guide says quitting apps you're not using doesn't prolong battery life. Apple's advice: close an app only if it's unresponsive. On Android, App Standby defers background network activity for apps with no recent user activity. To see what really drains your battery: on iPhone, Settings > Battery, then scroll down; on Pixel, Settings > Battery > Battery usage.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support "Close an app on your iPhone or iPod touch"; Apple iPhone User Guide "Quit and reopen an app on iPhone" and "Understand your iPhone battery usage and health"; Android Developers "Optimize for Doze and App Standby"; Pixel Phone Help "Get the most life from your Pixel phone battery".
+#batterytips #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)
