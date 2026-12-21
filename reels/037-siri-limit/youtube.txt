@@ -10,4 +10,4 @@ Sources: Apple Support, "Learn about iCloud+ with Apple Intelligence and Siri AI
 #siri #iphonetips #techexplained
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@bc509a55bcb7bb187091de02fff29fc98d959879/reels/037-siri-limit/video.mp4
