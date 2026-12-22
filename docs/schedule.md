@@ -50,7 +50,7 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Sat 2026-12-19 18:00 | 027-video-blurry | evergreen, B rules (share; steps arm; save ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhI0HSLvK5k/)) | 2026-12-10, d1c5df6 | YouTube: same video 027 |
 | Sun 2026-12-20 18:00 | 029-instagram-ai-photo | evergreen-topical (Instagram AI-label rule of 2 Dec), B rules (share; facts arm; question ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhLY59SRWY3/)) | 2026-12-14, 0a3195c | YouTube: same video 029 |
 | Mon 2026-12-21 18:00 | 030-charging-80 | evergreen, B rules (search; steps arm; save ending) | published 18:00 ([Reel](https://www.instagram.com/reel/DhN9qn2hOz6/)) | 2026-12-14, 0a3195c | YouTube: same video 030 |
-| Tue 2026-12-22 18:00 | 031-microwave-inside-out | evergreen, B rules (share; facts arm; send ending) | ready | 2026-12-14, 0a3195c | YouTube: same video 031 |
+| Tue 2026-12-22 18:00 | 031-microwave-inside-out | evergreen, B rules (share; facts arm; send ending) | published ~18:00 (media id 18130600825908084; link pending: Windsor reads paused) | 2026-12-14, 0a3195c | YouTube: same video 031 |
 | Wed 2026-12-23 18:00 | 032-messages-encryption | evergreen, B rules (share; steps arm; send ending) | ready | 2026-12-17, 9e90a55 | YouTube: same video 032 |
 | Thu 2026-12-24 18:00 | 033-norad-santa | timely (NORAD Tracks Santa on Christmas Eve; D7), B rules (share; facts arm; send ending) | ready | 2026-12-17, 9e90a55 | YouTube: same video 033 |
 | Fri 2026-12-25 18:00 | 034-new-phone-transfer | seasonal (new phones set up at Christmas; D7), B rules (search; steps arm; save ending) | ready | 2026-12-17, 9e90a55 | YouTube: same video 034 |
