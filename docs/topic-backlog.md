@@ -143,6 +143,8 @@ takes the next 18:00 slot.
 | 2026-12-20 | Other items in 48 h: T-Mobile regional outage (17 Dec, about 2 h, three US states), Meta open-weights model, US stake in Intel | — | — | **no**: regional and over, cause undisclosed; developer or business/politics news |
 | 2026-12-21 | Nothing consumer-facing with a primary source in 48 h (AI-lab policy and safety items, chip export bill, security patch for a business platform, acquisitions); winter solstice today is astronomy, not tech | — | — | **no**: industry, policy or business news; no everyday "how does it work?" |
 | 2026-12-22 | Google Home app update of 21 Dec (Ask Home for automations, for US users with Gemini for Home, rolling out over weeks); otherwise AI policy, chip export bill, AI lab news | — | Google Home "What's new" (not read: aggregator coverage only) | **no**: a staggered US-only feature for one smart-home app, not something most viewers use or hear about this week; the rest is policy or industry news |
+| 2026-12-23 | Xbox network sign-in outage on 22 Dec (consoles, PC, cloud gaming; fixed the same day, Microsoft named a server syncing error) | Why can't you play when Xbox sign-in is down? | Xbox status page (not read) | **no**: over within hours, gamers only, and any "why" would rest on one incident note; a topical slot would also push the date-bound 033 (24 Dec) and 034 (25 Dec) |
+| 2026-12-23 | Other items in 48 h: chip export bill passed, new AI models, enterprise deals, FTC case against a game platform | — | — | **no**: policy, legal or industry news |
 
 ## Ideas
 
