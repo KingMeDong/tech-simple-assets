@@ -1,0 +1,55 @@
+{
+ "id": "041-screen-time",
+ "title": "What does your Screen Time actually count?",
+ "series": "How it actually works #41",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "What does your Screen Time actually count?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "Not just minutes. It also counts how often you reach for your phone.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "On Android, screen time means the apps you've had on screen, and for how long.",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "text": "Your iPhone also counts every time you pick it up. On Android, it's every unlock.",
+   "pause": 0.4
+  },
+  {
+   "id": "f3",
+   "text": "Notifications get counted too, and Android shows which apps sent them.",
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "text": "And with Share Across Devices on, your iPhone report can include your iPad and Mac.",
+   "pause": 0.4
+  },
+  {
+   "id": "pay",
+   "text": "To see yours, open Settings, then Screen Time on iPhone, or Digital Wellbeing on Android. In Digital Wellbeing, an app timer closes the app when your time runs out, until midnight.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Save this for your first check of the new year.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple, iPhone User Guide (iOS 27), \"Set up Screen Time for yourself on iPhone\", https://support.apple.com/guide/iphone/set-up-screen-time-for-yourself-iphbfa595995/ios (read 2026-12-24): \"With Screen Time, you can get information about how much time you spend on your devices—including which apps and websites you use and for how long.\"",
+  "Same page: \"After you turn on Screen Time , you can get a weekly report with an overview of the time you spend on your devices, your most used apps, how often you pick up your iPhone and other devices, and more.\" and \"Go to the Settings app on your iPhone. Tap Screen Time, then tap Daily Average.\" and \"You can also scroll down to view a report of your Pickups and Notifications to see how many times you picked up your devices and how many notifications you received.\"",
+  "Same page: \"You can sync your Screen Time settings and reports across your iPhone, iPad, and Mac where you're signed in to the same Apple Account. This means your Screen Time Schedule, Time Allowances, and usage data are shared across your devices. You can also see your combined Screen Time activity across devices.\" and \"Tap Screen Time, tap Manage Screen Time, then turn on Share Across Devices.\"",
+  "Android Help, \"Manage how you spend time on your Android phone with Digital Wellbeing\", https://support.google.com/android/answer/9346420?hl=en (read 2026-12-24): \"Open your device's Settings app. Tap Digital Wellbeing . The chart shows your device use today. For more info, tap the chart. For example: Screen time: What apps you've had on screen and for how long Times opened: How often you've unlocked your device and opened certain apps Notifications received: How many notifications you've gotten and from which apps\"",
+  "Same page: \"Open your device's Settings app. Tap Digital Wellbeing App timers . Next to the app you want to limit, tap Set timer .\" and \"When you run out of time, the app closes and its icon dims.\" and \"App timers reset at midnight.\" and \"Important: Some of these steps may vary based on your device.\""
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "id": "040-signal-bars",
+ "title": "Do more signal bars mean faster internet?",
+ "series": "How it actually works #40",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Do more signal bars mean faster internet?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "Not always. The bars only measure one thing.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "How strong your signal is from the nearby cell site. Not how busy that site is.",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "text": "And there's no standard for them. Each phone maker sets its own levels, so two phones side by side can show different bars.",
+   "pause": 0.4
+  },
+  {
+   "id": "f3",
+   "text": "Speed also depends on how busy that cell is. T-Mobile says full bars can still mean slow speeds in a stadium or at rush hour.",
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "text": "And on some plans, Verizon says it may put your data behind other traffic while a cell is busy.",
+   "pause": 0.4
+  },
+  {
+   "id": "pay",
+   "text": "So full bars but slow? The cell may just be busy. Speed comes back when demand drops, or at a quieter cell.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple, iPhone User Guide, \"Learn the meaning of iPhone status icons\", https://support.apple.com/guide/iphone/learn-the-meaning-of-iphone-status-icons-iphef7bb57dc/ios (read 2026-12-24): \"Cell signal. The number of bars (or dots on iPhone Duo) indicates the signal strength of your cellular service. If there's no signal, \\\"No Service\\\" appears.\"",
+  "T-Mobile, \"What do the Bars on My Phone Mean? Cell Bars Explained\" (updated November 11, 2026), https://www.t-mobile.com/dialed-in/wireless/what-do-cell-phone-bars-mean (read 2026-12-24): \"Signal bars are a rough visual estimate of your phone's connection to a nearby cell site (a tower or small cell) - not a precise measure of speed or call quality.\" and \"Signal bars reflect the strength of the radio signal your phone receives from the serving cell site.\" and \"Bars show signal strength - not how busy the network is or how much capacity is available. You can have full bars but slow speeds in crowded areas like stadiums or during rush hour.\"",
+  "Same T-Mobile page: \"There is no industry standard for how bars map to signal strength. Each device manufacturer defines its own thresholds, which is why bar displays can vary between phones - even on the same network.\" and \"Because of this, two people standing side by side may see different bar counts - even though both devices are accurately reflecting their own measurements.\"",
+  "Same T-Mobile page: \"Performance depends on both the frequency band and how much demand is placed on that cell site.\" and (FAQ) \"Do more bars mean faster speeds? No. Speed depends on network capacity, not just signal strength.\" and \"Why do I have full bars but slow internet? Network congestion, device performance, or server limits can reduce speeds even with strong signal.\"",
+  "Verizon, \"Network Management Information\", https://www.verizon.com/about/our-company/feed/network-management (read 2026-12-24): \"On certain plans, we may prioritize your 5G and 4G LTE data behind other traffic. If the cell site you are connected to begins experiencing high demand during the duration of your session, your 5G and 4G LTE data speeds may be slower than the other traffic's. Once the demand on the site lessens, or if you connect to a different site not experiencing high demand, your speed will return to normal.\"",
+  "T-Mobile Support, \"Internet and data issues\", https://www.t-mobile.com/support/devices/device-troubleshooting/internet-and-data-issues (read 2026-12-24): \"If you used 50 GB of data this bill cycle, you're subject to lower network prioritization during times of local congestion.\" (background for \"on some plans\"; not claimed in the voice)"
+ ]
+}

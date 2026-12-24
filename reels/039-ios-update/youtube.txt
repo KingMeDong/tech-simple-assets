@@ -1,0 +1,14 @@
+TITLE:
+Why does your iPhone want another update already?
+
+DESCRIPTION:
+Why does your iPhone want another update already?
+This one isn't about new features. Apple's note for iOS 27.3.1 (released December 21, 2026, for iPhone 11 and later) says: "This update provides security fixes for your iPhone." Its security notes list three fixes: one for network traffic interception, one in the backup component and one in WebKit. Apple says one of them "may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3." Apple doesn't disclose, discuss or confirm security issues until an investigation has occurred and patches or releases are available.
+To install it: Settings > General > Software Update, then Download and Install. To get the next one automatically: Settings > General > Software Update > Automatic Updates, turn on Automatically Install. Your iPhone then downloads and installs updates overnight while charging and connected to Wi-Fi, and notifies you before it installs.
+Send this to someone who always taps later.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support "About iOS 27 Updates"; "About the security content of iOS 27.3.1 and iPadOS 27.3.1" (Dec 21, 2026); "Apple security releases"; "Update your iPhone or iPad".
+#iphone #ios #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

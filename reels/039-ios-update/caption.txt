@@ -1,0 +1,5 @@
+Why does your iPhone want another update already?
+Apple's note for iOS 27.3.1 says it provides security fixes, three of them. Apple says one may have been used in an extremely sophisticated attack against specific targeted people on older iOS versions, and it doesn't discuss flaws until a fix is available. Install: Settings > General > Software Update. Then Automatic Updates > Automatically Install updates overnight while charging on Wi-Fi.
+Send this to someone who always taps later.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#iphone #ios #techexplained

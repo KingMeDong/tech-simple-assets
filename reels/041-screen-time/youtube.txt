@@ -1,0 +1,13 @@
+TITLE:
+What does your Screen Time actually count?
+
+DESCRIPTION:
+What does your Screen Time actually count?
+Not just minutes. On Android, Digital Wellbeing's screen time shows what apps you've had on screen and for how long; it also shows how often you've unlocked your device ("Times opened") and how many notifications you've gotten, and from which apps. On iPhone, Screen Time's report shows the time you spend on your devices, your most used apps, how many times you picked up your devices ("Pickups") and how many notifications you received. With Share Across Devices turned on, your Screen Time usage data is shared across your iPhone, iPad and Mac signed in to the same Apple Account, and you can see your combined activity. To check yours: on iPhone, Settings > Screen Time > Daily Average; on Android, Settings > Digital Wellbeing (steps may vary by device). On Android, Digital Wellbeing > App timers lets you limit an app: when you run out of time, the app closes and its icon dims, and app timers reset at midnight.
+Save this for your first check of the new year.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple iPhone User Guide, "Set up Screen Time for yourself on iPhone" (iOS 27); Android Help, "Manage how you spend time on your Android phone with Digital Wellbeing".
+#screentime #phonetips #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

@@ -1,0 +1,13 @@
+TITLE:
+Do more signal bars mean faster internet?
+
+DESCRIPTION:
+Do more signal bars mean faster internet?
+Not always. Your phone's bars show the strength of the signal from the cell site it's connected to, not how busy that site is or how much capacity is left. There is no industry standard for the bars: each phone maker sets its own thresholds, so two phones side by side can show different bars. T-Mobile says you can have full bars but slow speeds in crowded areas like stadiums or during rush hour. Verizon says that on certain plans it may prioritize your data behind other traffic when the cell site you're on has high demand, and that your speed returns to normal once demand lessens or you connect to a site that isn't busy.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple iPhone User Guide "Learn the meaning of iPhone status icons"; T-Mobile "What do the Bars on My Phone Mean? Cell Bars Explained"; Verizon "Network Management Information".
+#phonetips #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)
