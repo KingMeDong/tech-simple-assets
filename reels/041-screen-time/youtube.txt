@@ -10,4 +10,4 @@ Sources: Apple iPhone User Guide, "Set up Screen Time for yourself on iPhone" (i
 #screentime #phonetips #techexplained
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@9fc13d749a1cf50bdcc3236b11983e1a7ec3e0ac/reels/041-screen-time/video.mp4

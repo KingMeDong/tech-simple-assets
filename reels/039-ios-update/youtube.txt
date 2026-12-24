@@ -11,4 +11,4 @@ Sources: Apple Support "About iOS 27 Updates"; "About the security content of iO
 #iphone #ios #techexplained
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@9fc13d749a1cf50bdcc3236b11983e1a7ec3e0ac/reels/039-ios-update/video.mp4

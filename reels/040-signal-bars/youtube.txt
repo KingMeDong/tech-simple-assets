@@ -10,4 +10,4 @@ Sources: Apple iPhone User Guide "Learn the meaning of iPhone status icons"; T-M
 #phonetips #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@9fc13d749a1cf50bdcc3236b11983e1a7ec3e0ac/reels/040-signal-bars/video.mp4
