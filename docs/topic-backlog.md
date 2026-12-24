@@ -77,10 +77,13 @@ Why does your new Siri have a daily limit?** (Mon 28.12, facts, topic CTA;
 iOS 27.3) · **#40 Your phone or your TV: which New Year's countdown is
 right?** (Thu 31.12, steps, follow CTA; D7 New Year's Eve).
 
-Next (batch Thu 2026-12-24, **provisional**): Tue 29.12 (steps, topic CTA),
-Wed 30.12 (facts, follow CTA) and Fri 1.1. New Year's Day (facts, topic
-CTA): D9 worries or annoyances, or a timely hook; candidates #30 signal bars
-vs. speed and a New Year's Day angle.
+Batch Thu 2026-12-24 (no new 72 h data: Windsor reads paused; decisions of
+21 Dec unchanged): **#41 Why does your iPhone want another update already?**
+(Tue 29.12, steps, topic CTA; iOS 27.3.1 security fixes of 21 Dec, D9 worry)
+· **#30 Do more signal bars mean faster internet?** (Wed 30.12, facts,
+follow CTA; D9 annoyance; falls back to #42 full storage if no primary
+source settles it) · **#43 Does Screen Time count when your screen is off?**
+(Fri 1.1., facts, topic CTA; New Year's resolutions, D7).
 
 ## Topical lane
 
@@ -182,7 +185,7 @@ takes the next 18:00 slot.
 
 | 28 | produced (Reel 035) | Does closing your apps save battery? | Usually not, and it can cost more. | An app switcher swiped clean; apps freeze in the background, then cold-start again with a battery meter ticking. | Apple support "force an app to close" (only when unresponsive); Android developer docs on cached background processes. Only claims those pages state; no general battery numbers without a primary source. | search |
 | 29 | produced (Reel 024) | Does incognito mode hide what you browse? | From people using your device, yes. From websites, your school or work network and your internet provider, no. | A browser window with an eye-mask; the history list stays empty, but the request still travels past the router, the provider and the website. | Google Chrome Help on how Incognito works; Mozilla support "Common myths about private browsing"; Apple Safari Private Browsing support page. Factual only, no fear framing. | share |
-| 30 | idea | Do more signal bars mean faster internet? | Bars show signal strength, not speed. | Full bars on a crowded stadium phone, a crawling progress bar; one bar in an empty field, fast. | Needs a primary source that defines what the bars show (phone maker or carrier docs, 3GPP signal measures). Drop it if none is found. | share |
+| 30 | ★ in production (Wed 30.12) | Do more signal bars mean faster internet? | Bars show signal strength, not speed. | Full bars on a crowded stadium phone, a crawling progress bar; one bar in an empty field, fast. | Needs a primary source that defines what the bars show (phone maker or carrier docs, 3GPP signal measures). Drop it if none is found. | share |
 | 31 | produced (Reel 030) | Why does your phone stop charging at 80%? | It's on purpose: it protects the battery. | A battery gauge pauses at 80%, a calendar icon shows the morning alarm, the last 20% fills just before it. | Apple "About Optimized Battery Charging" and iPhone 80% limit; Google Pixel Adaptive Charging and charging limit help pages. Distinct from Reel 020 (how fast charging negotiates power). | search |
 
 | 32 | produced (Reel 022) | Why can your phone camera see your TV remote's light? | Your remote flashes a light your eyes can't see; your camera can. Try it now. | A remote pointed at a phone: nothing to the eye, a flashing dot on the camera screen; the spectrum bar shows where human sight ends and the sensor keeps going. | IR LED wavelength (e.g. 940 nm, LED maker datasheet); limit of human vision (CIE); silicon sensor sensitivity into near-infrared (sensor maker data). Say "many remotes" (some use Bluetooth or radio and show nothing) and "many cameras filter most infrared, so try another camera" only with a source. | share |
@@ -195,6 +198,9 @@ takes the next 18:00 slot.
 | 38 | produced (Reel 037) | Why does your new Siri have a daily limit? | Simple requests run on your iPhone; the hard ones go to Apple's servers, and those are what's counted. | A request splits: a timer stays on the phone, a long task flies to a server; a daily meter fills; "Set a timer" still works at the limit. | Apple Support 127901 (per-device daily limits per feature category, everyday requests still work, limits vary with complexity and demand, higher limits with some iCloud+ plans from 27.3). Verify against Apple's own pages only; no buying advice. | share |
 | 39 | produced (Reel 036) | Is your phone listening to you for ads? | You can check it yourself: a dot lights up whenever an app uses the mic. | Talking near a phone, an ad pops up; then the status bar zooms in: the orange/green dot, Control Center naming the app, the mic permission switch. | Apple support on the recording indicators and app privacy settings; Android help on privacy indicators and the Privacy dashboard; what Meta has said publicly about the microphone and ads, attributed. Never claim no app ever listens; claim only what the indicator shows. | share |
 | 40 | produced (Reel 038) | Your phone or your TV: which New Year's countdown is right? | Usually your phone: streams run seconds behind. | Phone clock syncing with a time server; a live stream cut into segments, buffered, arriving late; two countdowns side by side. | Apple/Google help on automatic date and time; NIST time service; RFC 8216 / Apple HLS on segment length and how far behind live a player starts. No claim about any broadcaster's actual delay. | share |
+| 41 | ★ in production (Tue 29.12) | Why does your iPhone want another update already? | A small x.x.1 update is usually security fixes; one of this one's fixes was for a flaw Apple says may have been used in targeted attacks. | A phone with an update badge; three patch cards slide in; a shield closes a hole; Settings > General > Software Update and Automatic Updates. | Apple security releases (100100) and "About the security content of iOS 27.3.1" (150281); Apple support on updating and Automatic Updates. Never alarmist: the attack was targeted. | share |
+| 42 | idea (fallback for #30) | Does full storage slow your phone down? | Usually not the photos themselves, but a nearly full phone runs short of room it needs. | A storage bar filling; apps waiting; the storage screen with recommendations. | Apple support on iPhone storage, Android help on freeing up space; only what they state. | share |
+| 43 | ★ in production (Fri 1.1.) | Does Screen Time count when your screen is off? | It counts what you do with the screen on; music in your pocket is a different matter. | A day timeline filling as the screen lights; a pocket with music; the weekly report. | Apple Support "Use Screen Time on your iPhone" and Android/Google "Digital Wellbeing" docs; only what they state; no health claims. | share |
 
 ★ = in the queue priority above.
 
