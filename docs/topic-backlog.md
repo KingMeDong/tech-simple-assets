@@ -153,6 +153,7 @@ takes the next 18:00 slot.
 | 2026-12-24 | Other items in 48 h: chip export bill, chip stocks and credit rating, game-server and regional internet outages | — | — | **no**: policy, markets, or small/regional outages |
 | 2026-12-25 | Yahoo Mail and AOL Mail outage on Christmas Eve (several hours; reports name a power outage at a third-party data center) | Why can one data center take down your email? | No official Yahoo/AOL statement found (press reports only) | **no**: no primary source for the cause, over the same day, and today's slot is the date-bound 034 (Christmas Day) |
 | 2026-12-25 | Other items in 48 h: AI-assisted attacks on companies (Cloudflare), AI policy, chip export bill, acquisitions, iOS 27.3.1 coverage (already Reel 039 for 29 Dec) | — | — | **no**: business, policy, or already in the queue |
+| 2026-12-26 | Quiet holiday news: Yahoo confirmed its Christmas Eve mail outage came from a power outage at a third-party data center in Dublin (now resolved); Xbox sync outage recap; a customs data breach in South Korea; a backdoor in a Linux package | — | Yahoo statement (press coverage only) | **no**: resolved outages, security incidents for specialists, or a breach (tragedy-adjacent); no everyday how-it-works with a primary source |
 
 ## Ideas
 
