@@ -155,6 +155,7 @@ takes the next 18:00 slot.
 | 2026-12-25 | Other items in 48 h: AI-assisted attacks on companies (Cloudflare), AI policy, chip export bill, acquisitions, iOS 27.3.1 coverage (already Reel 039 for 29 Dec) | — | — | **no**: business, policy, or already in the queue |
 | 2026-12-26 | Quiet holiday news: Yahoo confirmed its Christmas Eve mail outage came from a power outage at a third-party data center in Dublin (now resolved); Xbox sync outage recap; a customs data breach in South Korea; a backdoor in a Linux package | — | Yahoo statement (press coverage only) | **no**: resolved outages, security incidents for specialists, or a breach (tragedy-adjacent); no everyday how-it-works with a primary source |
 | 2026-12-27 | Holiday-week items: Microsoft reportedly charging for AI features in Notepad and Paint; a European bank barring customers from giving AI agents their banking password from Feb 2027; open AI models; security incidents; a health-records outage on Christmas Day | — | press and aggregator coverage only | **no**: Notepad/Paint pricing is a report, not a primary announcement (and a money topic); the banking rule is money-adjacent and regional; the rest is industry, security-specialist or health-related |
+| 2026-12-28 | EU fines TikTok over addictive design; chip export bill; university platform security incident; AI-assisted crypto theft | — | press/aggregator coverage only | **no**: regulation/politics, security incidents and money; nothing everyday with a clear how-it-works answer |
 
 ## Ideas
 
