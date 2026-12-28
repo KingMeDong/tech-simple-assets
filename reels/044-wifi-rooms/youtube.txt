@@ -13,4 +13,4 @@ Sources: Microsoft Support "Wi-Fi and your home layout"; Google Home and Nest He
 #wifi #techexplained #howitworks
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@d325813dd7b2ac38f9690e62a5af46636aa00e81/reels/044-wifi-rooms/video.mp4

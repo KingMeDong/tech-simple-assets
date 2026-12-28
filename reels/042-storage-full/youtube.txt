@@ -12,4 +12,4 @@ Sources: Apple Support "How to check the storage on your iPhone and iPad"; Apple
 #storage #phonetips #techexplained
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@d325813dd7b2ac38f9690e62a5af46636aa00e81/reels/042-storage-full/video.mp4
