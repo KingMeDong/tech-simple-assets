@@ -1,0 +1,5 @@
+Why does your Wi-Fi get slow in other rooms?
+Often it's the radio trip, not your internet. The farther from the router, the weaker the signal, and walls, doors and furniture get in the way. 2.4 GHz reaches farther; 5 GHz is faster but has a shorter range. Put the router in the middle, up high, in the open, not in a corner. A mesh point goes halfway to the weak room.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#wifi #techexplained #howitworks

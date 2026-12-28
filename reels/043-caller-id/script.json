@@ -1,0 +1,57 @@
+{
+ "id": "043-caller-id",
+ "title": "Can you trust the number on your screen when someone calls?",
+ "series": "How it actually works #43",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Can you trust the number on your screen when someone calls?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "Not always. That number is just a label.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "Many phone networks now run on internet technology. There, the caller's number works like the from line on an email. The sender fills it in.",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "text": "Faking it is called spoofing. The engineers who write the internet's standards say it has become common, and criminals can use it to pose as banks.",
+   "pause": 0.4
+  },
+  {
+   "id": "f3",
+   "text": "Verizon says scammers often spoof numbers just to get you to answer.",
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "text": "In the US, Verizon now signs its mobile calls with an industry standard, which it says helps verify the call really comes from the number shown.",
+   "pause": 0.4
+  },
+  {
+   "id": "pay",
+   "text": "So if a business calls, hang up, find its number on its own website, and call back yourself.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "IETF RFC 7340, \"Secure Telephone Identity Problem Statement and Requirements\" (Informational, September 2014), https://www.rfc-editor.org/rfc/rfc7340.txt (read 2026-12-28): \"Over the past decade, Voice over IP (VoIP) systems based on SIP have replaced many traditional telephony deployments. Interworking VoIP systems with the traditional telephone network has reduced the overall level of calling party number and Caller ID assurances by granting attackers new and inexpensive tools to impersonate or obscure calling party numbers...\" (abstract)",
+  "Same RFC, section 5: \"From the inception of SIP, the From header field value has held an arbitrary user-supplied identity, much like the From header field value of an SMTP email message.\"",
+  "Same RFC, section 1: \"For telephony, Caller ID spoofing has become common, with a small subset of entities either ignoring abuse of their services or willingly serving to enable fraud and other illegal behavior.\" and section 2: \"Criminals may also use number spoofing to impersonate banks or bank customers to gain access to information or financial accounts.\"",
+  "Verizon, \"How to Block Spam Calls & Robocalls\", https://www.verizon.com/about/account-security/robocalls (read 2026-12-28): \"Scammers often spoof phone numbers to trick you into answering or responding.\"",
+  "Same Verizon page: \"We are signing mobile calls using the industry's STIR/SHAKEN standard, which helps verify that a call is in fact from the number displayed on the Caller ID and not spoofed.\"",
+  "Same Verizon page: \"If a business is calling you, you can hand up, find their contact number on their website, and call them back to check if the call is legitimate.\" (sic: \"hand up\"; the voice says \"hang up\")",
+  "Not used (blocked for automated reads on 2026-12-28, not bypassed): FCC \"Caller ID Spoofing\" consumer guide (fcc.gov answered 403 Access Denied); FTC consumer pages (404 for every URL); CRTC and Ofcom (security check pages); ACMA (connection reset)."
+ ]
+}

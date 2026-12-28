@@ -61,6 +61,9 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Wed 2026-12-30 18:00 | 040-signal-bars | evergreen, B rules (share; facts arm; follow ending, D8; everyday annoyance, D9) | ready | 2026-12-24, f986f22 | YouTube: same video 040 |
 | Thu 2026-12-31 18:00 | 038-new-year-countdown | timely (New Year's Eve; D7), B rules (share; steps arm; follow ending, D8) | ready | 2026-12-21, 444588d | YouTube: same video 038 |
 | Fri 2027-01-01 18:00 | 041-screen-time | timely (New Year's Day resolutions; D7), B rules (share; facts arm; save ending) | ready | 2026-12-24, f986f22 | YouTube: same video 041 |
+| Sat 2027-01-02 18:00 | 042-storage-full | evergreen-seasonal (storage full after holiday photos; everyday annoyance, D9), B rules (share; steps arm; save ending) | ready | 2026-12-28, (set at commit) | YouTube: same video 042 |
+| Sun 2027-01-03 18:00 | 043-caller-id | evergreen, B rules (share; facts arm; follow ending, D8; shared worry, D9) | ready | 2026-12-28, (set at commit) | YouTube: same video 043 |
+| Mon 2027-01-04 18:00 | 044-wifi-rooms | evergreen, B rules (share; steps arm; follow ending, D8; everyday annoyance, D9) | ready | 2026-12-28, (set at commit) | YouTube: same video 044 |
 
 **Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; what YouTube gets that day is for Echo and the owner). No double posts, nothing uploaded twice.
 

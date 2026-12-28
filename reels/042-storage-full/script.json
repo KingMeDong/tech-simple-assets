@@ -1,0 +1,47 @@
+{
+ "id": "042-storage-full",
+ "title": "Why is your phone storage full again?",
+ "series": "How it actually works #42",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why is your phone storage full again?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "Your phone already knows what's filling it.",
+   "pause": 0.4
+  },
+  {
+   "id": "s1",
+   "text": "Step one: look before you delete. On iPhone, open Settings, General, iPhone Storage. On Android, Settings, then Storage. You'll see what's really taking the space.",
+   "pause": 0.3
+  },
+  {
+   "id": "s2",
+   "text": "Step two: keep your photos, just smaller. With iCloud Photos, turn on Optimize Storage. Your phone keeps space-saving versions, and iCloud keeps the originals. Backed up with Google Photos? You can delete the copies on your phone.",
+   "pause": 0.3
+  },
+  {
+   "id": "s3",
+   "text": "Step three: offload, don't delete. Offloading an iPhone app frees up its storage, but keeps its documents and data. Android can archive apps you rarely use, and it keeps your data too.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Save this for your next Storage Almost Full alert.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple Support, 'How to check the storage on your iPhone and iPad', https://support.apple.com/en-us/108429 (read 2026-12-28, page title verified): 'Open Settings. Tap General. Tap [device] Storage to see recommendations and a list of apps with their storage usage.' (step one) and 'Photos: Photos and videos stored in the Photos app.' (the category list in step one)",
+  "Same page: 'In the detailed view, you can: Offload the app. This frees up storage used by the app, but keeps its documents and data. Delete the app, which removes the app and its related data.' (step three) and 'If your device shows a \"Storage Almost Full\" alert, check the storage recommendations or remove some content, such as videos and apps.' (CTA)",
+  "Apple Support, 'Set up and use iCloud Photos', https://support.apple.com/en-us/108782 (read 2026-12-28, page title verified): 'To save space on your device, you can turn on Optimize Storage. When you turn on Optimize Storage, your device keeps space-saving versions of your photos and videos, while iCloud Photos stores your photos and videos in their original, high-resolution version.' (step two) and 'Photos and videos that you keep in iCloud Photos use your iCloud storage and your device storage.' (youtube.txt)",
+  "Same page: 'Go to Settings. Tap your name, then select iCloud. Under Saved to iCloud, tap Photos. Tap iPhone Storage, then choose Optimize Storage. In iOS 26 or earlier, just choose Optimize Storage.' (youtube.txt)",
+  "Android Help, 'Free up storage on your Android device', https://support.google.com/android/answer/7431795?hl=en (read 2026-12-28, page title verified): 'Find your storage usage Open your device's Settings app. Tap Storage . Select a category.' (step one) and 'Important: Some of these steps only work on Android 14 and up.' (caption, youtube.txt)",
+  "Same page: 'Remove photos If you back up with Google Photos, you can delete the copies on your phone or tablet. You can find the backed-up copies in the app when your device is connected to the internet.' (step two)",
+  "Same page: 'Automatically archive apps to free up space Your device can automatically archive apps you don't use often to free up space for new apps. When this setting is on, the apps you don't use often will be removed, but your personal data on the app will be saved. The app's icon will remain on your device. You'll be able to download the app again, as long as it's available on Google Play.' and 'Open the Play Store app . Tap your Profile photo Settings General . Turn Automatically archive apps on or off.' (step three, youtube.txt)"
+ ]
+}

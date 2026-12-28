@@ -1,0 +1,13 @@
+TITLE:
+Can you trust the number on your screen when someone calls?
+
+DESCRIPTION:
+Can you trust the number on your screen when someone calls?
+Not always. Many phone networks now run on internet technology (VoIP), and there the caller's number works much like the "From" line of an email: the sender supplies it. Faking it is called caller ID spoofing. The IETF's problem statement for secure telephone identity (RFC 7340) says Caller ID spoofing has become common and that criminals may use number spoofing to impersonate banks. Verizon says scammers often spoof phone numbers to trick you into answering, and that it signs its mobile calls with the industry's STIR/SHAKEN standard, which helps verify that a call really comes from the number displayed (in the US). Verizon's advice: if a business is calling you, hang up, find their contact number on their website and call them back to check the call is legitimate.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: IETF RFC 7340 "Secure Telephone Identity Problem Statement and Requirements"; Verizon "How to Block Spam Calls & Robocalls".
+#scamcalls #phonetips #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

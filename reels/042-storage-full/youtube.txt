@@ -1,0 +1,15 @@
+TITLE:
+Why is your phone storage full again?
+
+DESCRIPTION:
+Why is your phone storage full again?
+Your phone already knows what's filling it. Look before you delete: on iPhone, open Settings > General > iPhone Storage to see recommendations and a list of apps with their storage usage; on Android, open Settings > Storage and select a category.
+Keep your photos, just smaller: with iCloud Photos, turn on Optimize Storage (Settings > your name > iCloud > Photos), and your iPhone keeps space-saving versions while iCloud Photos stores the originals in high resolution. Photos in iCloud Photos use your iCloud storage too. If you back up with Google Photos, you can delete the copies on your phone; the backed-up copies stay in the app.
+Offload, don't delete: offloading an iPhone app frees up the storage it uses but keeps its documents and data. Android can automatically archive apps you don't use often (Play Store > Settings > General > Automatically archive apps); your personal data on the app is saved. Some Android steps only work on Android 14 and up.
+Save this for your next Storage Almost Full alert.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support "How to check the storage on your iPhone and iPad"; Apple Support "Set up and use iCloud Photos"; Android Help "Free up storage on your Android device".
+#storage #phonetips #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

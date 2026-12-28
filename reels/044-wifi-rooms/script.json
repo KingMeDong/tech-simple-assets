@@ -1,0 +1,45 @@
+{
+ "id": "044-wifi-rooms",
+ "title": "Why does your Wi-Fi get slow in other rooms?",
+ "series": "How it actually works #44",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why does your Wi-Fi get slow in other rooms?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "It's often not your internet. It's the radio trip to that room.",
+   "pause": 0.4
+  },
+  {
+   "id": "s1",
+   "text": "Step one: distance and walls. The farther you are from the router, the weaker the signal. Walls, doors and heavy furniture get in the way too.",
+   "pause": 0.3
+  },
+  {
+   "id": "s2",
+   "text": "Step two: two bands. Two point four gigahertz reaches farther and gets through walls better. Five gigahertz is faster, but has a shorter range. Far away, your phone may switch to the slower one.",
+   "pause": 0.3
+  },
+  {
+   "id": "s3",
+   "text": "Step three: move the router. Middle of your home, up high, out in the open. Not in a corner or under a desk. Adding a mesh point? Put it halfway to the weak room, not in it.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Google Home and Nest Help, 'What is a mesh network?', https://support.google.com/googlenest/answer/7182746?hl=en (read 2026-12-28): 'In a traditional Wi-Fi network, your phone or laptop is connected to a single router, and all communication passes through that single router. The farther you are from the router, the weaker the signal. Items such as walls, furniture, and other obstructions can impact the distribution of wireless signals throughout your home.' (twist, step one)",
+  "Google Home and Nest Help, 'Where to place your Wifi devices', https://support.google.com/googlehome/answer/7183150?hl=en (read 2026-12-28): 'Repositioning points to avoid obstructions like walls, doors, and aquariums can improve performance.' (step one: doors) and 'If possible, place your router off the ground and in plain view, like on a shelf or TV stand. If you can, try to choose a central location in your home that's at eye level.' and 'Choose an open area and avoid placing it near other objects that might physically block your signal.' (step three)",
+  "Google Home and Nest Help, 'How many Nest Wifi Pro, Nest Wifi, or Google Wifi routers or points do I need?', https://support.google.com/googlenest/answer/7182840?hl=en (read 2026-12-28): 'Barriers like heavy furniture and walls made of thick concrete or brick can affect Wi-Fi performance.' (step one: heavy furniture) and 'As an example, if the far end of your house has weak Wi-Fi, don't put a Wifi point in that exact spot. Instead, put it halfway in that direction. Try to place it in an elevated position, like on a shelf.' (step three: mesh point halfway)",
+  "Microsoft Support, 'Wi-Fi and your home layout', https://support.microsoft.com/en-us/windows/experience/connectivity-networking/wi-fi-and-your-home-layout (read 2026-12-28), band table: '2.4GHz Longer range Better at going through obstacles (for example, walls) … Slower throughput' and '5 GHz Faster throughput … Shorter range compared to 2.4 GHz networks Doesn't go through walls and other obstacles as well as 2.4 GHz networks' (step two); 'Move the access point towards the middle of your home or room if you can, and higher if possible. Placing it in a corner or under a desk can reduce your Wi-Fi signal strength.' and 'The fewer the walls and other obstacles the better.' (step three, step one)",
+  "Google Home and Nest Help, 'How Nest Wifi, Nest Wifi Pro, and Google Wifi 2.4, 5 GHz, and 6 GHz bands work', https://support.google.com/googlenest/answer/6293481?hl=en (read 2026-12-28): 'Tip : The signal of the 2.4 GHz band can travel a greater distance than those of the 5 or 6 GHz bands. If your phone doesn't have the ability to switch Wi-Fi bands, try to move farther away from your router and point until your phone moves to the 2.4 GHz band.' and 'Most dual band devices that support both 2.4 GHz and 5 GHz … will attempt to automatically pick a band based on different factors like client compatibility, security, signal strength, and distance from a mesh Wi-Fi point.' (step two: far away, your phone may switch to the slower band)"
+ ]
+}

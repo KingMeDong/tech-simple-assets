@@ -1,0 +1,16 @@
+TITLE:
+Why does your Wi-Fi get slow in other rooms?
+
+DESCRIPTION:
+Why does your Wi-Fi get slow in other rooms?
+Often it's not your internet. It's the radio trip from the router to that room.
+Step one, distance and walls: in a traditional Wi-Fi network, the farther you are from the router, the weaker the signal, and walls, doors and heavy furniture can weaken it further.
+Step two, two bands: 2.4 GHz has a longer range and gets through walls and other obstacles better, but it's slower. 5 GHz is faster but has a shorter range. Far from the router, your phone may switch to the slower 2.4 GHz band.
+Step three, move the router: towards the middle of your home, higher if possible, off the ground and in the open. A corner or the space under a desk can reduce your Wi-Fi signal. If you add a mesh point, don't put it in the weak spot itself: put it halfway in that direction.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Microsoft Support "Wi-Fi and your home layout"; Google Home and Nest Help "What is a mesh network?", "Where to place your Wifi devices", "How many Nest Wifi Pro, Nest Wifi, or Google Wifi routers or points do I need?", "How Nest Wifi, Nest Wifi Pro, and Google Wifi 2.4, 5 GHz, and 6 GHz bands work".
+#wifi #techexplained #howitworks
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)
