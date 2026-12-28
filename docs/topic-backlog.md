@@ -85,6 +85,13 @@ follow CTA; D9 annoyance; falls back to #42 full storage if no primary
 source settles it) · **#43 Does Screen Time count when your screen is off?**
 (Fri 1.1., facts, topic CTA; New Year's resolutions, D7).
 
+Batch Mon 2026-12-28 (no new 72 h data: Windsor reads paused; decisions
+unchanged): **#42 Why is your phone storage full again?** (Sat 2.1., steps,
+topic CTA; D9 annoyance after the holiday photos) · **#44 Can you trust the
+number on your screen when someone calls?** (Sun 3.1., facts, follow CTA; D9
+worry; caller ID spoofing) · **#45 Why does your Wi-Fi get slow in other
+rooms?** (Mon 4.1., steps, follow CTA; D9 annoyance).
+
 ## Topical lane
 
 Current events that fit the channel (rules: `CLAUDE.md` section 6a). Claude
@@ -204,8 +211,10 @@ takes the next 18:00 slot.
 | 39 | produced (Reel 036) | Is your phone listening to you for ads? | You can check it yourself: a dot lights up whenever an app uses the mic. | Talking near a phone, an ad pops up; then the status bar zooms in: the orange/green dot, Control Center naming the app, the mic permission switch. | Apple support on the recording indicators and app privacy settings; Android help on privacy indicators and the Privacy dashboard; what Meta has said publicly about the microphone and ads, attributed. Never claim no app ever listens; claim only what the indicator shows. | share |
 | 40 | produced (Reel 038) | Your phone or your TV: which New Year's countdown is right? | Usually your phone: streams run seconds behind. | Phone clock syncing with a time server; a live stream cut into segments, buffered, arriving late; two countdowns side by side. | Apple/Google help on automatic date and time; NIST time service; RFC 8216 / Apple HLS on segment length and how far behind live a player starts. No claim about any broadcaster's actual delay. | share |
 | 41 | produced (Reel 039) | Why does your iPhone want another update already? | A small x.x.1 update is usually security fixes; one of this one's fixes was for a flaw Apple says may have been used in targeted attacks. | A phone with an update badge; three patch cards slide in; a shield closes a hole; Settings > General > Software Update and Automatic Updates. | Apple security releases (100100) and "About the security content of iOS 27.3.1" (150281); Apple support on updating and Automatic Updates. Never alarmist: the attack was targeted. | share |
-| 42 | idea (fallback for #30) | Does full storage slow your phone down? | Usually not the photos themselves, but a nearly full phone runs short of room it needs. | A storage bar filling; apps waiting; the storage screen with recommendations. | Apple support on iPhone storage, Android help on freeing up space; only what they state. | share |
+| 42 | ★ in production (Sat 2.1.) | Does full storage slow your phone down? (angle: why is your storage full again?) | Usually not the photos themselves, but a nearly full phone runs short of room it needs. | A storage bar filling; apps waiting; the storage screen with recommendations. | Apple support on iPhone storage, Android help on freeing up space; only what they state. | share |
 | 43 | produced (Reel 041; hook became "What does your Screen Time actually count?") | Does Screen Time count when your screen is off? | It counts what you do with the screen on; music in your pocket is a different matter. | A day timeline filling as the screen lights; a pocket with music; the weekly report. | Apple Support "Use Screen Time on your iPhone" and Android/Google "Digital Wellbeing" docs; only what they state; no health claims. | share |
+| 44 | ★ in production (Sun 3.1.) | Can you trust the number on your screen when someone calls? | Not always: the caller ID can be faked. | A ringing phone with a familiar-looking number; the label peels off to show a different origin; a hang-up-and-call-back rule. | FCC consumer guide on caller ID spoofing; FCC/industry pages on STIR/SHAKEN only as they state it. No money advice beyond the official rule. | share |
+| 45 | ★ in production (Mon 4.1.) | Why does your Wi-Fi get slow in other rooms? | It's not your internet; it's the radio trip from the router. | A router's signal rings fading through walls; 2.4 vs 5 GHz range; router placement. | Apple "Recommended settings for Wi-Fi routers", Wi-Fi Alliance, router makers' help pages; only what they state. | share |
 
 ★ = in the queue priority above.
 
