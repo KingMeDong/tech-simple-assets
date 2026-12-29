@@ -92,6 +92,12 @@ number on your screen when someone calls?** (Sun 3.1., facts, follow CTA; D9
 worry; caller ID spoofing) · **#45 Why does your Wi-Fi get slow in other
 rooms?** (Mon 4.1., steps, follow CTA; D9 annoyance).
 
+Next (batch Thu 2026-12-31, **provisional**): first batch under D10
+(full-frame hook) and D11 (answer by second 8–10). Slots Tue 5.1. (facts,
+topic CTA), Wed 6.1. (steps, follow), Thu 7.1. (facts, follow); D9
+worries/annoyances or a timely January hook (CES week, New Year's
+resolutions).
+
 ## Topical lane
 
 Current events that fit the channel (rules: `CLAUDE.md` section 6a). Claude

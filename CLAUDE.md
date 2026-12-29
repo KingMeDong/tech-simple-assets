@@ -330,8 +330,15 @@ playbook explains them.
 
 - **Comments:** The owner answers comments personally (decision 2026-11-22).
   Claude doesn't reply to comments.
-- **Windsor plan:** The owner handles the trial and any paid plan. If the
-  trial ends without a plan, Instagram publishing and metrics stop.
+- **Windsor plan:** The owner handles the trial and any paid plan. Since
+  22 Dec 2026 the account is on Windsor's free plan with two connected
+  accounts, so all reads are paused; publishing still works (checked through
+  Windsor's action history). Owner decision 2026-12-29: keep it as is.
+- **Insights screenshots (since 2026-12-29, decision D12):** before each
+  Monday and Thursday batch, send one screenshot per Reel published since
+  the last batch from the app's insights (views, skipped, average watch time,
+  likes, shares). Claude logs them in `analytics/metrics.csv` (label `app`);
+  without them no decision can be checked.
 - **Profile picture and banner, once (open, new design 2026-11-29):** Upload
   `brand/avatar.png` on Instagram (Edit profile → Change picture) and in
   YouTube Studio → Customization → Branding, plus `brand/youtube-banner.png`
@@ -676,3 +683,11 @@ analytics/                publishing log, metrics.csv, followers.csv,
   experiment 11), because followers stayed at 2 through about 7,000 reach;
   D9 picks evergreen topics from shared worries or annoyances (playbook B5).
   This batch: #28, #39, #38 and #40 (New Year's Eve).
+- **2026-12-29 · v1.9:** Deep dive on low reach, requested by the owner
+  (`analytics/reports/2026-12-29-deep-dive.md`). Most Reels stop at the first
+  test audience of about 100; the four breakouts were watched twice as long
+  and drew likes. Our first-pool numbers are about platform average, and the
+  frame is mostly empty. New decisions D10 (full-frame visual hook, playbook
+  V14), D11 (answer by second 8–10, V15) and D12 (insights screenshots from
+  the owner, because Windsor stays on the free plan with reads paused, owner
+  decision the same day). They apply from the batch of 31 Dec.

@@ -84,6 +84,8 @@ Meta's API spec sets the technical limits: MP4/MOV with the moov atom first, H.2
 | V11 | Keep all text and focal visuals within x 65–1015 px and y 270–1250 px (y ≤ 1150 px for the conservative bottom margin). Keep the lower-right button column clear. | OPN (derived from Meta) | M | [Lilach Bullock](https://www.lilachbullock.com/instagram-reels-safe-zone/), [AdNabu](https://blog.adnabu.com/meta-ads/meta-safe-zones/) |
 | V12 | The cover is a designed title card: a 3–5-word question containing the topic keyword, plus one bold icon, in the series template. Keep the title inside the central ~1010×1350 px so it survives the 3:4 grid and 4:5 feed crops. Always send `cover_url`. | OFF (API) + OPN | M | [Meta media ref](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media), [Buffer grid](https://buffer.com/resources/instagram-grid/), [Planoly](https://planoly.com/blog/guide-to-instagrams-new-vertical-grid) |
 | V13 | Encode as MP4, H.264, yuv420p, 1080×1920, 30 fps, closed GOP, faststart, AAC 48 kHz 128 kbps. **Since 2026-11-22: CRF 25 with a 3 Mbps cap** (about 5 MB per 50 s, SSIM 0.998 vs. CRF 19). Every file stays under 20 MB, and all files on `main` stay under 45 MB, because jsDelivr refuses GitHub refs over 50 MB (`check.py` enforces both). | OFF + SETUP | H | [Meta media ref](https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media) |
+| V14 | **Full-frame hook (D10).** Frame 0 shows the viewer's own situation big and moving (their screen, their alert, their gadget), filling at least half of the 1080×1920 frame; headline about 1.5× the old size; strong colour contrast. Text stays inside the safe zone (y 270–1250), but pictures may fill the frame below it. No frame 0 that is only a title on an empty background. | OWN DATA (deep dive 2026-12-29) | L–M |
+| V15 | **Answer first (D11).** The usable number or rule is spoken by second 8–10; the explanation follows for those who stay. The partial twist (V5) still comes in the first 3 s. | OWN DATA (average viewer leaves at ~10 s) | L–M |
 
 ## Disclose the AI voice: the label has no known reach cost
 
@@ -326,6 +328,14 @@ were a shared annoyance and a shared worry, while the curiosity topics 022,
 024 and 025 stayed at 99–117. Hence B5 (D9). Followers stayed at 2 through
 about 7,000 reach, so a follow reason inside the Reels is now tested
 (experiment 11, D8).
+
+**Update 2026-12-29 (deep dive, D10, D11):** Our first-pool Reels are
+average by vendor benchmarks (49% skipped vs. about 60–65%; 9.6 s watched
+vs. about 8.5 s), and average stays at ~100. Breakouts and flops share one
+template, and at 1 s only 5–7% of the frame carries content. So from 31 Dec:
+frame 0 shows the viewer's own situation big and moving, and the answer is
+spoken by second 8–10 (rules V14 and V15). Details:
+`analytics/reports/2026-12-29-deep-dive.md`.
 
 **Rules since 2026-12-05.** Only n = 3, so these are working rules: review
 them in every two-weekly report.
