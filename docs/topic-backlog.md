@@ -163,6 +163,8 @@ takes the next 18:00 slot.
 | 2026-12-26 | Quiet holiday news: Yahoo confirmed its Christmas Eve mail outage came from a power outage at a third-party data center in Dublin (now resolved); Xbox sync outage recap; a customs data breach in South Korea; a backdoor in a Linux package | — | Yahoo statement (press coverage only) | **no**: resolved outages, security incidents for specialists, or a breach (tragedy-adjacent); no everyday how-it-works with a primary source |
 | 2026-12-27 | Holiday-week items: Microsoft reportedly charging for AI features in Notepad and Paint; a European bank barring customers from giving AI agents their banking password from Feb 2027; open AI models; security incidents; a health-records outage on Christmas Day | — | press and aggregator coverage only | **no**: Notepad/Paint pricing is a report, not a primary announcement (and a money topic); the banking rule is money-adjacent and regional; the rest is industry, security-specialist or health-related |
 | 2026-12-28 | EU fines TikTok over addictive design; chip export bill; university platform security incident; AI-assisted crypto theft | — | press/aggregator coverage only | **no**: regulation/politics, security incidents and money; nothing everyday with a clear how-it-works answer |
+| 2026-12-29 | iOS re-check for Reel 039 (today): Apple's security releases still list iOS 27.3.1 (21 Dec) as the newest; no 27.3.2; "This update provides security fixes for your iPhone" unchanged | — | support.apple.com 100100 and 149076, read 2026-12-29 | **unchanged**: 039 stays ready for 18:00 |
+| 2026-12-29 | Chip export law, AI regulation, AI-lab policies, security incidents, a carrier data breach | — | aggregator coverage | **no**: policy, industry or breach news |
 
 ## Ideas
 
