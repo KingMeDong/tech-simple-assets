@@ -92,11 +92,12 @@ number on your screen when someone calls?** (Sun 3.1., facts, follow CTA; D9
 worry; caller ID spoofing) · **#45 Why does your Wi-Fi get slow in other
 rooms?** (Mon 4.1., steps, follow CTA; D9 annoyance).
 
-Next (batch Thu 2026-12-31, **provisional**): first batch under D10
-(full-frame hook) and D11 (answer by second 8–10). Slots Tue 5.1. (facts,
-topic CTA), Wed 6.1. (steps, follow), Thu 7.1. (facts, follow); D9
-worries/annoyances or a timely January hook (CES week, New Year's
-resolutions).
+Batch Thu 2026-12-31 (first under D10 full-frame hook and D11 answer by
+second 8–10; no new numbers): **#46 Should you restart your phone every
+week?** (Tue 5.1., facts, topic CTA; D9 worry, security habit) · **#47 Why
+does your phone want a passkey instead of a password?** (Wed 6.1., steps,
+topic CTA; D9 worry, prompts everyone sees) · **#48 Why does your phone get
+hot?** (Thu 7.1., facts, follow CTA; D9 annoyance).
 
 ## Topical lane
 
@@ -225,6 +226,9 @@ takes the next 18:00 slot.
 | 43 | produced (Reel 041; hook became "What does your Screen Time actually count?") | Does Screen Time count when your screen is off? | It counts what you do with the screen on; music in your pocket is a different matter. | A day timeline filling as the screen lights; a pocket with music; the weekly report. | Apple Support "Use Screen Time on your iPhone" and Android/Google "Digital Wellbeing" docs; only what they state; no health claims. | share |
 | 44 | produced (Reel 043) | Can you trust the number on your screen when someone calls? | Not always: the caller ID can be faked. | A ringing phone with a familiar-looking number; the label peels off to show a different origin; a hang-up-and-call-back rule. | FCC consumer guide on caller ID spoofing; FCC/industry pages on STIR/SHAKEN only as they state it. No money advice beyond the official rule. | share |
 | 45 | produced (Reel 044) | Why does your Wi-Fi get slow in other rooms? | It's not your internet; it's the radio trip from the router. | A router's signal rings fading through walls; 2.4 vs 5 GHz range; router placement. | Apple "Recommended settings for Wi-Fi routers", Wi-Fi Alliance, router makers' help pages; only what they state. | share |
+| 46 | ★ in production (Tue 5.1.) | Should you restart your phone every week? | Some security agencies say yes, and why. | A phone with a week of running processes; a weekly calendar tick; a restart wiping the slate. | NSA mobile device best practices (weekly power off/on) and other official guidance, Apple/Google restart help; only what they state, attributed. | share |
+| 47 | ★ in production (Wed 6.1.) | Why does your phone want a passkey instead of a password? | There's nothing for anyone to steal from the website. | A key split in two: one half stays on your phone, unlocked by your face or fingerprint. | Apple, Google and FIDO Alliance passkey pages; only what they state. | share |
+| 48 | ★ in production (Thu 7.1.) | Why does your phone get hot? | Some warmth is normal; your phone protects itself when it's too hot. | A phone with heat shimmer; a thermometer; charging slows; a warning screen. | Apple "If your iPhone gets too hot or too cold", Google Pixel/Android overheating help; only what they state. | search |
 
 ★ = in the queue priority above.
 
