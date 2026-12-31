@@ -1,0 +1,14 @@
+TITLE:
+Why does autocorrect change words you typed right?
+
+DESCRIPTION:
+Why does autocorrect change words you typed right?
+It's betting. Google says its keyboard (Gboard) maps fuzzy touch points to the keys on the keyboard, because "fat finger typing" lands between keys, and then looks for the likeliest word sequence, using a model of which words are likely to follow other words. Google even used reverted autocorrections as signals to train it. The likeliest word isn't always the one you meant.
+To stop a word being changed on iPhone: Settings > General > Keyboard > Text Replacement, tap +, enter your word in the Phrase field and leave the Shortcut field blank. (To start over: Settings > General > Transfer or Reset iPhone > Reset > Reset Keyboard Dictionary; this deletes all custom words and shortcuts.) In Gboard: tap the word underlined in red, then Add to dictionary; to undo an automatic correction, tap Backspace.
+Which word does yours keep changing?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Google Research "The Machine Intelligence Behind Gboard" (2017); Apple Support "How to use Auto-Correction and predictive text on your iPhone, iPad, or iPod touch"; Apple iPhone User Guide "Set up shorthand for frequently used text on iPhone"; Gboard Help "Get word suggestions & fix mistakes".
+#autocorrect #phonetips #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

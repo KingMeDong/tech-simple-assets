@@ -1,0 +1,58 @@
+{
+ "id": "045-autocorrect",
+ "title": "Why does autocorrect change words you typed right?",
+ "series": "How it actually works #45",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why does autocorrect change words you typed right?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "It's not reading your mind. It's betting.",
+   "pause": 0.3
+  },
+  {
+   "id": "ans",
+   "text": "Google says its keyboard guesses from where your finger landed, and which word usually comes next. And you can stop it.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "It maps each fuzzy touch to the nearby keys, because fat fingers miss.",
+   "pause": 0.35
+  },
+  {
+   "id": "f2",
+   "text": "Then it picks the likeliest word, and that's not always the one you meant.",
+   "pause": 0.35
+  },
+  {
+   "id": "f3",
+   "text": "Google even used undone autocorrects to train it.",
+   "pause": 0.4
+  },
+  {
+   "id": "pay",
+   "text": "On iPhone, add your word in Text Replacement, and leave the shortcut blank. With Google's keyboard, tap the underlined word, then Add to dictionary.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Which word does yours keep changing?",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Google Research blog, \"The Machine Intelligence Behind Gboard\" (Françoise Beaufays and Michael Riley, May 24, 2017), https://research.google/blog/the-machine-intelligence-behind-gboard/ (read 2026-12-31): \"First, we created robust spatial models that map fuzzy sequences of raw touch points to keys on the keyboard, just like acoustic models map sequences of sound bites to phonetic units. Second, we built a powerful core decoding engine based on finite state transducers (FST) to determine the likeliest word sequence given an input touch sequence.\"",
+  "Same post: \"Mobile keyboard input is subject to errors that are generally attributed to \\\"fat finger typing\\\" (or tracing spatially similar words in glide typing, as illustrated below) along with cognitive and motor errors\" and \"Up to recently, Gboard used a Gaussian model to quantify the probability of tapping neighboring keys and a rule-based model to represent cognitive and motor errors.\"",
+  "Same post: \"A lexicon tells us what words occur in a language and a probabilistic grammar tells us what words are likely to follow other words.\"",
+  "Same post: \"So the team exploited user-interaction signals, e.g. reverted auto-corrections and suggestion picks as negative and positive semi-supervised learning signals, to form rich training and test sets.\" and \"...they also showed about 15% reduction in bad autocorrects...\"",
+  "Apple Support, \"How to use Auto-Correction and predictive text on your iPhone, iPad, or iPod touch\", https://support.apple.com/en-us/104995 (read 2026-12-31): \"Auto-Correction uses your keyboard dictionary to spellcheck words as you type, automatically correcting misspelled words for you.\" and \"In iOS 17 and later, Auto-Correction temporarily underlines words that it corrects.\"",
+  "Apple iPhone User Guide, \"Set up shorthand for frequently used text on iPhone\", https://support.apple.com/guide/iphone/use-shorthand-for-frequently-used-text-iph6d01d862/ios (read 2026-12-31): \"Don't want to replace a word or phrase you use? Go to the Settings app on your iPhone. Tap General, tap Keyboard, then tap Text Replacement. Tap , then enter your word or phrase in the Phrase field, but leave the Shortcut field blank.\"",
+  "Same guide (YouTube text only): \"Tap General, then tap Transfer or Reset iPhone. Tap Reset, then tap Reset Keyboard Dictionary. Enter your passcode, then tap Reset Dictionary. All custom words and shortcuts are deleted, and the keyboard dictionary returns to its default state.\"",
+  "Gboard Help, \"Get word suggestions & fix mistakes\", https://support.google.com/gboard/answer/7068415?hl=en (read 2026-12-31): \"Tap the word underlined in red. Tap Add to dictionary.\" Also: \"If you don't like a suggested word, touch and hold it, and then drag the word to Trash.\" and \"To undo any corrections that may have been made automatically, tap Backspace.\""
+ ]
+}

@@ -1,0 +1,15 @@
+TITLE:
+Why does your phone want a passkey instead of a password?
+
+DESCRIPTION:
+Why does your phone want a passkey instead of a password?
+Because the website never learns your secret. Apple says passkeys are designed so that there are no shared secrets: when you create one, your device makes a key pair for that account. The public key is stored on the website's server and isn't a secret; the private key is what's needed to sign in, and the server never learns it. Google says passkeys work only on the websites and apps they're registered to, so you can't be tricked into using one on a deceptive site.
+Your passkeys are kept in your password manager (on iPhone, iCloud Keychain and the Passwords app; on Android, Google Password Manager or another password manager). To sign in, you unlock your phone with your face, fingerprint or screen lock. Google says your biometric data stays on your device and is never shared with Google, and advises creating passkeys only on devices you personally own and use, because anyone who can unlock your device can then access your Google Account.
+On iPhone, when a site offers to save a passkey, tap Continue. On Android, tap Create a passkey and use your screen unlock.
+Save this for the next time your phone asks.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support "About the security of passkeys"; Apple iPhone User Guide "Use passkeys to sign in to websites and apps on iPhone"; Google Account Help "Sign in with a passkey instead of a password"; Android Help "Sign-in to your applications & websites with passkeys"; Google for Developers "Passkeys".
+#passkeys #cybersecurity #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

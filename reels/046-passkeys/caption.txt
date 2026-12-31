@@ -1,0 +1,5 @@
+Why does your phone want a passkey instead of a password?
+Apple says passkeys are designed so there are no shared secrets. Your phone makes a key pair: the website stores the public key, which isn't a secret, and never learns the private key. Google says passkeys only work on their registered sites. You sign in by unlocking your phone, so only create one on a phone that's yours alone.
+Save this for the next time your phone asks.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#passkeys #cybersecurity #techexplained

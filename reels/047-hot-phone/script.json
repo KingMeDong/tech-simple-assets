@@ -1,0 +1,58 @@
+{
+ "id": "047-hot-phone",
+ "title": "Why does your phone get hot?",
+ "series": "How it actually works #47",
+ "segments": [
+  {
+   "id": "hook",
+   "text": "Why does your phone get hot?",
+   "pause": 0.3
+  },
+  {
+   "id": "twist",
+   "text": "A little warmth is normal. Too hot is not.",
+   "pause": 0.3
+  },
+  {
+   "id": "pay",
+   "text": "If it's too hot, unplug it, move it somewhere cooler, and don't use it until it cools down.",
+   "pause": 0.4
+  },
+  {
+   "id": "f1",
+   "text": "Wireless charging, gaming, streaming, the camera, or a big update can all warm it up. That's normal.",
+   "pause": 0.4
+  },
+  {
+   "id": "f2",
+   "text": "Too hot, and it protects itself. Charging slows or stops, the screen dims, and the flash can switch off.",
+   "pause": 0.4
+  },
+  {
+   "id": "f3",
+   "text": "Even your signal can weaken, as the radios drop into low power.",
+   "pause": 0.4
+  },
+  {
+   "id": "f4",
+   "text": "And Apple says very hot conditions can permanently shorten battery life. So don't leave it in a hot car.",
+   "pause": 0.4
+  },
+  {
+   "id": "cta",
+   "text": "Follow for one of these every day.",
+   "pause": 0.1
+  }
+ ],
+ "end_card_seconds": 0.6,
+ "sources": [
+  "Apple Support, 'If your iPhone or iPad gets too hot or too cold', https://support.apple.com/en-us/118431 (published May 14, 2026; read 2026-12-31): 'You might notice that your device feels warmer when you: Set up your device the first time Restore from a backup Complete a software update, particularly to a major release Wirelessly charge your device Use graphics-intensive or processor-intensive apps, games, or features, including camera apps Stream high-quality video These conditions are normal.'",
+  "Same page: 'If the interior temperature of your device exceeds the normal operating range, you might notice these changes: Charging, including wireless charging , slows or stops The display dims or goes black Cellular signal might weaken as radios enter a low-power state The camera flash or other camera features might be temporarily disabled In some apps or features, performance is reduced with lower frame rates or increased processing times'",
+  "Same page: 'iOS and iPadOS devices have built-in protections to prevent overheating.' and 'Using an iOS or iPadOS device in very hot conditions can permanently shorten battery life.'",
+  "Same page: 'Don't leave your device in a car, because temperatures in parked cars can exceed this range.' and 'Avoid these conditions and activities because they might change the performance of your device: Leaving your device in a car on a hot day'",
+  "Same page (temperature warning screen): 'To resume use of your device as quickly as possible: Turn off your device. Move your device to a cooler environment (away from direct sunlight). Allow your device to cool down.'",
+  "Google Pixel Phone Help, 'Help keep your Pixel phone from feeling too warm or hot', https://support.google.com/pixelphone/answer/3333708?hl=en (read 2026-12-31): 'If your phone feels warm, you shouldn't be too concerned. Your phone can get warm if you: Play videos, games, or other media. Transfer or restore backed-up data on your phone. Record high-definition videos. ...'",
+  "Same page: 'Your phone may start to limit some functions when it senses that it's too hot. Your phone may: Reduce CPU performance. Reduce charging speeds. Turn off your camera's flash. Turn off your camera. Partially or fully turn off your mobile data or Wi-Fi, including 5G. Enter low power mode.'",
+  "Same page: 'If your phone is too hot, disconnect it from its power source if it's plugged in, move it to a cooler place, and do not use it until it has cooled down.' and 'Keep your phone away from excessive heat, like inside a hot vehicle or outside in direct sunlight.'"
+ ]
+}

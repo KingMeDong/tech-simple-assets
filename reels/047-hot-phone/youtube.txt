@@ -1,0 +1,17 @@
+TITLE:
+Why does your phone get hot?
+
+DESCRIPTION:
+Why does your phone get hot?
+A little warmth is normal. Too hot is not.
+The rule: if your phone is too hot, unplug it, move it somewhere cooler, and don't use it until it has cooled down.
+Normal warm-ups: wireless charging, games and other graphics-heavy apps, streaming video, the camera, setting up or restoring a phone, and big software updates. Apple calls these conditions normal; Google says a warm phone is nothing to be too concerned about.
+When it gets too hot, the phone protects itself: charging slows or stops, the display dims, the camera flash can switch off, and the cellular signal can weaken as the radios drop into a low-power state (Google adds: mobile data or Wi-Fi can be partly or fully turned off).
+Apple says using an iPhone in very hot conditions can permanently shorten battery life, and not to leave it in a car: temperatures in parked cars can exceed the range it should be stored in.
+Follow for one of these every day.
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+Sources: Apple Support "If your iPhone or iPad gets too hot or too cold"; Google Pixel Phone Help "Help keep your Pixel phone from feeling too warm or hot".
+#phonetips #battery #techexplained
+
+VIDEO FILE (jsDelivr, pinned):
+(set at commit)

@@ -1,0 +1,5 @@
+Why does autocorrect change words you typed right?
+It's betting. Google says its keyboard maps each fuzzy touch to nearby keys, then picks the likeliest word from which words usually follow each other, and it even trained on undone autocorrects. Fix it: on iPhone, Settings > General > Keyboard > Text Replacement, add your word, leave the shortcut blank. In Gboard, tap the red-underlined word, then Add to dictionary.
+Which word does yours keep changing?
+Voice: AI text-to-speech. Script written and fact-checked by a human.
+#autocorrect #phonetips #techexplained
