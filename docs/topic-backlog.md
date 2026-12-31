@@ -172,6 +172,7 @@ takes the next 18:00 slot.
 | 2026-12-29 | iOS re-check for Reel 039 (today): Apple's security releases still list iOS 27.3.1 (21 Dec) as the newest; no 27.3.2; "This update provides security fixes for your iPhone" unchanged | — | support.apple.com 100100 and 149076, read 2026-12-29 | **unchanged**: 039 stays ready for 18:00 |
 | 2026-12-29 | Chip export law, AI regulation, AI-lab policies, security incidents, a carrier data breach | — | aggregator coverage | **no**: policy, industry or breach news |
 | 2026-12-30 | AI-company incidents (a fraud-prevention test on a desktop app, a code theft at an AI lab), developer-platform and firewall security flaws, chip smuggling case, AI hearings | — | digests and press only | **no**: industry, security-specialist or policy news; nothing everyday with a clear how-it-works answer |
+| 2026-12-31 | AI-lab breach and app-privacy reports, a social app's settlement over children's use, chip deals, startup funding | — | press only | **no**: security/legal/industry news (and a settlement); today's slot is the date-bound 038 (New Year's Eve) |
 
 ## Ideas
 
