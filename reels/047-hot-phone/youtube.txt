@@ -14,4 +14,4 @@ Sources: Apple Support "If your iPhone or iPad gets too hot or too cold"; Google
 #phonetips #battery #techexplained
 
 VIDEO FILE (jsDelivr, pinned):
-(set at commit)
+https://cdn.jsdelivr.net/gh/KingMeDong/tech-simple-assets@0aceeb1547a5728d401658a39995b5f26e6381e5/reels/047-hot-phone/video.mp4
