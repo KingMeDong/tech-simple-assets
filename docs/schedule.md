@@ -64,9 +64,9 @@ before v1.2) → `published`; or `hold` (failed a check or vetoed).
 | Sat 2027-01-02 18:00 | 042-storage-full | evergreen-seasonal (storage full after holiday photos; everyday annoyance, D9), B rules (share; steps arm; save ending) | ready | 2026-12-28, 67750da | YouTube: same video 042 |
 | Sun 2027-01-03 18:00 | 043-caller-id | evergreen, B rules (share; facts arm; follow ending, D8; shared worry, D9) | ready | 2026-12-28, 67750da | YouTube: same video 043 |
 | Mon 2027-01-04 18:00 | 044-wifi-rooms | evergreen, B rules (share; steps arm; follow ending, D8; everyday annoyance, D9) | ready | 2026-12-28, 67750da | YouTube: same video 044 |
-| Tue 2027-01-05 18:00 | 045-autocorrect | evergreen, B rules (share; facts arm; question ending; everyday annoyance, D9; full-frame hook D10, answer first D11) | ready | 2026-12-31, (set at commit) | YouTube: same video 045 |
-| Wed 2027-01-06 18:00 | 046-passkeys | evergreen, B rules (share; steps arm; save ending; shared worry, D9; D10, D11) | ready | 2026-12-31, (set at commit) | YouTube: same video 046 |
-| Thu 2027-01-07 18:00 | 047-hot-phone | evergreen, B rules (search; facts arm; follow ending, D8; everyday annoyance, D9; D10, D11) | ready | 2026-12-31, (set at commit) | YouTube: same video 047 |
+| Tue 2027-01-05 18:00 | 045-autocorrect | evergreen, B rules (share; facts arm; question ending; everyday annoyance, D9; full-frame hook D10, answer first D11) | ready | 2026-12-31, 4408a6c | YouTube: same video 045 |
+| Wed 2027-01-06 18:00 | 046-passkeys | evergreen, B rules (share; steps arm; save ending; shared worry, D9; D10, D11) | ready | 2026-12-31, 4408a6c | YouTube: same video 046 |
+| Thu 2027-01-07 18:00 | 047-hot-phone | evergreen, B rules (search; facts arm; follow ending, D8; everyday annoyance, D9; D10, D11) | ready | 2026-12-31, 4408a6c | YouTube: same video 047 |
 
 **Transition note (2026-12-04, resolved by Claude 2026-12-05 as schedule owner):** YouTube ran one day behind Instagram (010 on 2 Dec, 008 on 3 Dec, 012 on 4 Dec, 013 scheduled for 5 Dec). Topical Reel 021 takes Instagram's 5 Dec slot and the Instagram queue moves back one day, so from Sun 6 Dec both platforms publish the same video again (014, 015, 016, then 018, 019, 020). Two days differ on purpose: Sat 5 Dec (Instagram 021, YouTube 013 as already scheduled) and Wed 9 Dec (Instagram 012, which YouTube already has; what YouTube gets that day is for Echo and the owner). No double posts, nothing uploaded twice.
 
