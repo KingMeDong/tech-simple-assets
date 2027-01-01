@@ -174,6 +174,7 @@ takes the next 18:00 slot.
 | 2026-12-29 | Chip export law, AI regulation, AI-lab policies, security incidents, a carrier data breach | — | aggregator coverage | **no**: policy, industry or breach news |
 | 2026-12-30 | AI-company incidents (a fraud-prevention test on a desktop app, a code theft at an AI lab), developer-platform and firewall security flaws, chip smuggling case, AI hearings | — | digests and press only | **no**: industry, security-specialist or policy news; nothing everyday with a clear how-it-works answer |
 | 2026-12-31 | AI-lab breach and app-privacy reports, a social app's settlement over children's use, chip deals, startup funding | — | press only | **no**: security/legal/industry news (and a settlement); today's slot is the date-bound 038 (New Year's Eve) |
+| 2027-01-01 | New Year's Eve: an Indian bank's app outage (internal issue), local power cuts, a transit app's time glitch; no messaging or network outage reported | — | press only | **no**: regional, banking (money), or not tech-for-everyone; today's slot is 041 (Screen Time, New Year's resolutions) |
 
 ## Ideas
 
