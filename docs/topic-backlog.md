@@ -175,6 +175,8 @@ takes the next 18:00 slot.
 | 2026-12-30 | AI-company incidents (a fraud-prevention test on a desktop app, a code theft at an AI lab), developer-platform and firewall security flaws, chip smuggling case, AI hearings | — | digests and press only | **no**: industry, security-specialist or policy news; nothing everyday with a clear how-it-works answer |
 | 2026-12-31 | AI-lab breach and app-privacy reports, a social app's settlement over children's use, chip deals, startup funding | — | press only | **no**: security/legal/industry news (and a settlement); today's slot is the date-bound 038 (New Year's Eve) |
 | 2027-01-01 | New Year's Eve: an Indian bank's app outage (internal issue), local power cuts, a transit app's time glitch; no messaging or network outage reported | — | press only | **no**: regional, banking (money), or not tech-for-everyone; today's slot is 041 (Screen Time, New Year's resolutions) |
+| 2027-01-02 | A ski-resort company's breach data published; Have I Been Pwned confirms 8.9 million email addresses | Was your email in a data leak, and how would you know? | haveibeenpwned.com (FAQ, not read yet) | **later**: not a fast-lane slot (one company's breach, brand-bashing risk if named), but the evergreen angle fits D9 (shared worry) with a usable check; idea #49 for the Mon 4 Jan batch, without naming any breached company |
+| 2027-01-02 | Other: Android developer verification, a browser alpha, a browser syncing passwords to an AI assistant (opt-in), phone price rises, state AI laws | — | aggregator coverage | **no**: developer, pricing or policy news |
 
 ## Ideas
 
@@ -230,6 +232,7 @@ takes the next 18:00 slot.
 | 46 | idea (blocked: the NSA sheet is the only source for "weekly", and nsa.gov / media.defense.gov return 403 to automated reads, 2026-12-31) | Should you restart your phone every week? | Some security agencies say yes, and why. | A phone with a week of running processes; a weekly calendar tick; a restart wiping the slate. | NSA mobile device best practices (weekly power off/on) and other official guidance, Apple/Google restart help; only what they state, attributed. | share |
 | 47 | produced (Reel 046) | Why does your phone want a passkey instead of a password? | There's nothing for anyone to steal from the website. | A key split in two: one half stays on your phone, unlocked by your face or fingerprint. | Apple, Google and FIDO Alliance passkey pages; only what they state. | share |
 | 48 | produced (Reel 047) | Why does your phone get hot? | Some warmth is normal; your phone protects itself when it's too hot. | A phone with heat shimmer; a thermometer; charging slows; a warning screen. | Apple "If your iPhone gets too hot or too cold", Google Pixel/Android overheating help; only what they state. | search |
+| 49 | idea (Mon 4 Jan batch) | Was your email in a data leak, and how would you know? | You can check it yourself, without giving your password. | An email address dropping into a big list; a search box; a "found in N breaches" result (fictional). | Have I Been Pwned's own FAQ/about pages (what it checks, that it doesn't need your password), plus an official security agency's advice on what to do (change reused passwords, turn on 2-step verification). Never name a breached company. | share |
 
 ★ = in the queue priority above.
 
