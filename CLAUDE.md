@@ -13,6 +13,12 @@ publisher, with the transition and activation described in section 4. The owner 
 publishes them on Instagram. YouTube is entirely Echo's job; Claude does no
 YouTube uploads, checks, plan pages or logging.
 
+**PAUSED (owner decision 2027-01-02):** the project is paused. The three
+scheduled tasks (daily publish, morning radar, Mon/Thu batches) are disabled,
+and every upcoming slot in `docs/schedule.md` is on `hold`. Nothing is
+published on Instagram until the owner restarts the project. Echo: the
+holds apply to YouTube too.
+
 Detailed rules, evidence and the pre-publish checklist live in
 [`docs/playbook.md`](docs/playbook.md). This file states the decisions; the
 playbook explains them.
@@ -691,3 +697,12 @@ analytics/                publishing log, metrics.csv, followers.csv,
   V14), D11 (answer by second 8–10, V15) and D12 (insights screenshots from
   the owner, because Windsor stays on the free plan with reads paused, owner
   decision the same day). They apply from the batch of 31 Dec.
+- **2027-01-02 · v1.9:** **Project paused by the owner.** On 1 Jan the
+  publish call for 041 waited on an approval prompt and was interrupted (not
+  published); on 2 Jan the owner rejected the publish call for 042 and then
+  asked to pause the project. Claude disabled the three scheduled tasks and
+  set every upcoming slot (041–047) to `hold`. Ready Reels 041–047 stay on
+  `main` with their verified commits, so the project can restart without new
+  production. Before restarting: check the Windsor connector's "Always allow"
+  setting (the approval prompt came back) and decide how to handle the
+  missed 1 and 2 Jan slots.
